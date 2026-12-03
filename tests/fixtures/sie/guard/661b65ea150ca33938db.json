@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "Namaste Gupta ji, ₹12,000 mile hain, ab ",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23b96-3394-7441-925b-00cc245da379",
+  "object": "chat.completion",
+  "created": 1796296029,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 444,
+   "completion_tokens": 13,
+   "total_tokens": 457,
+   "prompt_tokens_details": {
+    "cached_tokens": 312
+   },
+   "credits_charged": 2,
+   "credits_charged_decimal": "2.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

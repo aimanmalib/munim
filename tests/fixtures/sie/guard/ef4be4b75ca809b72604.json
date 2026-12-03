@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "नमस्ते इंगळे ट्रेडर्स जी,\n₹4,010 मिल गए,",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23b96-86d9-7f71-825c-3c8ac0630b94",
+  "object": "chat.completion",
+  "created": 1796296050,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 582,
+   "completion_tokens": 13,
+   "total_tokens": 595,
+   "prompt_tokens_details": {
+    "cached_tokens": 268
+   },
+   "credits_charged": 3,
+   "credits_charged_decimal": "3.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "नमस्कार भोसले किराणा,\n₹60,470 मिळाले, धन",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23b9e-0ca2-7d82-97fe-51d2d13f422f",
+  "object": "chat.completion",
+  "created": 1796296543,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 527,
+   "completion_tokens": 13,
+   "total_tokens": 540,
+   "prompt_tokens_details": {
+    "cached_tokens": 272
+   },
+   "credits_charged": 3,
+   "credits_charged_decimal": "3.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

@@ -39,5 +39,31 @@
     "partial": "Partly paid",
     "hold": "Hold",
     "ask": "Ask"
+  },
+  "reply": {
+    "greet": "Hello {name},",
+    "greet_anon": "Hello,",
+    "your_bill": "your bill",
+    "paid_full": "We have received ₹{amount}. Thank you, the bill is fully paid.",
+    "applied": "It is recorded against: {list}.",
+    "ref_not_open": "Bill {invoice} is not open on your account, so the amount went to your oldest open bill.",
+    "short": "We have received ₹{amount} of the ₹{due} due; ₹{balance} is still open.",
+    "balance_promised": "Noted that the balance will follow.",
+    "early_discount": "We have received your payment. The {pct}% early-payment discount (₹{discount}) is pending the owner's approval; we will confirm.",
+    "rounding": "Treating the ₹{short} difference as rounding is pending the owner's approval.",
+    "overpaid": "We received ₹{extra} more than the ₹{owed} due. Please tell us what the extra ₹{extra} is for.",
+    "nothing_owed": "We received ₹{amount}, but you have no open bill. Please tell us what this payment is for.",
+    "hold_overdue": "Your oldest bill is {days} days overdue (limit {max} days), so new goods on credit are on hold until it is cleared.",
+    "hold_limit": "This order would take your balance to ₹{after}, above your ₹{limit} credit limit, so it is on hold. A part-payment would let it go ahead.",
+    "order_ok": "Your order of ₹{amount} is within your credit limit. Dispatch on credit is pending the owner's approval; we will confirm.",
+    "extension_overdue": "We cannot give more time right now: a bill is {days} days overdue (more than {max} days).",
+    "extension_ok": "Your request for {days} more days on {invoice} is pending the owner's approval; we will confirm.",
+    "extension_capped": "You asked for {asked} days; the most we can offer on {invoice} is {days} more days, pending the owner's approval.",
+    "dispute": "Sorry for the trouble with {invoices}. Please send the details; we will check and reply.",
+    "dispute_credit_note": "A credit note of ₹{amount} is pending the owner's approval.",
+    "ask_ambiguous": "Thank you for the payment. Please tell us your shop name and town so we record it in the right account.",
+    "ask_no_match": "Thank you. We could not find your account. Please send your shop name and registered mobile number.",
+    "ask_unclear": "Thank you for your message. Please tell us if it is about a payment, more time, or a problem with a bill.",
+    "ask_amount": "Please tell us the amount so we can record it."
   }
 }

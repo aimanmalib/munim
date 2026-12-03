@@ -18,7 +18,10 @@ def strings(lang: str) -> dict:
 
 def text(section: str, code: str, lang: str = "en", **params) -> str:
     vals = {k: (", ".join(map(str, v)) if isinstance(v, list) else ("-" if v is None else v)) for k, v in params.items()}
-    return strings(lang)[section][code].format(**vals)
+    table = strings(lang).get(section, {})
+    if code not in table:  # a locale may carry only some sections (mr, hinglish: replies); the rest falls back
+        table = strings(config.load()["languages"]["fallback_locale"])[section]
+    return table[code].format(**vals)
 
 
 def inr(x: float) -> str:

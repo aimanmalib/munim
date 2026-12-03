@@ -208,3 +208,21 @@ drop_words = ["ji", "and", "end", "sri"]
 subset_weight = 0.9
 # "RAHUL S" expands to "rahul shinde" only when the spelled-out words match at least this well (0..1).
 initial_anchor = 0.85
+
+[guard]
+# Words that say an approval is still open. A reply may mention a money action only next to one of these (ADR 0007).
+pending_markers = ["approval", "approve", "pending", "awaiting", "manjoori", "manjuri", "manzoori", "मंजूरी", "मंज़ूरी", "मंजुरी",
+                   "अनुमोदन", "मान्यता", "स्वीकृति"]
+
+# Money actions a reply could promise, by the action names of config/rules.toml [approval] money_actions (plus refund,
+# which Munim never offers). Substring match on the lowercased reply.
+[guard.money_terms]
+discount = ["discount", "डिस्काउंट", "छूट", "chhoot", "chhut", "सूट", "सवलत"]
+write_off = ["write-off", "write off", "writeoff", "waive", "waived", "माफ", "maaf", "माफी", "सोडून"]
+credit_note = ["credit note", "क्रेडिट नोट", "credit-note"]
+credit_extension = ["extension", "extend", "extra days", "more days", "मोहलत", "mohlat", "मुदतवाढ", "मुदत वाढ", "और दिन",
+                    "aur din", "जास्त दिवस", "अधिक दिवस"]
+credit_limit_increase = ["limit increase", "increase your limit", "higher limit", "limit badha", "लिमिट बढ़ा", "सीमा बढ़ा",
+                         "मर्यादा वाढ"]
+dispatch_on_credit = ["dispatch", "डिस्पैच", "माल भेज", "maal bhej", "माल पाठव", "उधार पर भेज", "udhaar pe bhej"]
+refund = ["refund", "रिफंड", "पैसे वापस", "paise wapas", "paise vapas", "परत करू", "परतावा"]

@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "नमस्कार ओम साई प्रोव्हिजन्स,\n₹61,780 पैक",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23b9d-e523-7912-a11a-88fbf17e31e4",
+  "object": "chat.completion",
+  "created": 1796296533,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 525,
+   "completion_tokens": 13,
+   "total_tokens": 538,
+   "prompt_tokens_details": {
+    "cached_tokens": 271
+   },
+   "credits_charged": 3,
+   "credits_charged_decimal": "3.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

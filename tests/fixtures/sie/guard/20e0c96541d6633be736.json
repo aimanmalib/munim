@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "नमस्ते ठाकुर एजेंसीज जी,\n₹27,910 में से ",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23b96-7931-7fb0-82f9-c09c7a65a8fe",
+  "object": "chat.completion",
+  "created": 1796296047,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 632,
+   "completion_tokens": 13,
+   "total_tokens": 645,
+   "prompt_tokens_details": {
+    "cached_tokens": 271
+   },
+   "credits_charged": 3,
+   "credits_charged_decimal": "3.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

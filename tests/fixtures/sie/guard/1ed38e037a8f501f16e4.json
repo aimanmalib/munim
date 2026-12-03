@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "नमस्ते यादव डेरी एंड किराना जी,\n₹14,700 ",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23b9d-f7eb-7ba0-99a6-d275587b10eb",
+  "object": "chat.completion",
+  "created": 1796296538,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 631,
+   "completion_tokens": 13,
+   "total_tokens": 644,
+   "prompt_tokens_details": {
+    "cached_tokens": 267
+   },
+   "credits_charged": 3,
+   "credits_charged_decimal": "3.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

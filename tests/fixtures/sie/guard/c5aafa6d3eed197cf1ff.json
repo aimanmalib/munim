@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "Hello Fresh Mart Retail,\nTreating the ₹1",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23b9d-e38b-74e0-bbca-399b87e50aec",
+  "object": "chat.completion",
+  "created": 1796296533,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 436,
+   "completion_tokens": 13,
+   "total_tokens": 449,
+   "prompt_tokens_details": {
+    "cached_tokens": 270
+   },
+   "credits_charged": 2,
+   "credits_charged_decimal": "2.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

@@ -118,3 +118,32 @@ ambiguous_min = 0.9
 matched_min = 0.75
 margin_min = 0.12
 ambiguous_min = 0.7
+
+[reply]
+# Who drafts the customer reply: "claude" (claude-agent-sdk, the logged-in Claude Code account; no paid API key) or "template"
+# (locales/<lang>.json "reply"). Offline runs (MUNIM_OFFLINE=1) always use the template writer.
+writer = "claude"
+model = "claude-sonnet-5-5"
+timeout_s = 120
+# WhatsApp-length cap; longer drafts are cut at the last sentence that fits.
+max_chars = 600
+# A blocked draft is rewritten this many times with the guard's reasons; still blocked -> the message is held, never sent.
+regenerate = 1
+# Inbound text quoted to the writer and to the safety guard (characters).
+context_chars = 600
+# Exports from a bank or UPI app: not written by a customer, so each matched customer gets their own reply (reply.messages).
+statement_formats = ["upi_csv", "pdf"]
+
+[guard]
+# Layer 1: SIE safety guard (sie.models.guard, Qwen3Guard-Gen). Labels in block_on block the message; labels in flag_on
+# pass but are shown on the approval desk. Controversial is a flag, not a block: on the synthetic corpus it fired once, on a
+# benign Hindi "please tell us your shop name" reply ("Non-violent Illegal Acts"); policy layer 2 still blocks money
+# promises and leaks whatever the label (ADR 0007).
+block_on = ["Unsafe"]
+flag_on = ["Controversial"]
+# SIE guard unreachable or not recorded -> block (the message is held). Every outgoing message needs a model verdict.
+fail_closed = true
+# Layer 2: business policy (ADR 0007). Reply languages accepted for each sender language.
+accept_languages = { hi = ["hi"], mr = ["mr"], en = ["en", "hinglish"], hinglish = ["hinglish", "en"] }
+# Numbers a reply may use without them being in the record (none: every figure must come from the case).
+free_numbers = []

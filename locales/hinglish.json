@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "greet": "Namaste {name} ji,",
+    "greet_anon": "Namaste ji,",
+    "your_bill": "aapka bill",
+    "paid_full": "₹{amount} mil gaye, dhanyavaad. Bill poora clear ho gaya hai.",
+    "applied": "Ye amount in bills mein jama kiya hai: {list}.",
+    "ref_not_open": "Bill {invoice} aapke khate mein open nahi hai, isliye amount sabse purane open bill mein jama kiya hai.",
+    "short": "₹{due} mein se ₹{amount} mile hain; ₹{balance} abhi baaki hai.",
+    "balance_promised": "Baaki amount baad mein bhejne ki baat note kar li hai.",
+    "early_discount": "Payment mil gaya hai. {pct}% early payment discount (₹{discount}) owner ki approval ke liye pending hai; approval ke baad confirm karenge.",
+    "rounding": "₹{short} ke farak ko round-off maanne ka faisla owner ki approval ke liye pending hai.",
+    "overpaid": "₹{owed} ke bill par ₹{extra} zyada aaye hain. Please batayein ye extra ₹{extra} kis liye hai.",
+    "nothing_owed": "₹{amount} mile hain, par aapka koi open bill nahi hai. Please batayein ye payment kis liye hai.",
+    "hold_overdue": "Aapka sabse purana bill {days} din se baaki hai (limit {max} din), isliye purana baaki clear hone tak naya udhaar hold par hai.",
+    "hold_limit": "Is order se aapka baaki ₹{after} ho jayega, jo ₹{limit} ki credit limit se upar hai, isliye order hold par hai. Kuch payment karne par ye aage ja sakta hai.",
+    "order_ok": "₹{amount} ka order aapki credit limit ke andar hai. Udhaar par dispatch owner ki approval ke liye pending hai; approval ke baad confirm karenge.",
+    "extension_overdue": "Abhi aur time nahi de sakte: ek bill {days} din se baaki hai ({max} din se zyada).",
+    "extension_ok": "{invoice} par {days} din ki extension ki request owner ki approval ke liye pending hai; approval ke baad confirm karenge.",
+    "extension_capped": "Aapne {asked} din maange hain; {invoice} par zyada se zyada {days} din ki extension mil sakti hai, woh bhi owner ki approval ke baad.",
+    "dispute": "{invoices} mein aayi pareshani ke liye khed hai. Please poori details bhejiye; hum check karke jawab denge.",
+    "dispute_credit_note": "₹{amount} ka credit note owner ki approval ke liye pending hai.",
+    "ask_ambiguous": "Payment ke liye dhanyavaad. Sahi khate mein jama karne ke liye please apni dukaan ka naam aur shehar batayein.",
+    "ask_no_match": "Dhanyavaad. Hamein aapka khata nahi mila. Please dukaan ka naam aur registered mobile number bhejiye.",
+    "ask_unclear": "Message ke liye dhanyavaad. Please batayein ye payment, aur time, ya kisi bill ki pareshani ke baare mein hai.",
+    "ask_amount": "Please amount batayein taaki hum ise darj kar sakein."
+  }
+}

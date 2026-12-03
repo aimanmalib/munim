@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "Namaste Singh Provision Store ji,\n₹27,63",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23b9d-f590-71d3-b9b4-f037270d4111",
+  "object": "chat.completion",
+  "created": 1796296537,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 454,
+   "completion_tokens": 13,
+   "total_tokens": 467,
+   "prompt_tokens_details": {
+    "cached_tokens": 269
+   },
+   "credits_charged": 3,
+   "credits_charged_decimal": "3.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

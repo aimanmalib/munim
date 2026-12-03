@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "Namaste Sahu General Store ji,\n₹30,020 m",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23b96-44f2-76c3-bdd5-cd938f4abe35",
+  "object": "chat.completion",
+  "created": 1796296033,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 481,
+   "completion_tokens": 13,
+   "total_tokens": 494,
+   "prompt_tokens_details": {
+    "cached_tokens": 267
+   },
+   "credits_charged": 3,
+   "credits_charged_decimal": "3.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}
