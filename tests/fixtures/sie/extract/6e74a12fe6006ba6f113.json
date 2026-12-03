@@ -1,0 +1,20 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Hi, this is Deepak Verma from Verma Supe",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "payer": "Deepak Verma",
+   "amount": "22,850",
+   "invoice": "1441",
+   "payment method": "UPI"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

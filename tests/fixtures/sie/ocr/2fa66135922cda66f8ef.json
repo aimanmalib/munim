@@ -1,0 +1,23 @@
+{
+ "capability": "ocr",
+ "model": "lightonai/LightOnOCR-2-1B",
+ "label": "in-031-image-hi.jpg",
+ "synthetic_input": true,
+ "result": {
+  "entities": [
+   {
+    "text": "$\\text{वैन मेडिकल अँड ननरल}$\n\n$\\text{दिनांक 02/12/2026}$\n\n$\\text{बिल नं. inv 1434}$\n\n$\\text{रु. 2,580 /-}$\n\n$\\text{नकद}$\n\n$\\text{— पंकन वैन}$\n\nSYNTHETIC - generated test data",
+    "label": "markdown",
+    "score": 1.0,
+    "start": null,
+    "end": null,
+    "bbox": null
+   }
+  ],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "model": "lightonai/LightOnOCR-2-1B"
+ }
+}

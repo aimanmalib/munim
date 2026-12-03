@@ -1,0 +1,14 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "नमस्कार, मी पवार आगरो सेंटर मधून अज्ज बो",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "model": "fastino/gliner2-large-v1"
+ }
+}

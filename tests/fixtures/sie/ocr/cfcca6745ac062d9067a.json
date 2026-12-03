@@ -1,0 +1,23 @@
+{
+ "capability": "ocr",
+ "model": "lightonai/LightOnOCR-2-1B",
+ "label": "in-034-image-hi.jpg",
+ "synthetic_input": true,
+ "result": {
+  "entities": [
+   {
+    "text": "राठौर टेंटरप्राइजनेल\n\nदिनांक 02/12/2026\n\nरु. 55,590 /-\n\nUPI से भेना\n\n— महेंद्र राठौर\n\nSYNTHETIC - generated test data",
+    "label": "markdown",
+    "score": 1.0,
+    "start": null,
+    "end": null,
+    "bbox": null
+   }
+  ],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "model": "lightonai/LightOnOCR-2-1B"
+ }
+}

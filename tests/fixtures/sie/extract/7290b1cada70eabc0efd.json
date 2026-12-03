@@ -1,0 +1,20 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Goyal Supermarket\nDate 01/12/2026\nBill N",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "payer": "UPI",
+   "amount": "Rs 12,910",
+   "invoice": "1433",
+   "payment method": "UPI"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

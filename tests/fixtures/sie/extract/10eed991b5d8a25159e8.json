@@ -1,0 +1,17 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "गुप्ता नी\nदिनांक 02/12/2026\nरु. 10,000 /",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "10,000"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

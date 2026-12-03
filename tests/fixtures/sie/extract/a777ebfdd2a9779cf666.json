@@ -1,0 +1,17 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "नमस्कार, साईक रुपा ट्रेडर्स मधून बोलतोई,",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "14-32-67"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

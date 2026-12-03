@@ -1,0 +1,19 @@
+{
+ "capability": "transcribe",
+ "model": "openai/whisper-large-v3-turbo",
+ "label": "in-028-voice-mr.mp3",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": " नमस्कार, साईक रुपा ट्रेडर्स मधून बोलतोई, बिल 14-32-67 दिवस मुदत मिलेल का,",
+   "language": null,
+   "duration_ms": 9552
+  },
+  "model": "openai/whisper-large-v3-turbo"
+ }
+}

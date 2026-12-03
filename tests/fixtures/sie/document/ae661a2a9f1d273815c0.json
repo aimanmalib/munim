@@ -1,0 +1,18 @@
+{
+ "capability": "document",
+ "model": "docling",
+ "label": "in-047-pdf-en.pdf",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": "Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1248\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                    |    Debit |    Credit | Balance     |\n|------------|----------------------------------------------|----------|-----------|-------------|\n| 30-11-2026 | BIL/ELECTRICITY BOARD/1560910636             | 3,120.00 |           | 1,35,812.00 |\n| 30-11-2026 | NEFT CR-OKSB0708047-RAKESH T-payment         |          | 51,050.00 | 1,86,862.00 |\n| 01-12-2026 | UPI/CR/912712095139/GUPTA/YBL/payment        |          |  5,000.00 | 1,91,862.00 |\n| 02-12-2026 | UPI/CR/418084374233/NARESH B/IBL/inv1420 pmt |          |  9,020.00 | 2,00,882.00 |",
+   "markdown": "## Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1248\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                    |    Debit |    Credit | Balance     |\n|------------|----------------------------------------------|----------|-----------|-------------|\n| 30-11-2026 | BIL/ELECTRICITY BOARD/1560910636             | 3,120.00 |           | 1,35,812.00 |\n| 30-11-2026 | NEFT CR-OKSB0708047-RAKESH T-payment         |          | 51,050.00 | 1,86,862.00 |\n| 01-12-2026 | UPI/CR/912712095139/GUPTA/YBL/payment        |          |  5,000.00 | 1,91,862.00 |\n| 02-12-2026 | UPI/CR/418084374233/NARESH B/IBL/inv1420 pmt |          |  9,020.00 | 2,00,882.00 |"
+  },
+  "model": "docling"
+ }
+}

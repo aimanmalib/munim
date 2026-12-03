@@ -1,0 +1,18 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "पांडे प्रोविजन\nदिनांक 02/12/2026\nबिल नं.",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "payer": "UPI",
+   "amount": "1364\nरु. 20,000"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

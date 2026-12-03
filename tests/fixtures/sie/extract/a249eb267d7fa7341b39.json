@@ -1,0 +1,17 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "हाँ भैया, गुपता जी की तरफ से 20,000 रुपए",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "20,000"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

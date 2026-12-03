@@ -1,0 +1,23 @@
+{
+ "capability": "ocr",
+ "model": "lightonai/LightOnOCR-2-1B",
+ "label": "in-032-image-mr.jpg",
+ "synthetic_input": true,
+ "result": {
+  "entities": [
+   {
+    "text": "$\\text{ਇੰਗਲ਼ੇ ਟ੍ਰੇਡਸ}$\n\n$\\text{ਦਿਨਾਂਕ 02/12/2026}$\n\n$\\text{ਬਿਲ ਕਰ. INV-1239}$\n\n$\\text{ਰਕਕਮ ਰੋ 4,010}$\n\n$\\text{ਚੇਕ}$\n\n$\\text{— ਪ੍ਰਸ਼ਾਂਤ ਇੰਗਲ਼ੇ}$\n\nSYNTHETIC - generated test data",
+    "label": "markdown",
+    "score": 1.0,
+    "start": null,
+    "end": null,
+    "bbox": null
+   }
+  ],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "model": "lightonai/LightOnOCR-2-1B"
+ }
+}

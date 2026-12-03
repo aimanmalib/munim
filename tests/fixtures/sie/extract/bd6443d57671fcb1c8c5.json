@@ -1,0 +1,17 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "भैया अभी आठ हज़ार भेज रहा हूँ बिल INV-14",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "invoice": "INV-1436"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

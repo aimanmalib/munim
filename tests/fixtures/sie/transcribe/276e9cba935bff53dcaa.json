@@ -1,0 +1,19 @@
+{
+ "capability": "transcribe",
+ "model": "openai/whisper-large-v3-turbo",
+ "label": "in-023-voice-hi.mp3",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": " नमस्ते, मैं श्री कृष्ण स्टोर से गोपाल बोल रहा हूं। बिल नमबर 1437 का 6930 रुपए का पेमेंट आज कर दिया है।",
+   "language": null,
+   "duration_ms": 13200
+  },
+  "model": "openai/whisper-large-v3-turbo"
+ }
+}

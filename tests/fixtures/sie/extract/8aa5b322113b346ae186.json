@@ -1,0 +1,18 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "भाई साहब, बिल 1313 के पैसे देने में 30 द",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "payer": "1313",
+   "amount": "30"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

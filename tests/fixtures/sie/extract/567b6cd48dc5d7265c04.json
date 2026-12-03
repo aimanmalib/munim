@@ -1,0 +1,18 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Bill 1391 ke 3178 bhej diye, chillar adj",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "3178",
+   "invoice": "1391"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Agarwal Distributors\nDate 02/12/2026\nBil",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "payer": "Agarwal Distributors",
+   "invoice": "1446",
+   "payment method": "Cash"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

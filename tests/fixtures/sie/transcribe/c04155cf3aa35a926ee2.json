@@ -1,0 +1,19 @@
+{
+ "capability": "transcribe",
+ "model": "openai/whisper-large-v3-turbo",
+ "label": "in-029-voice-hi.mp3",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": " भाई साहब, साहु जनरल स्टोर से बोल रहा हूँ, बिल 1296 के पैसे 30 दिन बाद दूंगा, थोड़ा टाइम दे दो.",
+   "language": null,
+   "duration_ms": 12048
+  },
+  "model": "openai/whisper-large-v3-turbo"
+ }
+}

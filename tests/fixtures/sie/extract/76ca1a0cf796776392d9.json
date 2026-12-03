@@ -1,0 +1,17 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Abhi 5,000 hi ho paaye, bill INV-1421 me",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "5,000"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

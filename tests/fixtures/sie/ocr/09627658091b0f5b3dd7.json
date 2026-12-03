@@ -1,0 +1,23 @@
+{
+ "capability": "ocr",
+ "model": "lightonai/LightOnOCR-2-1B",
+ "label": "in-036-image-en.jpg",
+ "synthetic_input": true,
+ "result": {
+  "entities": [
+   {
+    "text": "Agarwal Distributors\n\nDate 02/12/2026\n\nBill No inv 1446\n\nRs 14,788/-\n\nless 2% early disc.\n\nCash\n\n— Manoj Agarwal\n\nSYNTHETIC - generated test data",
+    "label": "markdown",
+    "score": 1.0,
+    "start": null,
+    "end": null,
+    "bbox": null
+   }
+  ],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "model": "lightonai/LightOnOCR-2-1B"
+ }
+}

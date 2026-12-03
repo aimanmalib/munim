@@ -1,0 +1,19 @@
+{
+ "capability": "transcribe",
+ "model": "openai/whisper-large-v3-turbo",
+ "label": "in-025-voice-hi.mp3",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": " भाईया, ठाकुर एजनसी से बोल रहा हूँ. अभी 8000 भेजे हैं, बिल 1444 के लिए बाकी अगले हफते.",
+   "language": null,
+   "duration_ms": 12000
+  },
+  "model": "openai/whisper-large-v3-turbo"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "शिंदे ननरल स्टोअर्स\nदिजांक 02/12/2026\nबि",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "₹ 18,972",
+   "payment method": "UPI"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

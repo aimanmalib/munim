@@ -1,0 +1,14 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "ओम साई प्रोविजन स्मधून बोलतों, बिल 1447 ",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "model": "fastino/gliner2-large-v1"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "capability": "document",
+ "model": "docling",
+ "label": "in-045-pdf-en.pdf",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": "Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1246\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                     |    Debit |    Credit |   Balance |\n|------------|-----------------------------------------------|----------|-----------|-----------|\n| 29-11-2026 | BIL/ELECTRICITY BOARD/9519342067              | 3,120.00 |           | 38,041.00 |\n| 29-11-2026 | UPI/CR/882708742943/RAHUL S/OKSBI/INV-1266    |          | 54,470.00 | 92,511.00 |\n| 30-11-2026 | UPI/CR/259636304425/LOKHANDE KIRANA/AXL/goods |          |  5,790.00 | 98,301.00 |\n| 01-12-2026 | NEFT DR-TRANSPORT CO-freight                  | 6,400.00 |           | 91,901.00 |\n| 01-12-2026 | UPI/CR/857309318569/POOJA P/OKSBI/goods       |          |  7,330.00 | 99,231.00 |",
+   "markdown": "## Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1246\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                     |    Debit |    Credit |   Balance |\n|------------|-----------------------------------------------|----------|-----------|-----------|\n| 29-11-2026 | BIL/ELECTRICITY BOARD/9519342067              | 3,120.00 |           | 38,041.00 |\n| 29-11-2026 | UPI/CR/882708742943/RAHUL S/OKSBI/INV-1266    |          | 54,470.00 | 92,511.00 |\n| 30-11-2026 | UPI/CR/259636304425/LOKHANDE KIRANA/AXL/goods |          |  5,790.00 | 98,301.00 |\n| 01-12-2026 | NEFT DR-TRANSPORT CO-freight                  | 6,400.00 |           | 91,901.00 |\n| 01-12-2026 | UPI/CR/857309318569/POOJA P/OKSBI/goods       |          |  7,330.00 | 99,231.00 |"
+  },
+  "model": "docling"
+ }
+}

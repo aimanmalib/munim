@@ -1,0 +1,135 @@
+{
+ "note": "Extraction accuracy on the synthetic corpus; SIE answers replayed from tests/fixtures/sie (recorded live).",
+ "models": {
+  "transcribe": "openai/whisper-large-v3-turbo",
+  "ocr": "lightonai/LightOnOCR-2-1B",
+  "document": "docling",
+  "extract": "fastino/gliner2-large-v1"
+ },
+ "results": {
+  "sie": {
+   "dev": {
+    "items": 19,
+    "claims": 28,
+    "language": [
+     19,
+     19
+    ],
+    "fields": {
+     "type": [
+      28,
+      28
+     ],
+     "amount": [
+      25,
+      25
+     ],
+     "invoice_ref": [
+      28,
+      28
+     ],
+     "date": [
+      27,
+      28
+     ]
+    },
+    "misses": [
+     "in-024#0 date"
+    ]
+   },
+   "eval": {
+    "items": 30,
+    "claims": 44,
+    "language": [
+     29,
+     30
+    ],
+    "fields": {
+     "type": [
+      44,
+      44
+     ],
+     "amount": [
+      41,
+      41
+     ],
+     "invoice_ref": [
+      42,
+      44
+     ],
+     "date": [
+      43,
+      44
+     ]
+    },
+    "misses": [
+     "in-023#0 date",
+     "in-026#0 invoice_ref",
+     "in-028#0 invoice_ref"
+    ]
+   }
+  },
+  "rules": {
+   "dev": {
+    "items": 19,
+    "claims": 28,
+    "language": [
+     19,
+     19
+    ],
+    "fields": {
+     "type": [
+      28,
+      28
+     ],
+     "amount": [
+      25,
+      25
+     ],
+     "invoice_ref": [
+      28,
+      28
+     ],
+     "date": [
+      27,
+      28
+     ]
+    },
+    "misses": [
+     "in-024#0 date"
+    ]
+   },
+   "eval": {
+    "items": 30,
+    "claims": 44,
+    "language": [
+     29,
+     30
+    ],
+    "fields": {
+     "type": [
+      44,
+      44
+     ],
+     "amount": [
+      41,
+      41
+     ],
+     "invoice_ref": [
+      42,
+      44
+     ],
+     "date": [
+      43,
+      44
+     ]
+    },
+    "misses": [
+     "in-023#0 date",
+     "in-026#0 invoice_ref",
+     "in-028#0 invoice_ref"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "capability": "transcribe",
+ "model": "openai/whisper-large-v3-turbo",
+ "label": "in-027-voice-hi.mp3",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": " हाँ भैया, गुपता जी की तरफ से 20,000 रुपए भेजे हैं, देख लेना.",
+   "language": null,
+   "duration_ms": 6384
+  },
+  "model": "openai/whisper-large-v3-turbo"
+ }
+}

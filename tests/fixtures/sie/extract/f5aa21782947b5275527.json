@@ -1,0 +1,9 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "नमस्ते, मैं श्री कृष्ण स्टोर से गोपाल बो",
+ "synthetic_input": true,
+ "result": {
+  "error": "ServerError: The model ran, but the response could not be returned because of an internal error. You can retry the request."
+ }
+}

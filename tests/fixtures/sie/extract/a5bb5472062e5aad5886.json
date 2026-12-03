@@ -1,0 +1,19 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Kal tak 89000 ka maal bhej do udhaar pe,",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "payer": "Anil ji",
+   "amount": "89000",
+   "payment method": "next month"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

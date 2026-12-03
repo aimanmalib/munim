@@ -1,0 +1,17 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "गुप्ता जी की तरफ़ से 10000 रुपये भेजे है",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "10000"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

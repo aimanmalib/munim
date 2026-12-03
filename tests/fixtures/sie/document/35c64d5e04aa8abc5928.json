@@ -1,0 +1,18 @@
+{
+ "capability": "document",
+ "model": "docling",
+ "label": "in-048-pdf-en.pdf",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": "Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1249\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                             |    Debit |    Credit | Balance     |\n|------------|-------------------------------------------------------|----------|-----------|-------------|\n| 30-11-2026 | NEFT CR-OKHD0906584-GANESH B-payment INV-1426         |          | 60,470.00 | 1,72,795.00 |\n| 01-12-2026 | NEFT DR-TRANSPORT CO-freight                          | 6,400.00 |           | 1,66,395.00 |\n| 01-12-2026 | NEFT CR-AXL0518280-RAHUL S-bill 1258                  |          |  4,785.00 | 1,71,180.00 |\n| 02-12-2026 | BIL/ELECTRICITY BOARD/5621304415                      | 3,120.00 |           | 1,68,060.00 |\n| 02-12-2026 | UPI/CR/875176604389/VINOD DESHMUKH/OKHDFCBANK/payment |          | 46,030.00 | 2,14,090.00 |",
+   "markdown": "## Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1249\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                             |    Debit |    Credit | Balance     |\n|------------|-------------------------------------------------------|----------|-----------|-------------|\n| 30-11-2026 | NEFT CR-OKHD0906584-GANESH B-payment INV-1426         |          | 60,470.00 | 1,72,795.00 |\n| 01-12-2026 | NEFT DR-TRANSPORT CO-freight                          | 6,400.00 |           | 1,66,395.00 |\n| 01-12-2026 | NEFT CR-AXL0518280-RAHUL S-bill 1258                  |          |  4,785.00 | 1,71,180.00 |\n| 02-12-2026 | BIL/ELECTRICITY BOARD/5621304415                      | 3,120.00 |           | 1,68,060.00 |\n| 02-12-2026 | UPI/CR/875176604389/VINOD DESHMUKH/OKHDFCBANK/payment |          | 46,030.00 | 2,14,090.00 |"
+  },
+  "model": "docling"
+ }
+}

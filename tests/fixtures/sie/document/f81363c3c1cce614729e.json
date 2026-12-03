@@ -1,0 +1,18 @@
+{
+ "capability": "document",
+ "model": "docling",
+ "label": "in-049-pdf-en.pdf",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": "Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1250\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                          |     Debit |    Credit |   Balance |\n|------------|----------------------------------------------------|-----------|-----------|-----------|\n| 29-11-2026 | UPI/DR/4112878321/SHOP RENT/HDFC/rent              | 18,000.00 |           | 58,405.00 |\n| 29-11-2026 | NEFT CR-YBL0533250-AMIT P-PAYMENT                  |           |  5,640.00 | 64,045.00 |\n| 30-11-2026 | UPI/CR/741215411095/WAGHMARE STORES/PAYTM/INV-1358 |           | 21,960.00 | 86,005.00 |\n| 01-12-2026 | BIL/ELECTRICITY BOARD/7161905376                   |  3,120.00 |           | 82,885.00 |\n| 01-12-2026 | NEFT CR-OKAX0142096-MAHENDRA R-inv1306 pmt         |           |  5,000.00 | 87,885.00 |",
+   "markdown": "## Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1250\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                          |     Debit |    Credit |   Balance |\n|------------|----------------------------------------------------|-----------|-----------|-----------|\n| 29-11-2026 | UPI/DR/4112878321/SHOP RENT/HDFC/rent              | 18,000.00 |           | 58,405.00 |\n| 29-11-2026 | NEFT CR-YBL0533250-AMIT P-PAYMENT                  |           |  5,640.00 | 64,045.00 |\n| 30-11-2026 | UPI/CR/741215411095/WAGHMARE STORES/PAYTM/INV-1358 |           | 21,960.00 | 86,005.00 |\n| 01-12-2026 | BIL/ELECTRICITY BOARD/7161905376                   |  3,120.00 |           | 82,885.00 |\n| 01-12-2026 | NEFT CR-OKAX0142096-MAHENDRA R-inv1306 pmt         |           |  5,000.00 | 87,885.00 |"
+  },
+  "model": "docling"
+ }
+}

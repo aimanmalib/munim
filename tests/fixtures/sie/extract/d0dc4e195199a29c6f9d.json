@@ -1,0 +1,18 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Please dispatch our next order worth 59.",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "59.1k",
+   "payment method": "credit"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Gupta ji ki taraf se ₹15,000 bheje hain,",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "payer": "Gupta ji",
+   "amount": "₹15,000"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

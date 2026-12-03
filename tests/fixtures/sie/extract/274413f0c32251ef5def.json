@@ -1,0 +1,9 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "भाईया, ठाकुर एजनसी से बोल रहा हूँ. अभी 8",
+ "synthetic_input": true,
+ "result": {
+  "error": "ServerError: The model ran, but the response could not be returned because of an internal error. You can retry the request."
+ }
+}

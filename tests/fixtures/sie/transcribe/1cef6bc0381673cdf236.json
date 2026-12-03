@@ -1,0 +1,19 @@
+{
+ "capability": "transcribe",
+ "model": "openai/whisper-large-v3-turbo",
+ "label": "in-026-voice-mr.mp3",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": " पातील प्रोविजन स्टोर्स मधून बोलतों आत्ता पाच हजार पाठवले आहेद बिल चवदाशे एकतिस साथी बाकी पुर्चा आठवन्यात।",
+   "language": null,
+   "duration_ms": 10800
+  },
+  "model": "openai/whisper-large-v3-turbo"
+ }
+}

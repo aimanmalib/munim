@@ -1,0 +1,19 @@
+{
+ "capability": "transcribe",
+ "model": "openai/whisper-large-v3-turbo",
+ "label": "in-030-voice-mr.mp3",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": " ओम साई प्रोविजन स्मधून बोलतों, बिल 1447 मधे 5 बॉक्स कमी आले, 1000 रुपैंची क्रेडित नोट गया,",
+   "language": null,
+   "duration_ms": 10872
+  },
+  "model": "openai/whisper-large-v3-turbo"
+ }
+}

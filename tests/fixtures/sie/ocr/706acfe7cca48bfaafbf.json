@@ -1,0 +1,23 @@
+{
+ "capability": "ocr",
+ "model": "lightonai/LightOnOCR-2-1B",
+ "label": "in-035-image-mr.jpg",
+ "synthetic_input": true,
+ "result": {
+  "entities": [
+   {
+    "text": "शिंदे ननरल स्टोअर्स\n\nदिजांक 02/12/2026\n\nबिल क्र. #1281\n\nरक्कम ₹ 18,972\n\nUPI ने पाठवले\n\n— राहुल शिंदे\n\nSYNTHETIC - generated test data",
+    "label": "markdown",
+    "score": 1.0,
+    "start": null,
+    "end": null,
+    "bbox": null
+   }
+  ],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "model": "lightonai/LightOnOCR-2-1B"
+ }
+}

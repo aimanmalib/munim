@@ -1,0 +1,9 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "पातील प्रोविजन स्टोर्स मधून बोलतों आत्ता",
+ "synthetic_input": true,
+ "result": {
+  "error": "ServerError: The model ran, but the response could not be returned because of an internal error. You can retry the request."
+ }
+}

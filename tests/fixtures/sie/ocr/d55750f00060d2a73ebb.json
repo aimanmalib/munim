@@ -1,0 +1,23 @@
+{
+ "capability": "ocr",
+ "model": "lightonai/LightOnOCR-2-1B",
+ "label": "in-037-image-hi.jpg",
+ "synthetic_input": true,
+ "result": {
+  "entities": [
+   {
+    "text": "पांडे प्रोविजन\n\nदिनांक 02/12/2026\n\nबिल नं. 1364\n\nरु. 20,000 /-\n\nUPI से भेना\n\n— अरविंद्ध पांडे\n\nSYNTHETIC - generated test data",
+    "label": "markdown",
+    "score": 1.0,
+    "start": null,
+    "end": null,
+    "bbox": null
+   }
+  ],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "model": "lightonai/LightOnOCR-2-1B"
+ }
+}

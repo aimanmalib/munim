@@ -1,0 +1,19 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Bill inv 1366 me 5 carton kam aaye the, ",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "500",
+   "invoice": "1366",
+   "payment method": "credit note"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

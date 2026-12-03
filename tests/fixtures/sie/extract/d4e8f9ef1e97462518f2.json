@@ -1,0 +1,17 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "बिल #1450 साठी अजून 10 दिवस मुदत द्या, प",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "10 दिवस"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

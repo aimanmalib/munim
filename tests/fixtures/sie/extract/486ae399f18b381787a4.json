@@ -1,0 +1,20 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "Bhaiya bill inv 1443 ka payment 30020 GP",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "payer": "Bhaiya",
+   "amount": "30020",
+   "invoice": "1443",
+   "payment method": "GPay"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

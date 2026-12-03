@@ -1,0 +1,194 @@
+# Words and column names Munim's readers and normalisers recognise. Extend here; code holds no word lists.
+
+upi_success_status = ["SUCCESS", "COMPLETED", "CREDIT", "CR"]
+
+# Canonical field -> header names seen in UPI / bank exports (lower-case).
+[upi_columns]
+date = ["date", "txn date", "transaction date", "value date"]
+time = ["time", "txn time"]
+txn = ["transaction id", "txn id", "transaction ref"]
+utr = ["utr", "rrn", "utr no", "reference no"]
+payer = ["payer name", "payer", "from", "name", "remitter"]
+vpa = ["payer vpa", "vpa", "upi id", "from vpa"]
+amount = ["amount (inr)", "amount", "credit", "credit amount", "amount inr"]
+status = ["status"]
+remark = ["remarks", "remark", "note", "narration", "description"]
+
+# Marker words decide the language once the script is known. Devanagari: Marathi vs Hindi; Latin: Hinglish vs English.
+[language_markers]
+mr = ["आहेत", "आहे", "कडून", "साठी", "मधून", "पाठवले", "पाठवतो", "द्या", "चे", "बोलतोय", "रुपयांची", "मध्ये", "अजून", "दिवस",
+      "मुदत", "रक्कम", "क्र", "रोख", "करा", "जुन्या", "बिलात", "पुढच्या", "आठवड्यात", "देतो", "सध्या", "आत्ता", "लागतील", "थोडी",
+      "द्यायला", "आले", "कमी", "मिळेल", "का", "मी", "वर", "सूट", "वजा", "ने", "नमस्कार"]
+hi = ["है", "हैं", "का", "के", "की", "से", "रहा", "दिया", "दिए", "भेजे", "भेजा", "लिए", "दो", "हूँ", "हूं", "कर", "में", "देना",
+      "लेना", "बाकी", "अगले", "हफ्ते", "दूँगा", "भैया", "भाई", "साहब", "नमस्ते", "नकद", "नं", "जी", "तरफ़", "तरफ", "रुपये", "दिन",
+      "और", "लगेंगे", "थोड़ा", "टाइम", "मैं", "छूट", "घटाकर", "बोल", "पैसे", "पेमेंट", "हाँ", "देख"]
+hinglish = ["bhai", "bhaiya", "kar", "diya", "diye", "hai", "hain", "ke", "ka", "ki", "kal", "bhej", "bheja", "bheje", "do", "ji",
+            "de", "lo", "lena", "dena", "aaj", "abhi", "baaki", "baki", "paaye", "jama", "kaat", "kyunki", "din", "andar", "aur",
+            "maal", "udhaar", "tak", "taraf", "se", "naye", "purana", "hisaab", "pehle", "kam", "aaye", "bana", "mahine", "liye",
+            "chillar", "mein", "me", "subah", "karo", "dena"]
+
+# Number words (Hindi, Marathi, romanised). Spelling variants are listed; nukta and chandrabindu are folded before lookup.
+[number_words.units]
+"एक" = 1
+"दो" = 2
+"दोन" = 2
+"तीन" = 3
+"चार" = 4
+"पांच" = 5
+"पाच" = 5
+"छह" = 6
+"छः" = 6
+"सहा" = 6
+"सात" = 7
+"आठ" = 8
+"नौ" = 9
+"नऊ" = 9
+"दस" = 10
+"दहा" = 10
+"ग्यारह" = 11
+"अकरा" = 11
+"बारह" = 12
+"बारा" = 12
+"तेरह" = 13
+"तेरा" = 13
+"चौदह" = 14
+"चौदा" = 14
+"पंद्रह" = 15
+"पंधरा" = 15
+"सोलह" = 16
+"सोळा" = 16
+"सत्रह" = 17
+"सतरा" = 17
+"अठारह" = 18
+"अठरा" = 18
+"उन्नीस" = 19
+"एकोणीस" = 19
+"बीस" = 20
+"वीस" = 20
+"पच्चीस" = 25
+"पंचवीस" = 25
+"तीस" = 30
+"चालीस" = 40
+"चाळीस" = 40
+"पचास" = 50
+"पन्नास" = 50
+"साठ" = 60
+"सत्तर" = 70
+"अस्सी" = 80
+"ऐंशी" = 80
+"नब्बे" = 90
+"नव्वद" = 90
+"डेढ़" = 1.5
+"दीड" = 1.5
+"ढाई" = 2.5
+"अडीच" = 2.5
+ek = 1
+do = 2
+teen = 3
+char = 4
+paanch = 5
+panch = 5
+chhe = 6
+saat = 7
+aath = 8
+nau = 9
+das = 10
+gyarah = 11
+barah = 12
+bara = 12
+pandrah = 15
+bees = 20
+pachees = 25
+tees = 30
+chalis = 40
+pachas = 50
+dedh = 1.5
+dhai = 2.5
+
+[number_words.multipliers]
+"सौ" = 100
+"शंभर" = 100
+"हजार" = 1000
+"हज़ार" = 1000
+"लाख" = 100000
+"करोड़" = 10000000
+"कोटी" = 10000000
+sau = 100
+hazar = 1000
+hazaar = 1000
+thousand = 1000
+lakh = 100000
+lac = 100000
+crore = 10000000
+
+[amounts]
+# Markers that say "the number next to me is money".
+currency_before = ["₹", "rs", "rs.", "inr", "रु", "रु.", "रक्कम"]
+currency_after = ["रुपये", "रुपए", "रुपया", "रुपयांची", "रुपयांचे", "rupees", "rupaye", "rs", "/-"]
+# Suffix multipliers on digits: 12.4k, 1.2 lakh, 3 हजार.
+suffix = { k = 1000, K = 1000, l = 100000, lakh = 100000, lac = 100000, "हजार" = 1000, "हज़ार" = 1000, "लाख" = 100000 }
+# Smallest number that can be a payment amount (filters "5 carton", "15 din", "2%").
+min_inr = 100
+# A number directly followed by one of these is a count, a duration or a rate, never money.
+not_money_after = ["din", "dino", "days", "day", "दिन", "दिनों", "दिवस", "carton", "cartons", "box", "boxes", "बॉक्स", "डिब्बे",
+                   "%", "percent", "pcs", "piece", "baje", "बजे"]
+
+[refs]
+# Words that introduce an invoice number. The number after them (digits, optional INV- prefix) is the reference.
+keywords = ["inv", "invoice", "bill", "bill no", "bill no.", "bill number", "बिल", "बिल नं", "बिल नंबर", "बिल क्र", "बिलात",
+            "नंबर", "क्र", "#", "for"]
+# Filler words allowed between the keyword and the number ("bill no.", "बिल नमबर" as Whisper spells it, "बिल क्र.").
+fillers = ["no.", "no", "number", "नं.", "नं", "क्र.", "क्र", "नंबर", "नमबर", "नम्बर", "कर.", "कर"]
+prefix = "INV-"
+digits = [3, 5]
+
+[dates]
+# Relative day words, resolved against the message date (or [synth] today when a message carries no date).
+offsets = { aaj = 0, today = 0, "आज" = 0, kal = -1, yesterday = -1, "कल" = -1, "काल" = -1, parso = -2, "परसों" = -2, "परवा" = -2 }
+
+
+[statement]
+# Bank statement tables (docling markdown). Header words find the columns; credit lines become payment rows.
+date_headers = ["date", "txn date", "value date"]
+narration_headers = ["narration", "description", "particulars", "details"]
+credit_headers = ["credit", "deposit", "cr"]
+# Narration layouts with named groups (utr, payer, bank, remark). First match wins.
+narration_patterns = [
+  '^UPI/CR/(?P<utr>\d+)/(?P<payer>[^/]+)/(?P<bank>[^/]*)/(?P<remark>.*)$',
+  '^(?:NEFT|IMPS|RTGS)[ -]CR-(?P<utr>[A-Z0-9]+)-(?P<payer>[^-]+)-?(?P<remark>.*)$',
+]
+
+[ocr]
+# Scripts OCR sometimes answers in for Devanagari handwriting; transliterated back to Devanagari before parsing.
+foreign_scripts = ["GURMUKHI", "GUJARATI", "BENGALI"]
+# Label line printed on every synthetic slip/statement; recorded as a flag and removed from the text.
+synthetic_label = "SYNTHETIC - generated test data"
+
+# What a message is about. Checked in order dispute -> credit_request -> payment; a phrase match anywhere decides.
+[intents]
+dispute = ["credit note", "क्रेडिट नोट", "kam aaye", "कम आए", "कमी आले", "short supply", "damaged", "wrong rate", "galat", "टूटा"]
+credit_request = ["din aur", "दिन और", "अजून", "मुदत", "time de do", "टाइम दे", "udhaar", "उधार", "on credit", "dispatch",
+                  "maal bhej", "more time", "extension", "बाद दूँगा", "बाद दूंगा", "लगेंगे", "लागतील", "मिळेल का"]
+order = ["dispatch", "maal bhej", "next order", "order worth", "माल भेज", "ऑर्डर"]
+
+# Extra facts a message states about a payment; decide.py weighs them against the rules.
+[flags]
+partial = ["baaki", "baki", "बाकी", "remaining", "balance next", "abhi", "अभी", "सध्या", "आत्ता", "ho paaye"]
+early_discount = ["early payment discount", "cash discount", "2%", "छूट घटाकर", "सूट वजा", "early disc"]
+rounded = ["chillar", "rounded", "round off", "छुट्टे", "सुट्टे"]
+
+# Where a sender names themselves. Each pattern's group "name" is a payer hint for ledger matching (P3).
+[payer]
+intro_patterns = [
+  '(?:मैं|मी)?\s*(?P<name>[ऀ-ॿ ]{3,40}?)\s+(?:से|मधून|मधुन|कडून)\s+(?:\S+\s+)?(?:बोल|बोलतो|बोलतोय|बोलतों|बोलतोई)',
+  '(?P<name>[ऀ-ॿ ]{3,40}?)\s+(?:कडून|की तरफ से|की तरफ़ से)',
+  'this is (?P<name>[A-Za-z .]{3,40}?) from (?P<firm>[A-Za-z .&]{3,40}?)[.,]',
+  '(?P<name>[A-Za-z .]{3,30}?) (?:ji )?ki taraf se',
+  '^(?P<name>[A-Za-z]+) here\b',
+]
+# Signature at the end of a message or slip: "- Sahu ji", "— रमेश गुप्ता", "Regards, Verma Super Mart".
+signature_patterns = ['(?:^|\s)[-—]\s*(?P<name>[^\n\-—]{2,40})\s*$', 'Regards,\s*(?P<name>[^\n]{2,40})$']
+# Leading words dropped from a captured name ("नमस्ते, मैं ...").
+# Words that are never a payer even when a model or pattern offers them (payment modes, forms of address).
+not_names = ["upi", "नकद", "रोख", "चेक", "cash", "cheque", "gpay", "phonepe", "paytm", "neft", "imps", "bhai", "bhaiya", "भैया"]
+strip_words = ["नमस्ते", "नमस्कार", "मैं", "मी", "हाँ", "भैया", "भाई", "साहब", "भाईया", "hi", "hello"]

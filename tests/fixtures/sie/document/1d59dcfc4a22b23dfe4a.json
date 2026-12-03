@@ -1,0 +1,18 @@
+{
+ "capability": "document",
+ "model": "docling",
+ "label": "in-046-pdf-en.pdf",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "text": "Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1247\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                           |     Debit |    Credit | Balance     |\n|------------|-----------------------------------------------------|-----------|-----------|-------------|\n| 30-11-2026 | UPI/DR/8712934398/SHOP RENT/HDFC/rent               | 18,000.00 |           | 57,285.00   |\n| 30-11-2026 | NEFT CR-OKAX0864295-MAHENDRA RATHORE-bill 1388      |           | 16,560.00 | 73,845.00   |\n| 01-12-2026 | NEFT DR-TRANSPORT CO-freight                        |  6,400.00 |           | 67,445.00   |\n| 01-12-2026 | UPI/CR/814793232023/NARESH B/IBL/inv1406 pmt        |           | 12,000.00 | 79,445.00   |\n| 02-12-2026 | BIL/ELECTRICITY BOARD/3880877840                    |  3,120.00 |           | 76,325.00   |\n| 02-12-2026 | UPI/CR/347028310139/WAGHMARE STORES/PAYTM/bill 1360 |           | 28,170.00 | 1,04,495.00 |",
+   "markdown": "## Demo Co-operative Bank - Statement of Account\n\nAccount holder: Munim Demo Distributors (synthetic)   A/c: XXXXXX1247\n\nSYNTHETIC - generated test data\n\n| Date       | Narration                                           |     Debit |    Credit | Balance     |\n|------------|-----------------------------------------------------|-----------|-----------|-------------|\n| 30-11-2026 | UPI/DR/8712934398/SHOP RENT/HDFC/rent               | 18,000.00 |           | 57,285.00   |\n| 30-11-2026 | NEFT CR-OKAX0864295-MAHENDRA RATHORE-bill 1388      |           | 16,560.00 | 73,845.00   |\n| 01-12-2026 | NEFT DR-TRANSPORT CO-freight                        |  6,400.00 |           | 67,445.00   |\n| 01-12-2026 | UPI/CR/814793232023/NARESH B/IBL/inv1406 pmt        |           | 12,000.00 | 79,445.00   |\n| 02-12-2026 | BIL/ELECTRICITY BOARD/3880877840                    |  3,120.00 |           | 76,325.00   |\n| 02-12-2026 | UPI/CR/347028310139/WAGHMARE STORES/PAYTM/bill 1360 |           | 28,170.00 | 1,04,495.00 |"
+  },
+  "model": "docling"
+ }
+}

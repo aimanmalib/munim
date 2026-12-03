@@ -8,6 +8,10 @@ budget_usd = 3.00
 # From the gateway rate book (POST /v1/estimate -> usd_per_credit = 1/100000).
 usd_per_credit = 0.00001
 call_log = "state/sie-calls.jsonl"
+# Recorded SIE answers (record/replay). Offline runs and tests read only from here.
+fixtures_dir = "tests/fixtures/sie"
+# Attempts per live SIE request before giving up (backoff 1 s, 2 s, ...).
+retries = 3
 
 # One Serverless model per capability. Chosen from the live catalogue probe (docs/evidence/sie-models.json, ADR 0002).
 [sie.models]

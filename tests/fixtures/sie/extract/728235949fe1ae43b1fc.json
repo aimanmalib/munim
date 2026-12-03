@@ -1,0 +1,18 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "बिल INV-1427 मध्ये ५ बॉक्स कमी आले, 2,30",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "2,300",
+   "invoice": "INV-1427"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

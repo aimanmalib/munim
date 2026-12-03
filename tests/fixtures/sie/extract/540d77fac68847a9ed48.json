@@ -1,0 +1,17 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "भाई साहब, साहु जनरल स्टोर से बोल रहा हूँ",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "30"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}

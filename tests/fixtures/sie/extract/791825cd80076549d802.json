@@ -1,0 +1,17 @@
+{
+ "capability": "extract",
+ "model": "fastino/gliner2-large-v1",
+ "label": "₹28,180 रुपये भेज दिए हैं, पुराने बिल मे",
+ "synthetic_input": true,
+ "result": {
+  "entities": [],
+  "relations": [],
+  "classifications": [],
+  "objects": [],
+  "id": "item-0",
+  "data": {
+   "amount": "₹28,180"
+  },
+  "model": "fastino/gliner2-large-v1"
+ }
+}
