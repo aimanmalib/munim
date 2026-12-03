@@ -1,0 +1,13 @@
+# Munim: ringkasan Bahasa Melayu
+
+Munim ialah ejen terimaan bayaran untuk pengedar kecil di India. Setiap petang kerani akaun (*munim*) perlu tahu siapa sudah
+membayar apa: teks WhatsApp dalam Hinglish, nota suara dalam Hindi dan Marathi, gambar slip tulisan tangan, eksport UPI dan penyata
+bank. Munim membaca kelima-lima format itu dengan model SIE, menukarnya kepada rekod bertaip (amaun, tarikh, nombor bil), memadankan
+pengirim dengan pelanggan dalam lejar berserta tahap keyakinan, dan BERTANYA bila tidak pasti (cth dua kedai «Gupta»).
+
+Keputusan (terima, separa, tahan, tanya) dibuat ikut peraturan kredit dalam `config/rules.toml` dan sejarah bayaran pelanggan,
+dengan sebab bertulis. Balasan ditulis dalam bahasa pengirim dan mesti lulus model guard SIE serta semakan polisi sebelum boleh
+dihantar. Apa-apa yang menggerakkan wang (lanjutan kredit, hapus kira) menunggu kelulusan pemilik; tiada apa-apa dihantar keluar.
+
+Semua data ialah sintetik (nama, telefon, UPI, suara dan tulisan tangan direka). Angka penuh, cara menjalankan dan had:
+[README.md](README.md). Peti kelulusan statik ada dalam bahasa Inggeris (`site/index.html`) dan Hindi (`site/hi.html`).
