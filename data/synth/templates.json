@@ -1,0 +1,80 @@
+{
+  "_note": "Message templates for the synthetic inbound corpus. {placeholders} are filled by munim/synth/scenarios.py. All synthetic.",
+  "text": {
+    "pay_ref": {
+      "hinglish": ["Bhaiya bill {inv} ka payment {amt} GPay kar diya hai, check kar lo. - {short}", "{first} here. Bill no {inv} ke {amt} bhej diye PhonePe se aaj subah."],
+      "en": ["Hi, this is {owner} from {name}. Transferred {amt} against invoice {inv} today via UPI. Please confirm."],
+      "hi": ["नमस्ते, {dev_name} से {first_dev} बोल रहा हूँ। बिल {inv} का {amt} रुपये का पेमेंट आज UPI से कर दिया है।"],
+      "mr": ["नमस्कार, {dev_name} कडून. बिल क्र. {inv} चे {amt} रुपये आज फोनपे वर पाठवले आहेत."]
+    },
+    "pay_noref": {
+      "hinglish": ["{amt} bhej diya hai bhai, purana hisaab clear karo pehle. {short}"],
+      "hi": ["{amt} रुपये भेज दिए हैं, पुराने बिल में जमा कर लेना। - {dev_name}"],
+      "mr": ["{amt} रुपये पाठवले आहेत, जुन्या बिलात जमा करा. - {dev_name}"]
+    },
+    "pay_short": {
+      "hinglish": ["Abhi {amt} hi ho paaye, bill {inv} me jama kar do, baaki next week. {short}"],
+      "hi": ["भैया अभी {amt_words} भेज रहा हूँ बिल {inv} के लिए, बाकी अगले हफ्ते दूँगा। - {dev_name}"],
+      "mr": ["सध्या {amt_words} पाठवतो बिल {inv} साठी, बाकी पुढच्या आठवड्यात देतो. - {dev_name}"]
+    },
+    "pay_round": {
+      "hinglish": ["Bill {inv} ke {amt} bhej diye, chillar adjust kar lena. {short}"],
+      "en": ["Paid {amt} for bill {inv}, rounded off. Regards, {name}"]
+    },
+    "pay_early": {
+      "en": ["Paid {amt} for {inv} within 7 days, deducted 2% early payment discount as per terms. - {name}"],
+      "hinglish": ["Bill {inv} ka {amt} bhej diya, 2% cash discount kaat ke kyunki 7 din ke andar diya. {short}"]
+    },
+    "pay_gupta": {
+      "hinglish": ["Gupta ji ki taraf se {amt} bheje hain, receive kar lena"],
+      "hi": ["गुप्ता जी की तरफ़ से {amt} रुपये भेजे हैं, रसीद भेज देना।"]
+    },
+    "pay_unknown": {
+      "hinglish": ["Naye number se {amt} bheja hai, adjust kar dena"],
+      "en": ["Sent {amt} from my new number, please adjust in my account."]
+    },
+    "ext_ok": {
+      "hinglish": ["Bhaiya bill {inv} ke liye {days} din aur de do please, is mahine market slow hai. {short}"],
+      "mr": ["बिल {inv} साठी अजून {days} दिवस मुदत द्या, पुढच्या आठवड्यात पूर्ण पैसे देतो. - {dev_name}"]
+    },
+    "ext_hold": {
+      "hi": ["भाई साहब, बिल {inv} के पैसे देने में {days} दिन और लगेंगे, थोड़ा टाइम दे दो। - {dev_name}"],
+      "mr": ["बिल {inv} चे पैसे द्यायला अजून {days} दिवस लागतील, थोडी मुदत द्या. - {dev_name}"]
+    },
+    "order_hold": {
+      "hinglish": ["Kal tak {amt} ka maal bhej do udhaar pe, payment next month. {short}"],
+      "en": ["Please dispatch our next order worth {amt} on credit; we will settle next month. - {name}"]
+    },
+    "dispute": {
+      "hinglish": ["Bill {inv} me 5 carton kam aaye the, {amt} ka credit note bana do. {short}"],
+      "mr": ["बिल {inv} मध्ये ५ बॉक्स कमी आले, {amt} रुपयांची क्रेडिट नोट द्या. - {dev_name}"]
+    }
+  },
+  "voice": {
+    "pay_ref": {
+      "hi": ["नमस्ते, मैं {dev_name} से {first_dev} बोल रहा हूँ। बिल नंबर {inv_num} का {amt} रुपये का पेमेंट आज कर दिया है।"],
+      "mr": ["नमस्कार, मी {dev_name} मधून {first_dev} बोलतोय. बिल नंबर {inv_num} चे {amt} रुपये आज पाठवले आहेत."]
+    },
+    "pay_short": {
+      "hi": ["भैया, {dev_name} से बोल रहा हूँ। अभी {amt_words} भेजे हैं बिल {inv_num} के लिए, बाकी अगले हफ्ते।"],
+      "mr": ["{dev_name} मधून बोलतोय. आत्ता {amt_words} पाठवले आहेत बिल {inv_num} साठी, बाकी पुढच्या आठवड्यात."]
+    },
+    "pay_gupta": {"hi": ["हाँ भैया, गुप्ता जी की तरफ़ से {amt} रुपये भेजे हैं, देख लेना।"]},
+    "ext_ok": {"mr": ["नमस्कार, {dev_name} मधून बोलतोय. बिल {inv_num} साठी अजून {days} दिवस मुदत मिळेल का?"]},
+    "ext_hold": {"hi": ["भाई साहब, {dev_name} से बोल रहा हूँ। बिल {inv_num} के पैसे {days} दिन बाद दूँगा, थोड़ा टाइम दे दो।"]},
+    "dispute": {"mr": ["{dev_name} मधून बोलतोय. बिल {inv_num} मध्ये पाच बॉक्स कमी आले, {amt} रुपयांची क्रेडिट नोट द्या."]}
+  },
+  "slip": {
+    "hi": {"head": "{dev_name}", "date": "दिनांक {date}", "bill": "बिल नं. {inv}", "amount": "रु. {amt} /-", "sign": "— {owner_dev}"},
+    "mr": {"head": "{dev_name}", "date": "दिनांक {date}", "bill": "बिल क्र. {inv}", "amount": "रक्कम ₹ {amt}", "sign": "— {owner_dev}"},
+    "en": {"head": "{name}", "date": "Date {date}", "bill": "Bill No {inv}", "amount": "Rs {amt}/-", "sign": "— {owner}"},
+    "mode": {"hi": ["UPI से भेजा", "नकद", "चेक"], "mr": ["UPI ने पाठवले", "रोख", "चेक"], "en": ["Paid by UPI", "Cash", "Cheque"]},
+    "early_note": {"en": "less 2% early disc.", "hi": "2% छूट घटाकर", "mr": "2% सूट वजा"},
+    "gupta_head": {"hi": "गुप्ता जी", "mr": "गुप्ता जी", "en": "Gupta ji"}
+  },
+  "words": {
+    "hi": {"5000": "पाँच हज़ार", "8000": "आठ हज़ार", "10000": "दस हज़ार", "12000": "बारह हज़ार", "15000": "पंद्रह हज़ार", "20000": "बीस हज़ार", "25000": "पच्चीस हज़ार", "30000": "तीस हज़ार"},
+    "mr": {"5000": "पाच हजार", "8000": "आठ हजार", "10000": "दहा हजार", "12000": "बारा हजार", "15000": "पंधरा हजार", "20000": "वीस हजार", "25000": "पंचवीस हजार", "30000": "तीस हजार"}
+  },
+  "remarks": {"with_ref": ["{inv}", "bill {inv_num}", "inv{inv_num} pmt", "payment {inv}"], "no_ref": ["", "payment", "goods", "bal pay"]}
+}

@@ -35,3 +35,23 @@ temperature = 0.0
 [languages]
 # Languages Munim reads and answers in (ISO 639-1, plus "hinglish" for romanised Hindi-English).
 supported = ["hi", "mr", "en", "hinglish"]
+
+[synth]
+# Synthetic ledger + inbound corpus (scripts/make_data.py). Fixed seed: two runs produce byte-identical files.
+seed = 20261202
+# "Today" for the synthetic book: invoice ages, overdue days and relative dates ("kal", "parso") resolve against it.
+today = "2026-12-02"
+history_start = "2026-06-15"
+invoices_per_customer = [4, 7]
+invoice_amount_inr = [1800, 62000]
+eval_share = 0.6
+font = "data/fonts/Kalam-Regular.ttf"
+seller = "Munim Demo Distributors (synthetic)"
+seller_vpa = "munimdemo@okaxis"
+# Paid-on-time probability per customer profile; "chronic" customers keep invoices open far past the hold threshold.
+pay_probability = { good = 0.97, late = 0.75, chronic = 0.35 }
+pay_delay_days = { good = [2, 25], late = [20, 55], chronic = [50, 110] }
+
+[synth.voices]
+hi = "hi-IN-SwaraNeural"
+mr = "mr-IN-AarohiNeural"

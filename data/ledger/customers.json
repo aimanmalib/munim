@@ -1,0 +1,959 @@
+[
+ {
+  "id": "C001",
+  "name": "Gupta Traders",
+  "name_devanagari": "गुप्ता ट्रेडर्स",
+  "owner": "Ramesh Gupta",
+  "owner_devanagari": "रमेश गुप्ता",
+  "aliases": [
+   "Ramesh ji",
+   "Gupta ji",
+   "Gupta"
+  ],
+  "vpas": [
+   "guptatraders@ybl",
+   "9279951499@okhdfcbank"
+  ],
+  "phone": "+919279951499",
+  "city": "Pune",
+  "language": "hinglish",
+  "profile": "good",
+  "credit_limit_inr": 150000,
+  "terms_days": 30
+ },
+ {
+  "id": "C002",
+  "name": "Gupta General Stores",
+  "name_devanagari": "गुप्ता जनरल स्टोर्स",
+  "owner": "Suresh Gupta",
+  "owner_devanagari": "सुरेश गुप्ता",
+  "aliases": [
+   "Suresh ji",
+   "Gupta ji",
+   "Gupta"
+  ],
+  "vpas": [
+   "guptageneralst@okicici",
+   "9686833491@axl"
+  ],
+  "phone": "+919686833491",
+  "city": "Nagpur",
+  "language": "hi",
+  "profile": "late",
+  "credit_limit_inr": 150000,
+  "terms_days": 15
+ },
+ {
+  "id": "C003",
+  "name": "Sharma Kirana Bhandar",
+  "name_devanagari": "शर्मा किराना भंडार",
+  "owner": "Anil Sharma",
+  "owner_devanagari": "अनिल शर्मा",
+  "aliases": [
+   "Anil ji",
+   "Sharma ji",
+   "Sharma"
+  ],
+  "vpas": [
+   "sharmakiranabh@okhdfcbank",
+   "9457873314@oksbi"
+  ],
+  "phone": "+919457873314",
+  "city": "Nashik",
+  "language": "hi",
+  "profile": "good",
+  "credit_limit_inr": 75000,
+  "terms_days": 30
+ },
+ {
+  "id": "C004",
+  "name": "Patil Provision Stores",
+  "name_devanagari": "पाटील प्रोव्हिजन स्टोअर्स",
+  "owner": "Sanjay Patil",
+  "owner_devanagari": "संजय पाटील",
+  "aliases": [
+   "Sanjay ji",
+   "Patil ji",
+   "Patil"
+  ],
+  "vpas": [
+   "patilprovision@paytm",
+   "9813853191@okicici"
+  ],
+  "phone": "+919813853191",
+  "city": "Kolhapur",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 100000,
+  "terms_days": 30
+ },
+ {
+  "id": "C005",
+  "name": "Deshmukh Agencies",
+  "name_devanagari": "देशमुख एजन्सीज",
+  "owner": "Vinod Deshmukh",
+  "owner_devanagari": "विनोद देशमुख",
+  "aliases": [
+   "Vinod ji",
+   "Deshmukh ji",
+   "Deshmukh"
+  ],
+  "vpas": [
+   "deshmukhagenci@oksbi",
+   "9557680316@okhdfcbank"
+  ],
+  "phone": "+919557680316",
+  "city": "Aurangabad",
+  "language": "mr",
+  "profile": "chronic",
+  "credit_limit_inr": 100000,
+  "terms_days": 45
+ },
+ {
+  "id": "C006",
+  "name": "Shree Ganesh Traders",
+  "name_devanagari": "श्री गणेश ट्रेडर्स",
+  "owner": "Mahesh Kulkarni",
+  "owner_devanagari": "महेश कुलकर्णी",
+  "aliases": [
+   "Mahesh ji",
+   "Kulkarni ji",
+   "Shree"
+  ],
+  "vpas": [
+   "shreeganeshtra@paytm",
+   "9286863590@axl"
+  ],
+  "phone": "+919286863590",
+  "city": "Satara",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 100000,
+  "terms_days": 30
+ },
+ {
+  "id": "C007",
+  "name": "Jain Medical & General",
+  "name_devanagari": "जैन मेडिकल अँड जनरल",
+  "owner": "Pankaj Jain",
+  "owner_devanagari": "पंकज जैन",
+  "aliases": [
+   "Pankaj ji",
+   "Jain ji",
+   "Jain"
+  ],
+  "vpas": [
+   "jainmedicalgen@paytm",
+   "9559335904@oksbi"
+  ],
+  "phone": "+919559335904",
+  "city": "Indore",
+  "language": "hinglish",
+  "profile": "good",
+  "credit_limit_inr": 25000,
+  "terms_days": 30
+ },
+ {
+  "id": "C008",
+  "name": "Agarwal Distributors",
+  "name_devanagari": "अग्रवाल डिस्ट्रिब्यूटर्स",
+  "owner": "Manoj Agarwal",
+  "owner_devanagari": "मनोज अग्रवाल",
+  "aliases": [
+   "Manoj ji",
+   "Agarwal ji",
+   "Agarwal"
+  ],
+  "vpas": [
+   "agarwaldistrib@ibl",
+   "9388290252@axl"
+  ],
+  "phone": "+919388290252",
+  "city": "Bhopal",
+  "language": "hi",
+  "profile": "late",
+  "credit_limit_inr": 75000,
+  "terms_days": 30
+ },
+ {
+  "id": "C009",
+  "name": "Bhosale Kirana",
+  "name_devanagari": "भोसले किराणा",
+  "owner": "Ganesh Bhosale",
+  "owner_devanagari": "गणेश भोसले",
+  "aliases": [
+   "Ganesh ji",
+   "Bhosale ji",
+   "Bhosale"
+  ],
+  "vpas": [
+   "bhosalekirana@okhdfcbank",
+   "9586579578@okaxis"
+  ],
+  "phone": "+919586579578",
+  "city": "Sangli",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 100000,
+  "terms_days": 30
+ },
+ {
+  "id": "C010",
+  "name": "New Laxmi Stores",
+  "name_devanagari": "न्यू लक्ष्मी स्टोर्स",
+  "owner": "Prakash Yadav",
+  "owner_devanagari": "प्रकाश यादव",
+  "aliases": [
+   "Prakash ji",
+   "Yadav ji",
+   "New"
+  ],
+  "vpas": [
+   "newlaxmistores@ybl",
+   "9600472928@ibl"
+  ],
+  "phone": "+919600472928",
+  "city": "Thane",
+  "language": "hinglish",
+  "profile": "good",
+  "credit_limit_inr": 150000,
+  "terms_days": 15
+ },
+ {
+  "id": "C011",
+  "name": "Maa Durga Enterprises",
+  "name_devanagari": "माँ दुर्गा एंटरप्राइजेज",
+  "owner": "Rakesh Tiwari",
+  "owner_devanagari": "राकेश तिवारी",
+  "aliases": [
+   "Rakesh ji",
+   "Tiwari ji",
+   "Maa"
+  ],
+  "vpas": [
+   "maadurgaenterp@oksbi"
+  ],
+  "phone": "+919218754341",
+  "city": "Jabalpur",
+  "language": "hi",
+  "profile": "chronic",
+  "credit_limit_inr": 50000,
+  "terms_days": 15
+ },
+ {
+  "id": "C012",
+  "name": "Kale Brothers",
+  "name_devanagari": "काळे ब्रदर्स",
+  "owner": "Nitin Kale",
+  "owner_devanagari": "नितीन काळे",
+  "aliases": [
+   "Nitin ji",
+   "Kale ji",
+   "Kale"
+  ],
+  "vpas": [
+   "kalebrothers@axl"
+  ],
+  "phone": "+919872733690",
+  "city": "Pune",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 50000,
+  "terms_days": 30
+ },
+ {
+  "id": "C013",
+  "name": "Verma Super Mart",
+  "name_devanagari": "वर्मा सुपर मार्ट",
+  "owner": "Deepak Verma",
+  "owner_devanagari": "दीपक वर्मा",
+  "aliases": [
+   "Deepak ji",
+   "Verma ji",
+   "Verma"
+  ],
+  "vpas": [
+   "vermasupermart@ibl",
+   "9817504875@okhdfcbank"
+  ],
+  "phone": "+919817504875",
+  "city": "Nagpur",
+  "language": "en",
+  "profile": "good",
+  "credit_limit_inr": 100000,
+  "terms_days": 45
+ },
+ {
+  "id": "C014",
+  "name": "Sai Krupa Traders",
+  "name_devanagari": "साई कृपा ट्रेडर्स",
+  "owner": "Dattatray Jadhav",
+  "owner_devanagari": "दत्तात्रय जाधव",
+  "aliases": [
+   "Dattatray ji",
+   "Jadhav ji",
+   "Sai"
+  ],
+  "vpas": [
+   "saikrupatrader@okicici",
+   "9291757634@oksbi"
+  ],
+  "phone": "+919291757634",
+  "city": "Ahmednagar",
+  "language": "mr",
+  "profile": "late",
+  "credit_limit_inr": 100000,
+  "terms_days": 45
+ },
+ {
+  "id": "C015",
+  "name": "Mishra & Sons",
+  "name_devanagari": "मिश्रा एंड संस",
+  "owner": "Alok Mishra",
+  "owner_devanagari": "आलोक मिश्रा",
+  "aliases": [
+   "Alok ji",
+   "Mishra ji",
+   "Mishra"
+  ],
+  "vpas": [
+   "mishrasons@ibl"
+  ],
+  "phone": "+919819717393",
+  "city": "Gwalior",
+  "language": "hi",
+  "profile": "good",
+  "credit_limit_inr": 25000,
+  "terms_days": 30
+ },
+ {
+  "id": "C016",
+  "name": "Balaji Wholesale",
+  "name_devanagari": "बालाजी होलसेल",
+  "owner": "Venkatesh Rao",
+  "owner_devanagari": "वेंकटेश राव",
+  "aliases": [
+   "Venkatesh ji",
+   "Rao ji",
+   "Balaji"
+  ],
+  "vpas": [
+   "balajiwholesal@okhdfcbank",
+   "9383492887@oksbi"
+  ],
+  "phone": "+919383492887",
+  "city": "Solapur",
+  "language": "en",
+  "profile": "good",
+  "credit_limit_inr": 100000,
+  "terms_days": 15
+ },
+ {
+  "id": "C017",
+  "name": "Shinde General Stores",
+  "name_devanagari": "शिंदे जनरल स्टोअर्स",
+  "owner": "Rahul Shinde",
+  "owner_devanagari": "राहुल शिंदे",
+  "aliases": [
+   "Rahul ji",
+   "Shinde ji",
+   "Shinde"
+  ],
+  "vpas": [
+   "shindegenerals@axl",
+   "9619231819@oksbi"
+  ],
+  "phone": "+919619231819",
+  "city": "Pune",
+  "language": "mr",
+  "profile": "chronic",
+  "credit_limit_inr": 50000,
+  "terms_days": 45
+ },
+ {
+  "id": "C018",
+  "name": "Chauhan Kirana",
+  "name_devanagari": "चौहान किराना",
+  "owner": "Vikram Chauhan",
+  "owner_devanagari": "विक्रम चौहान",
+  "aliases": [
+   "Vikram ji",
+   "Chauhan ji",
+   "Chauhan"
+  ],
+  "vpas": [
+   "chauhankirana@paytm",
+   "9947517352@ibl"
+  ],
+  "phone": "+919947517352",
+  "city": "Ujjain",
+  "language": "hinglish",
+  "profile": "good",
+  "credit_limit_inr": 75000,
+  "terms_days": 30
+ },
+ {
+  "id": "C019",
+  "name": "Om Sai Provisions",
+  "name_devanagari": "ओम साई प्रोव्हिजन्स",
+  "owner": "Sachin More",
+  "owner_devanagari": "सचिन मोरे",
+  "aliases": [
+   "Sachin ji",
+   "More ji",
+   "Om"
+  ],
+  "vpas": [
+   "omsaiprovision@okicici",
+   "9523084308@ybl"
+  ],
+  "phone": "+919523084308",
+  "city": "Nashik",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 150000,
+  "terms_days": 30
+ },
+ {
+  "id": "C020",
+  "name": "Bansal Traders",
+  "name_devanagari": "बंसल ट्रेडर्स",
+  "owner": "Naresh Bansal",
+  "owner_devanagari": "नरेश बंसल",
+  "aliases": [
+   "Naresh ji",
+   "Bansal ji",
+   "Bansal"
+  ],
+  "vpas": [
+   "bansaltraders@ybl",
+   "9144841213@ibl"
+  ],
+  "phone": "+919144841213",
+  "city": "Indore",
+  "language": "hi",
+  "profile": "late",
+  "credit_limit_inr": 100000,
+  "terms_days": 45
+ },
+ {
+  "id": "C021",
+  "name": "Pawar Agro Centre",
+  "name_devanagari": "पवार ॲग्रो सेंटर",
+  "owner": "Ajay Pawar",
+  "owner_devanagari": "अजय पवार",
+  "aliases": [
+   "Ajay ji",
+   "Pawar ji",
+   "Pawar"
+  ],
+  "vpas": [
+   "pawaragrocentr@ibl",
+   "9183847277@paytm"
+  ],
+  "phone": "+919183847277",
+  "city": "Daund",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 150000,
+  "terms_days": 45
+ },
+ {
+  "id": "C022",
+  "name": "Sri Krishna Stores",
+  "name_devanagari": "श्री कृष्ण स्टोर्स",
+  "owner": "Gopal Sharma",
+  "owner_devanagari": "गोपाल शर्मा",
+  "aliases": [
+   "Gopal ji",
+   "Sharma ji",
+   "Sri"
+  ],
+  "vpas": [
+   "srikrishnastor@axl"
+  ],
+  "phone": "+919344650838",
+  "city": "Mathura",
+  "language": "hinglish",
+  "profile": "good",
+  "credit_limit_inr": 50000,
+  "terms_days": 15
+ },
+ {
+  "id": "C023",
+  "name": "Joshi Departmental",
+  "name_devanagari": "जोशी डिपार्टमेंटल",
+  "owner": "Milind Joshi",
+  "owner_devanagari": "मिलिंद जोशी",
+  "aliases": [
+   "Milind ji",
+   "Joshi ji",
+   "Joshi"
+  ],
+  "vpas": [
+   "joshidepartmen@paytm",
+   "9836216736@okhdfcbank"
+  ],
+  "phone": "+919836216736",
+  "city": "Pune",
+  "language": "en",
+  "profile": "good",
+  "credit_limit_inr": 150000,
+  "terms_days": 45
+ },
+ {
+  "id": "C024",
+  "name": "Rathore Enterprises",
+  "name_devanagari": "राठौर एंटरप्राइजेज",
+  "owner": "Mahendra Rathore",
+  "owner_devanagari": "महेंद्र राठौर",
+  "aliases": [
+   "Mahendra ji",
+   "Rathore ji",
+   "Rathore"
+  ],
+  "vpas": [
+   "rathoreenterpr@okaxis"
+  ],
+  "phone": "+919700460199",
+  "city": "Kota",
+  "language": "hi",
+  "profile": "chronic",
+  "credit_limit_inr": 150000,
+  "terms_days": 30
+ },
+ {
+  "id": "C025",
+  "name": "Gaikwad Kirana",
+  "name_devanagari": "गायकवाड किराणा",
+  "owner": "Sunil Gaikwad",
+  "owner_devanagari": "सुनील गायकवाड",
+  "aliases": [
+   "Sunil ji",
+   "Gaikwad ji",
+   "Gaikwad"
+  ],
+  "vpas": [
+   "gaikwadkirana@ibl",
+   "9578256454@ybl"
+  ],
+  "phone": "+919578256454",
+  "city": "Latur",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 25000,
+  "terms_days": 15
+ },
+ {
+  "id": "C026",
+  "name": "Annapurna Traders",
+  "name_devanagari": "अन्नपूर्णा ट्रेडर्स",
+  "owner": "Kavita Deshpande",
+  "owner_devanagari": "कविता देशपांडे",
+  "aliases": [
+   "Kavita ji",
+   "Deshpande ji",
+   "Annapurna"
+  ],
+  "vpas": [
+   "annapurnatrade@okaxis",
+   "9756289778@oksbi"
+  ],
+  "phone": "+919756289778",
+  "city": "Wardha",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 75000,
+  "terms_days": 45
+ },
+ {
+  "id": "C027",
+  "name": "Singh Provision Store",
+  "name_devanagari": "सिंह प्रोविजन स्टोर",
+  "owner": "Harpreet Singh",
+  "owner_devanagari": "हरप्रीत सिंह",
+  "aliases": [
+   "Harpreet ji",
+   "Singh ji",
+   "Singh"
+  ],
+  "vpas": [
+   "singhprovision@oksbi",
+   "9457631646@axl"
+  ],
+  "phone": "+919457631646",
+  "city": "Nagpur",
+  "language": "hinglish",
+  "profile": "late",
+  "credit_limit_inr": 75000,
+  "terms_days": 15
+ },
+ {
+  "id": "C028",
+  "name": "Mahalaxmi General",
+  "name_devanagari": "महालक्ष्मी जनरल",
+  "owner": "Shobha Pawar",
+  "owner_devanagari": "शोभा पवार",
+  "aliases": [
+   "Shobha ji",
+   "Pawar ji",
+   "Mahalaxmi"
+  ],
+  "vpas": [
+   "mahalaxmigener@okaxis",
+   "9996030693@axl"
+  ],
+  "phone": "+919996030693",
+  "city": "Kolhapur",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 100000,
+  "terms_days": 45
+ },
+ {
+  "id": "C029",
+  "name": "Khandelwal Stores",
+  "name_devanagari": "खंडेलवाल स्टोर्स",
+  "owner": "Ashok Khandelwal",
+  "owner_devanagari": "अशोक खंडेलवाल",
+  "aliases": [
+   "Ashok ji",
+   "Khandelwal ji",
+   "Khandelwal"
+  ],
+  "vpas": [
+   "khandelwalstor@paytm"
+  ],
+  "phone": "+919423458124",
+  "city": "Jaipur",
+  "language": "hi",
+  "profile": "good",
+  "credit_limit_inr": 150000,
+  "terms_days": 15
+ },
+ {
+  "id": "C030",
+  "name": "Kumar Kirana",
+  "name_devanagari": "कुमार किराना",
+  "owner": "Sunil Kumar",
+  "owner_devanagari": "सुनील कुमार",
+  "aliases": [
+   "Sunil ji",
+   "Kumar ji",
+   "Kumar"
+  ],
+  "vpas": [
+   "kumarkirana@paytm",
+   "9921937478@okhdfcbank"
+  ],
+  "phone": "+919921937478",
+  "city": "Raipur",
+  "language": "hinglish",
+  "profile": "good",
+  "credit_limit_inr": 150000,
+  "terms_days": 30
+ },
+ {
+  "id": "C031",
+  "name": "Ingle Traders",
+  "name_devanagari": "इंगळे ट्रेडर्स",
+  "owner": "Prashant Ingle",
+  "owner_devanagari": "प्रशांत इंगळे",
+  "aliases": [
+   "Prashant ji",
+   "Ingle ji",
+   "Ingle"
+  ],
+  "vpas": [
+   "ingletraders@okicici"
+  ],
+  "phone": "+919294361205",
+  "city": "Amravati",
+  "language": "mr",
+  "profile": "late",
+  "credit_limit_inr": 75000,
+  "terms_days": 30
+ },
+ {
+  "id": "C032",
+  "name": "Sahu General Store",
+  "name_devanagari": "साहू जनरल स्टोर",
+  "owner": "Ravi Sahu",
+  "owner_devanagari": "रवि साहू",
+  "aliases": [
+   "Ravi ji",
+   "Sahu ji",
+   "Sahu"
+  ],
+  "vpas": [
+   "sahugeneralsto@paytm",
+   "9454574431@okicici"
+  ],
+  "phone": "+919454574431",
+  "city": "Bilaspur",
+  "language": "hi",
+  "profile": "good",
+  "credit_limit_inr": 50000,
+  "terms_days": 30
+ },
+ {
+  "id": "C033",
+  "name": "Fresh Mart Retail",
+  "name_devanagari": "फ्रेश मार्ट रिटेल",
+  "owner": "Neha Kapoor",
+  "owner_devanagari": "नेहा कपूर",
+  "aliases": [
+   "Neha ji",
+   "Kapoor ji",
+   "Fresh"
+  ],
+  "vpas": [
+   "freshmartretai@oksbi",
+   "9576862340@okaxis"
+  ],
+  "phone": "+919576862340",
+  "city": "Mumbai",
+  "language": "en",
+  "profile": "good",
+  "credit_limit_inr": 75000,
+  "terms_days": 15
+ },
+ {
+  "id": "C034",
+  "name": "Waghmare Stores",
+  "name_devanagari": "वाघमारे स्टोअर्स",
+  "owner": "Amol Waghmare",
+  "owner_devanagari": "अमोल वाघमारे",
+  "aliases": [
+   "Amol ji",
+   "Waghmare ji",
+   "Waghmare"
+  ],
+  "vpas": [
+   "waghmarestores@paytm"
+  ],
+  "phone": "+919486267088",
+  "city": "Nanded",
+  "language": "mr",
+  "profile": "chronic",
+  "credit_limit_inr": 25000,
+  "terms_days": 30
+ },
+ {
+  "id": "C035",
+  "name": "Tripathi Traders",
+  "name_devanagari": "त्रिपाठी ट्रेडर्स",
+  "owner": "Shailesh Tripathi",
+  "owner_devanagari": "शैलेश त्रिपाठी",
+  "aliases": [
+   "Shailesh ji",
+   "Tripathi ji",
+   "Tripathi"
+  ],
+  "vpas": [
+   "tripathitrader@axl",
+   "9779066098@okaxis"
+  ],
+  "phone": "+919779066098",
+  "city": "Prayagraj",
+  "language": "hi",
+  "profile": "good",
+  "credit_limit_inr": 100000,
+  "terms_days": 30
+ },
+ {
+  "id": "C036",
+  "name": "Mehta Wholesale",
+  "name_devanagari": "मेहता होलसेल",
+  "owner": "Hitesh Mehta",
+  "owner_devanagari": "हितेश मेहता",
+  "aliases": [
+   "Hitesh ji",
+   "Mehta ji",
+   "Mehta"
+  ],
+  "vpas": [
+   "mehtawholesale@ibl",
+   "9860913111@okicici"
+  ],
+  "phone": "+919860913111",
+  "city": "Surat",
+  "language": "en",
+  "profile": "good",
+  "credit_limit_inr": 75000,
+  "terms_days": 30
+ },
+ {
+  "id": "C037",
+  "name": "Lokhande Kirana",
+  "name_devanagari": "लोखंडे किराणा",
+  "owner": "Yogesh Lokhande",
+  "owner_devanagari": "योगेश लोखंडे",
+  "aliases": [
+   "Yogesh ji",
+   "Lokhande ji",
+   "Lokhande"
+  ],
+  "vpas": [
+   "lokhandekirana@axl",
+   "9381104890@okicici"
+  ],
+  "phone": "+919381104890",
+  "city": "Pune",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 150000,
+  "terms_days": 30
+ },
+ {
+  "id": "C038",
+  "name": "Pandey Provision",
+  "name_devanagari": "पांडे प्रोविजन",
+  "owner": "Arvind Pandey",
+  "owner_devanagari": "अरविंद पांडे",
+  "aliases": [
+   "Arvind ji",
+   "Pandey ji",
+   "Pandey"
+  ],
+  "vpas": [
+   "pandeyprovisio@okaxis",
+   "9530791878@okicici"
+  ],
+  "phone": "+919530791878",
+  "city": "Varanasi",
+  "language": "hinglish",
+  "profile": "late",
+  "credit_limit_inr": 150000,
+  "terms_days": 15
+ },
+ {
+  "id": "C039",
+  "name": "Sharda Stores",
+  "name_devanagari": "शारदा स्टोर्स",
+  "owner": "Meena Kulkarni",
+  "owner_devanagari": "मीना कुलकर्णी",
+  "aliases": [
+   "Meena ji",
+   "Kulkarni ji",
+   "Sharda"
+  ],
+  "vpas": [
+   "shardastores@oksbi"
+  ],
+  "phone": "+919884889047",
+  "city": "Solapur",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 25000,
+  "terms_days": 15
+ },
+ {
+  "id": "C040",
+  "name": "Yadav Dairy & Kirana",
+  "name_devanagari": "यादव डेरी एंड किराना",
+  "owner": "Sanjay Yadav",
+  "owner_devanagari": "संजय यादव",
+  "aliases": [
+   "Sanjay ji",
+   "Yadav ji",
+   "Yadav"
+  ],
+  "vpas": [
+   "yadavdairykira@axl",
+   "9521246198@okhdfcbank"
+  ],
+  "phone": "+919521246198",
+  "city": "Lucknow",
+  "language": "hi",
+  "profile": "good",
+  "credit_limit_inr": 50000,
+  "terms_days": 30
+ },
+ {
+  "id": "C041",
+  "name": "Royal Traders",
+  "name_devanagari": "रॉयल ट्रेडर्स",
+  "owner": "Imran Shaikh",
+  "owner_devanagari": "इमरान शेख",
+  "aliases": [
+   "Imran ji",
+   "Shaikh ji",
+   "Royal"
+  ],
+  "vpas": [
+   "royaltraders@oksbi",
+   "9186129731@ibl"
+  ],
+  "phone": "+919186129731",
+  "city": "Aurangabad",
+  "language": "hinglish",
+  "profile": "good",
+  "credit_limit_inr": 25000,
+  "terms_days": 15
+ },
+ {
+  "id": "C042",
+  "name": "Thakur Agencies",
+  "name_devanagari": "ठाकुर एजेंसीज",
+  "owner": "Rajendra Thakur",
+  "owner_devanagari": "राजेंद्र ठाकुर",
+  "aliases": [
+   "Rajendra ji",
+   "Thakur ji",
+   "Thakur"
+  ],
+  "vpas": [
+   "thakuragencies@axl"
+  ],
+  "phone": "+919135611176",
+  "city": "Sagar",
+  "language": "hi",
+  "profile": "good",
+  "credit_limit_inr": 25000,
+  "terms_days": 15
+ },
+ {
+  "id": "C043",
+  "name": "Kadam General Stores",
+  "name_devanagari": "कदम जनरल स्टोअर्स",
+  "owner": "Vishal Kadam",
+  "owner_devanagari": "विशाल कदम",
+  "aliases": [
+   "Vishal ji",
+   "Kadam ji",
+   "Kadam"
+  ],
+  "vpas": [
+   "kadamgeneralst@ybl"
+  ],
+  "phone": "+919866136922",
+  "city": "Satara",
+  "language": "mr",
+  "profile": "good",
+  "credit_limit_inr": 25000,
+  "terms_days": 45
+ },
+ {
+  "id": "C044",
+  "name": "Goyal Supermarket",
+  "name_devanagari": "गोयल सुपरमार्केट",
+  "owner": "Ritu Goyal",
+  "owner_devanagari": "रितु गोयल",
+  "aliases": [
+   "Ritu ji",
+   "Goyal ji",
+   "Goyal"
+  ],
+  "vpas": [
+   "goyalsupermark@okhdfcbank",
+   "9302567659@axl"
+  ],
+  "phone": "+919302567659",
+  "city": "Nagpur",
+  "language": "en",
+  "profile": "good",
+  "credit_limit_inr": 25000,
+  "terms_days": 15
+ }
+]

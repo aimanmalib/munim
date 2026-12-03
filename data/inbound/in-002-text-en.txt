@@ -1,0 +1,2 @@
+# WhatsApp chat export (SYNTHETIC - generated test data)
+[02/12/26, 19:47] Verma Super Mart: Hi, this is Deepak Verma from Verma Super Mart. Transferred 22,850 against invoice #1441 today via UPI. Please confirm.

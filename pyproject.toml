@@ -16,7 +16,12 @@ dependencies = [
 munim = "munim.cli:main"
 
 [dependency-groups]
-dev = ["pytest>=8", "ruff>=0.6"]
+dev = [
+    "pillow>=11",
+    "pytest>=8",
+    "reportlab>=4.2",
+    "ruff>=0.6",
+]
 
 [build-system]
 requires = ["hatchling"]

@@ -1,0 +1,2424 @@
+[
+ {
+  "id": "PAY-0002",
+  "customer": "C022",
+  "date": "2026-06-22",
+  "amount": 13980,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1202",
+    "amount": 13980
+   }
+  ]
+ },
+ {
+  "id": "PAY-0003",
+  "customer": "C016",
+  "date": "2026-06-22",
+  "amount": 27700,
+  "mode": "upi",
+  "reference": "921118203830",
+  "allocations": [
+   {
+    "invoice": "INV-1203",
+    "amount": 27700
+   }
+  ]
+ },
+ {
+  "id": "PAY-0008",
+  "customer": "C042",
+  "date": "2026-06-22",
+  "amount": 2170,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1208",
+    "amount": 2170
+   }
+  ]
+ },
+ {
+  "id": "PAY-0001",
+  "customer": "C033",
+  "date": "2026-06-23",
+  "amount": 6430,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1201",
+    "amount": 6430
+   }
+  ]
+ },
+ {
+  "id": "PAY-0006",
+  "customer": "C007",
+  "date": "2026-06-25",
+  "amount": 58770,
+  "mode": "upi",
+  "reference": "922170255153",
+  "allocations": [
+   {
+    "invoice": "INV-1206",
+    "amount": 58770
+   }
+  ]
+ },
+ {
+  "id": "PAY-0016",
+  "customer": "C003",
+  "date": "2026-06-28",
+  "amount": 32910,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1217",
+    "amount": 32910
+   }
+  ]
+ },
+ {
+  "id": "PAY-0004",
+  "customer": "C003",
+  "date": "2026-06-29",
+  "amount": 6810,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1204",
+    "amount": 6810
+   }
+  ]
+ },
+ {
+  "id": "PAY-0014",
+  "customer": "C041",
+  "date": "2026-06-29",
+  "amount": 32470,
+  "mode": "upi",
+  "reference": "728692319807",
+  "allocations": [
+   {
+    "invoice": "INV-1215",
+    "amount": 32470
+   }
+  ]
+ },
+ {
+  "id": "PAY-0005",
+  "customer": "C043",
+  "date": "2026-06-30",
+  "amount": 2770,
+  "mode": "upi",
+  "reference": "509554086111",
+  "allocations": [
+   {
+    "invoice": "INV-1205",
+    "amount": 2770
+   }
+  ]
+ },
+ {
+  "id": "PAY-0011",
+  "customer": "C021",
+  "date": "2026-07-04",
+  "amount": 46170,
+  "mode": "upi",
+  "reference": "931299282161",
+  "allocations": [
+   {
+    "invoice": "INV-1211",
+    "amount": 46170
+   }
+  ]
+ },
+ {
+  "id": "PAY-0021",
+  "customer": "C010",
+  "date": "2026-07-06",
+  "amount": 23370,
+  "mode": "upi",
+  "reference": "137536815989",
+  "allocations": [
+   {
+    "invoice": "INV-1222",
+    "amount": 23370
+   }
+  ]
+ },
+ {
+  "id": "PAY-0010",
+  "customer": "C009",
+  "date": "2026-07-07",
+  "amount": 9370,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1210",
+    "amount": 9370
+   }
+  ]
+ },
+ {
+  "id": "PAY-0009",
+  "customer": "C022",
+  "date": "2026-07-08",
+  "amount": 28190,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1209",
+    "amount": 28190
+   }
+  ]
+ },
+ {
+  "id": "PAY-0035",
+  "customer": "C042",
+  "date": "2026-07-09",
+  "amount": 55130,
+  "mode": "upi",
+  "reference": "621795821879",
+  "allocations": [
+   {
+    "invoice": "INV-1242",
+    "amount": 55130
+   }
+  ]
+ },
+ {
+  "id": "PAY-0026",
+  "customer": "C012",
+  "date": "2026-07-10",
+  "amount": 54720,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1229",
+    "amount": 54720
+   }
+  ]
+ },
+ {
+  "id": "PAY-0034",
+  "customer": "C036",
+  "date": "2026-07-11",
+  "amount": 4990,
+  "mode": "neft",
+  "reference": "817595730170",
+  "allocations": [
+   {
+    "invoice": "INV-1241",
+    "amount": 4990
+   }
+  ]
+ },
+ {
+  "id": "PAY-0033",
+  "customer": "C006",
+  "date": "2026-07-12",
+  "amount": 57390,
+  "mode": "upi",
+  "reference": "304655307018",
+  "allocations": [
+   {
+    "invoice": "INV-1237",
+    "amount": 57390
+   }
+  ]
+ },
+ {
+  "id": "PAY-0007",
+  "customer": "C022",
+  "date": "2026-07-13",
+  "amount": 37280,
+  "mode": "upi",
+  "reference": "278504063912",
+  "allocations": [
+   {
+    "invoice": "INV-1207",
+    "amount": 37280
+   }
+  ]
+ },
+ {
+  "id": "PAY-0018",
+  "customer": "C001",
+  "date": "2026-07-14",
+  "amount": 39150,
+  "mode": "upi",
+  "reference": "471842211191",
+  "allocations": [
+   {
+    "invoice": "INV-1219",
+    "amount": 39150
+   }
+  ]
+ },
+ {
+  "id": "PAY-0023",
+  "customer": "C026",
+  "date": "2026-07-14",
+  "amount": 58560,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1225",
+    "amount": 58560
+   }
+  ]
+ },
+ {
+  "id": "PAY-0032",
+  "customer": "C004",
+  "date": "2026-07-14",
+  "amount": 24630,
+  "mode": "upi",
+  "reference": "974110341921",
+  "allocations": [
+   {
+    "invoice": "INV-1236",
+    "amount": 24630
+   }
+  ]
+ },
+ {
+  "id": "PAY-0028",
+  "customer": "C009",
+  "date": "2026-07-16",
+  "amount": 41540,
+  "mode": "upi",
+  "reference": "676784449618",
+  "allocations": [
+   {
+    "invoice": "INV-1231",
+    "amount": 41540
+   }
+  ]
+ },
+ {
+  "id": "PAY-0012",
+  "customer": "C033",
+  "date": "2026-07-17",
+  "amount": 14920,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1212",
+    "amount": 14920
+   }
+  ]
+ },
+ {
+  "id": "PAY-0019",
+  "customer": "C018",
+  "date": "2026-07-17",
+  "amount": 20480,
+  "mode": "neft",
+  "reference": "678809783469",
+  "allocations": [
+   {
+    "invoice": "INV-1220",
+    "amount": 20480
+   }
+  ]
+ },
+ {
+  "id": "PAY-0024",
+  "customer": "C006",
+  "date": "2026-07-17",
+  "amount": 14750,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1226",
+    "amount": 14750
+   }
+  ]
+ },
+ {
+  "id": "PAY-0015",
+  "customer": "C002",
+  "date": "2026-07-20",
+  "amount": 41090,
+  "mode": "upi",
+  "reference": "329597766373",
+  "allocations": [
+   {
+    "invoice": "INV-1216",
+    "amount": 41090
+   }
+  ]
+ },
+ {
+  "id": "PAY-0025",
+  "customer": "C023",
+  "date": "2026-07-20",
+  "amount": 49040,
+  "mode": "upi",
+  "reference": "270508311624",
+  "allocations": [
+   {
+    "invoice": "INV-1228",
+    "amount": 49040
+   }
+  ]
+ },
+ {
+  "id": "PAY-0029",
+  "customer": "C025",
+  "date": "2026-07-20",
+  "amount": 5080,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1233",
+    "amount": 5080
+   }
+  ]
+ },
+ {
+  "id": "PAY-0042",
+  "customer": "C044",
+  "date": "2026-07-20",
+  "amount": 38660,
+  "mode": "upi",
+  "reference": "114772250044",
+  "allocations": [
+   {
+    "invoice": "INV-1250",
+    "amount": 38660
+   }
+  ]
+ },
+ {
+  "id": "PAY-0038",
+  "customer": "C044",
+  "date": "2026-07-21",
+  "amount": 19340,
+  "mode": "upi",
+  "reference": "370071729809",
+  "allocations": [
+   {
+    "invoice": "INV-1245",
+    "amount": 19340
+   }
+  ]
+ },
+ {
+  "id": "PAY-0030",
+  "customer": "C033",
+  "date": "2026-07-22",
+  "amount": 51220,
+  "mode": "upi",
+  "reference": "413360883483",
+  "allocations": [
+   {
+    "invoice": "INV-1234",
+    "amount": 51220
+   }
+  ]
+ },
+ {
+  "id": "PAY-0045",
+  "customer": "C019",
+  "date": "2026-07-22",
+  "amount": 52090,
+  "mode": "upi",
+  "reference": "413679837663",
+  "allocations": [
+   {
+    "invoice": "INV-1253",
+    "amount": 52090
+   }
+  ]
+ },
+ {
+  "id": "PAY-0022",
+  "customer": "C019",
+  "date": "2026-07-23",
+  "amount": 56550,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1223",
+    "amount": 56550
+   }
+  ]
+ },
+ {
+  "id": "PAY-0043",
+  "customer": "C006",
+  "date": "2026-07-23",
+  "amount": 27070,
+  "mode": "neft",
+  "reference": "867088387393",
+  "allocations": [
+   {
+    "invoice": "INV-1251",
+    "amount": 27070
+   }
+  ]
+ },
+ {
+  "id": "PAY-0041",
+  "customer": "C007",
+  "date": "2026-07-24",
+  "amount": 27730,
+  "mode": "upi",
+  "reference": "921631751390",
+  "allocations": [
+   {
+    "invoice": "INV-1249",
+    "amount": 27730
+   }
+  ]
+ },
+ {
+  "id": "PAY-0031",
+  "customer": "C001",
+  "date": "2026-07-25",
+  "amount": 15010,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1235",
+    "amount": 15010
+   }
+  ]
+ },
+ {
+  "id": "PAY-0046",
+  "customer": "C030",
+  "date": "2026-07-29",
+  "amount": 31520,
+  "mode": "neft",
+  "reference": "228375219684",
+  "allocations": [
+   {
+    "invoice": "INV-1254",
+    "amount": 31520
+   }
+  ]
+ },
+ {
+  "id": "PAY-0050",
+  "customer": "C043",
+  "date": "2026-07-29",
+  "amount": 12260,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1260",
+    "amount": 12260
+   }
+  ]
+ },
+ {
+  "id": "PAY-0037",
+  "customer": "C032",
+  "date": "2026-07-31",
+  "amount": 26040,
+  "mode": "upi",
+  "reference": "657310759603",
+  "allocations": [
+   {
+    "invoice": "INV-1244",
+    "amount": 26040
+   }
+  ]
+ },
+ {
+  "id": "PAY-0049",
+  "customer": "C022",
+  "date": "2026-07-31",
+  "amount": 27360,
+  "mode": "upi",
+  "reference": "712001845781",
+  "allocations": [
+   {
+    "invoice": "INV-1259",
+    "amount": 27360
+   }
+  ]
+ },
+ {
+  "id": "PAY-0036",
+  "customer": "C041",
+  "date": "2026-08-01",
+  "amount": 4630,
+  "mode": "upi",
+  "reference": "640839423997",
+  "allocations": [
+   {
+    "invoice": "INV-1243",
+    "amount": 4630
+   }
+  ]
+ },
+ {
+  "id": "PAY-0039",
+  "customer": "C035",
+  "date": "2026-08-01",
+  "amount": 42310,
+  "mode": "upi",
+  "reference": "906172505846",
+  "allocations": [
+   {
+    "invoice": "INV-1246",
+    "amount": 42310
+   }
+  ]
+ },
+ {
+  "id": "PAY-0048",
+  "customer": "C030",
+  "date": "2026-08-02",
+  "amount": 2410,
+  "mode": "neft",
+  "reference": "507833387933",
+  "allocations": [
+   {
+    "invoice": "INV-1257",
+    "amount": 2410
+   }
+  ]
+ },
+ {
+  "id": "PAY-0051",
+  "customer": "C039",
+  "date": "2026-08-02",
+  "amount": 13610,
+  "mode": "upi",
+  "reference": "924665605491",
+  "allocations": [
+   {
+    "invoice": "INV-1261",
+    "amount": 13610
+   }
+  ]
+ },
+ {
+  "id": "PAY-0013",
+  "customer": "C008",
+  "date": "2026-08-05",
+  "amount": 49180,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1213",
+    "amount": 49180
+   }
+  ]
+ },
+ {
+  "id": "PAY-0057",
+  "customer": "C039",
+  "date": "2026-08-06",
+  "amount": 39570,
+  "mode": "upi",
+  "reference": "927828909984",
+  "allocations": [
+   {
+    "invoice": "INV-1269",
+    "amount": 39570
+   }
+  ]
+ },
+ {
+  "id": "PAY-0055",
+  "customer": "C021",
+  "date": "2026-08-08",
+  "amount": 28230,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1267",
+    "amount": 28230
+   }
+  ]
+ },
+ {
+  "id": "PAY-0020",
+  "customer": "C020",
+  "date": "2026-08-09",
+  "amount": 2200,
+  "mode": "upi",
+  "reference": "304683531063",
+  "allocations": [
+   {
+    "invoice": "INV-1221",
+    "amount": 2200
+   }
+  ]
+ },
+ {
+  "id": "PAY-0058",
+  "customer": "C010",
+  "date": "2026-08-11",
+  "amount": 21240,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1271",
+    "amount": 21240
+   }
+  ]
+ },
+ {
+  "id": "PAY-0052",
+  "customer": "C010",
+  "date": "2026-08-12",
+  "amount": 21880,
+  "mode": "upi",
+  "reference": "532161306083",
+  "allocations": [
+   {
+    "invoice": "INV-1262",
+    "amount": 21880
+   }
+  ]
+ },
+ {
+  "id": "PAY-0047",
+  "customer": "C019",
+  "date": "2026-08-13",
+  "amount": 61210,
+  "mode": "neft",
+  "reference": "881595109538",
+  "allocations": [
+   {
+    "invoice": "INV-1256",
+    "amount": 61210
+   }
+  ]
+ },
+ {
+  "id": "PAY-0066",
+  "customer": "C016",
+  "date": "2026-08-15",
+  "amount": 20960,
+  "mode": "upi",
+  "reference": "703214701078",
+  "allocations": [
+   {
+    "invoice": "INV-1280",
+    "amount": 20960
+   }
+  ]
+ },
+ {
+  "id": "PAY-0044",
+  "customer": "C014",
+  "date": "2026-08-16",
+  "amount": 60360,
+  "mode": "upi",
+  "reference": "798462597686",
+  "allocations": [
+   {
+    "invoice": "INV-1252",
+    "amount": 60360
+   }
+  ]
+ },
+ {
+  "id": "PAY-0054",
+  "customer": "C041",
+  "date": "2026-08-16",
+  "amount": 49450,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1265",
+    "amount": 49450
+   }
+  ]
+ },
+ {
+  "id": "PAY-0060",
+  "customer": "C015",
+  "date": "2026-08-16",
+  "amount": 47680,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1273",
+    "amount": 47680
+   }
+  ]
+ },
+ {
+  "id": "PAY-0068",
+  "customer": "C041",
+  "date": "2026-08-16",
+  "amount": 47300,
+  "mode": "upi",
+  "reference": "226260508095",
+  "allocations": [
+   {
+    "invoice": "INV-1283",
+    "amount": 47300
+   }
+  ]
+ },
+ {
+  "id": "PAY-0056",
+  "customer": "C036",
+  "date": "2026-08-17",
+  "amount": 60350,
+  "mode": "upi",
+  "reference": "206803648039",
+  "allocations": [
+   {
+    "invoice": "INV-1268",
+    "amount": 60350
+   }
+  ]
+ },
+ {
+  "id": "PAY-0061",
+  "customer": "C025",
+  "date": "2026-08-18",
+  "amount": 20060,
+  "mode": "upi",
+  "reference": "833889604711",
+  "allocations": [
+   {
+    "invoice": "INV-1274",
+    "amount": 20060
+   }
+  ]
+ },
+ {
+  "id": "PAY-0069",
+  "customer": "C041",
+  "date": "2026-08-18",
+  "amount": 57500,
+  "mode": "upi",
+  "reference": "277155835293",
+  "allocations": [
+   {
+    "invoice": "INV-1284",
+    "amount": 57500
+   }
+  ]
+ },
+ {
+  "id": "PAY-0073",
+  "customer": "C013",
+  "date": "2026-08-19",
+  "amount": 61790,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1289",
+    "amount": 61790
+   }
+  ]
+ },
+ {
+  "id": "PAY-0063",
+  "customer": "C012",
+  "date": "2026-08-23",
+  "amount": 46170,
+  "mode": "upi",
+  "reference": "334167207080",
+  "allocations": [
+   {
+    "invoice": "INV-1277",
+    "amount": 46170
+   }
+  ]
+ },
+ {
+  "id": "PAY-0064",
+  "customer": "C042",
+  "date": "2026-08-24",
+  "amount": 35760,
+  "mode": "upi",
+  "reference": "883815806640",
+  "allocations": [
+   {
+    "invoice": "INV-1278",
+    "amount": 35760
+   }
+  ]
+ },
+ {
+  "id": "PAY-0059",
+  "customer": "C026",
+  "date": "2026-08-25",
+  "amount": 25270,
+  "mode": "neft",
+  "reference": "356019965973",
+  "allocations": [
+   {
+    "invoice": "INV-1272",
+    "amount": 25270
+   }
+  ]
+ },
+ {
+  "id": "PAY-0083",
+  "customer": "C032",
+  "date": "2026-08-26",
+  "amount": 18210,
+  "mode": "upi",
+  "reference": "847270531762",
+  "allocations": [
+   {
+    "invoice": "INV-1300",
+    "amount": 18210
+   }
+  ]
+ },
+ {
+  "id": "PAY-0065",
+  "customer": "C042",
+  "date": "2026-08-27",
+  "amount": 17010,
+  "mode": "neft",
+  "reference": "834683546359",
+  "allocations": [
+   {
+    "invoice": "INV-1279",
+    "amount": 17010
+   }
+  ]
+ },
+ {
+  "id": "PAY-0075",
+  "customer": "C042",
+  "date": "2026-08-29",
+  "amount": 30110,
+  "mode": "upi",
+  "reference": "699567644003",
+  "allocations": [
+   {
+    "invoice": "INV-1291",
+    "amount": 30110
+   }
+  ]
+ },
+ {
+  "id": "PAY-0089",
+  "customer": "C019",
+  "date": "2026-08-29",
+  "amount": 47590,
+  "mode": "upi",
+  "reference": "836235784748",
+  "allocations": [
+   {
+    "invoice": "INV-1308",
+    "amount": 47590
+   }
+  ]
+ },
+ {
+  "id": "PAY-0079",
+  "customer": "C028",
+  "date": "2026-08-30",
+  "amount": 28230,
+  "mode": "upi",
+  "reference": "120449865818",
+  "allocations": [
+   {
+    "invoice": "INV-1295",
+    "amount": 28230
+   }
+  ]
+ },
+ {
+  "id": "PAY-0062",
+  "customer": "C028",
+  "date": "2026-09-01",
+  "amount": 44060,
+  "mode": "upi",
+  "reference": "672426940884",
+  "allocations": [
+   {
+    "invoice": "INV-1275",
+    "amount": 44060
+   }
+  ]
+ },
+ {
+  "id": "PAY-0074",
+  "customer": "C037",
+  "date": "2026-09-02",
+  "amount": 14490,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1290",
+    "amount": 14490
+   }
+  ]
+ },
+ {
+  "id": "PAY-0077",
+  "customer": "C029",
+  "date": "2026-09-03",
+  "amount": 54290,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1293",
+    "amount": 54290
+   }
+  ]
+ },
+ {
+  "id": "PAY-0072",
+  "customer": "C036",
+  "date": "2026-09-04",
+  "amount": 22310,
+  "mode": "upi",
+  "reference": "423536976172",
+  "allocations": [
+   {
+    "invoice": "INV-1288",
+    "amount": 22310
+   }
+  ]
+ },
+ {
+  "id": "PAY-0084",
+  "customer": "C023",
+  "date": "2026-09-05",
+  "amount": 21080,
+  "mode": "neft",
+  "reference": "251680473798",
+  "allocations": [
+   {
+    "invoice": "INV-1302",
+    "amount": 21080
+   }
+  ]
+ },
+ {
+  "id": "PAY-0067",
+  "customer": "C028",
+  "date": "2026-09-06",
+  "amount": 24430,
+  "mode": "neft",
+  "reference": "978274601664",
+  "allocations": [
+   {
+    "invoice": "INV-1282",
+    "amount": 24430
+   }
+  ]
+ },
+ {
+  "id": "PAY-0087",
+  "customer": "C021",
+  "date": "2026-09-06",
+  "amount": 18340,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1305",
+    "amount": 18340
+   }
+  ]
+ },
+ {
+  "id": "PAY-0096",
+  "customer": "C044",
+  "date": "2026-09-06",
+  "amount": 47470,
+  "mode": "upi",
+  "reference": "516553751409",
+  "allocations": [
+   {
+    "invoice": "INV-1318",
+    "amount": 47470
+   }
+  ]
+ },
+ {
+  "id": "PAY-0082",
+  "customer": "C013",
+  "date": "2026-09-07",
+  "amount": 51080,
+  "mode": "upi",
+  "reference": "829023447593",
+  "allocations": [
+   {
+    "invoice": "INV-1299",
+    "amount": 51080
+   }
+  ]
+ },
+ {
+  "id": "PAY-0097",
+  "customer": "C016",
+  "date": "2026-09-08",
+  "amount": 54020,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1319",
+    "amount": 54020
+   }
+  ]
+ },
+ {
+  "id": "PAY-0027",
+  "customer": "C017",
+  "date": "2026-09-09",
+  "amount": 47840,
+  "mode": "upi",
+  "reference": "484006258504",
+  "allocations": [
+   {
+    "invoice": "INV-1230",
+    "amount": 47840
+   }
+  ]
+ },
+ {
+  "id": "PAY-0091",
+  "customer": "C013",
+  "date": "2026-09-09",
+  "amount": 18260,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1311",
+    "amount": 18260
+   }
+  ]
+ },
+ {
+  "id": "PAY-0093",
+  "customer": "C021",
+  "date": "2026-09-09",
+  "amount": 56830,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1314",
+    "amount": 56830
+   }
+  ]
+ },
+ {
+  "id": "PAY-0081",
+  "customer": "C015",
+  "date": "2026-09-10",
+  "amount": 55110,
+  "mode": "upi",
+  "reference": "312462307274",
+  "allocations": [
+   {
+    "invoice": "INV-1298",
+    "amount": 55110
+   }
+  ]
+ },
+ {
+  "id": "PAY-0076",
+  "customer": "C001",
+  "date": "2026-09-11",
+  "amount": 9250,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1292",
+    "amount": 9250
+   }
+  ]
+ },
+ {
+  "id": "PAY-0088",
+  "customer": "C028",
+  "date": "2026-09-11",
+  "amount": 30140,
+  "mode": "upi",
+  "reference": "278484179520",
+  "allocations": [
+   {
+    "invoice": "INV-1307",
+    "amount": 30140
+   }
+  ]
+ },
+ {
+  "id": "PAY-0080",
+  "customer": "C004",
+  "date": "2026-09-12",
+  "amount": 34250,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1297",
+    "amount": 34250
+   }
+  ]
+ },
+ {
+  "id": "PAY-0098",
+  "customer": "C035",
+  "date": "2026-09-12",
+  "amount": 19350,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1320",
+    "amount": 19350
+   }
+  ]
+ },
+ {
+  "id": "PAY-0100",
+  "customer": "C007",
+  "date": "2026-09-12",
+  "amount": 59110,
+  "mode": "upi",
+  "reference": "221790939577",
+  "allocations": [
+   {
+    "invoice": "INV-1323",
+    "amount": 59110
+   }
+  ]
+ },
+ {
+  "id": "PAY-0053",
+  "customer": "C038",
+  "date": "2026-09-14",
+  "amount": 60820,
+  "mode": "upi",
+  "reference": "592021189158",
+  "allocations": [
+   {
+    "invoice": "INV-1264",
+    "amount": 60820
+   }
+  ]
+ },
+ {
+  "id": "PAY-0086",
+  "customer": "C007",
+  "date": "2026-09-14",
+  "amount": 45870,
+  "mode": "upi",
+  "reference": "945212401816",
+  "allocations": [
+   {
+    "invoice": "INV-1304",
+    "amount": 45870
+   }
+  ]
+ },
+ {
+  "id": "PAY-0085",
+  "customer": "C043",
+  "date": "2026-09-18",
+  "amount": 22140,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1303",
+    "amount": 22140
+   }
+  ]
+ },
+ {
+  "id": "PAY-0092",
+  "customer": "C029",
+  "date": "2026-09-18",
+  "amount": 14740,
+  "mode": "upi",
+  "reference": "184070525759",
+  "allocations": [
+   {
+    "invoice": "INV-1312",
+    "amount": 14740
+   }
+  ]
+ },
+ {
+  "id": "PAY-0101",
+  "customer": "C036",
+  "date": "2026-09-18",
+  "amount": 53670,
+  "mode": "neft",
+  "reference": "261340906202",
+  "allocations": [
+   {
+    "invoice": "INV-1325",
+    "amount": 53670
+   }
+  ]
+ },
+ {
+  "id": "PAY-0090",
+  "customer": "C044",
+  "date": "2026-09-20",
+  "amount": 29390,
+  "mode": "upi",
+  "reference": "526667934098",
+  "allocations": [
+   {
+    "invoice": "INV-1309",
+    "amount": 29390
+   }
+  ]
+ },
+ {
+  "id": "PAY-0099",
+  "customer": "C037",
+  "date": "2026-09-21",
+  "amount": 49570,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1322",
+    "amount": 49570
+   }
+  ]
+ },
+ {
+  "id": "PAY-0107",
+  "customer": "C029",
+  "date": "2026-09-21",
+  "amount": 37170,
+  "mode": "upi",
+  "reference": "573106550670",
+  "allocations": [
+   {
+    "invoice": "INV-1332",
+    "amount": 37170
+   }
+  ]
+ },
+ {
+  "id": "PAY-0102",
+  "customer": "C033",
+  "date": "2026-09-24",
+  "amount": 57020,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1326",
+    "amount": 57020
+   }
+  ]
+ },
+ {
+  "id": "PAY-0095",
+  "customer": "C026",
+  "date": "2026-09-25",
+  "amount": 48630,
+  "mode": "upi",
+  "reference": "572448235060",
+  "allocations": [
+   {
+    "invoice": "INV-1317",
+    "amount": 48630
+   }
+  ]
+ },
+ {
+  "id": "PAY-0113",
+  "customer": "C012",
+  "date": "2026-09-25",
+  "amount": 42380,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1339",
+    "amount": 42380
+   }
+  ]
+ },
+ {
+  "id": "PAY-0094",
+  "customer": "C027",
+  "date": "2026-09-26",
+  "amount": 27500,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1316",
+    "amount": 27500
+   }
+  ]
+ },
+ {
+  "id": "PAY-0103",
+  "customer": "C004",
+  "date": "2026-09-27",
+  "amount": 40240,
+  "mode": "upi",
+  "reference": "678807263387",
+  "allocations": [
+   {
+    "invoice": "INV-1327",
+    "amount": 40240
+   }
+  ]
+ },
+ {
+  "id": "PAY-0115",
+  "customer": "C043",
+  "date": "2026-09-27",
+  "amount": 37410,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1341",
+    "amount": 37410
+   }
+  ]
+ },
+ {
+  "id": "PAY-0121",
+  "customer": "C035",
+  "date": "2026-09-27",
+  "amount": 30680,
+  "mode": "upi",
+  "reference": "474373856207",
+  "allocations": [
+   {
+    "invoice": "INV-1349",
+    "amount": 30680
+   }
+  ]
+ },
+ {
+  "id": "PAY-0123",
+  "customer": "C004",
+  "date": "2026-09-27",
+  "amount": 28120,
+  "mode": "upi",
+  "reference": "769694483454",
+  "allocations": [
+   {
+    "invoice": "INV-1351",
+    "amount": 28120
+   }
+  ]
+ },
+ {
+  "id": "PAY-0114",
+  "customer": "C018",
+  "date": "2026-09-28",
+  "amount": 39510,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1340",
+    "amount": 39510
+   }
+  ]
+ },
+ {
+  "id": "PAY-0125",
+  "customer": "C018",
+  "date": "2026-09-29",
+  "amount": 32170,
+  "mode": "neft",
+  "reference": "785149227966",
+  "allocations": [
+   {
+    "invoice": "INV-1354",
+    "amount": 32170
+   }
+  ]
+ },
+ {
+  "id": "PAY-0124",
+  "customer": "C016",
+  "date": "2026-09-30",
+  "amount": 14410,
+  "mode": "upi",
+  "reference": "845171944623",
+  "allocations": [
+   {
+    "invoice": "INV-1353",
+    "amount": 14410
+   }
+  ]
+ },
+ {
+  "id": "PAY-0108",
+  "customer": "C021",
+  "date": "2026-10-01",
+  "amount": 18340,
+  "mode": "upi",
+  "reference": "181620447685",
+  "allocations": [
+   {
+    "invoice": "INV-1333",
+    "amount": 18340
+   }
+  ]
+ },
+ {
+  "id": "PAY-0116",
+  "customer": "C007",
+  "date": "2026-10-01",
+  "amount": 22110,
+  "mode": "upi",
+  "reference": "896743737190",
+  "allocations": [
+   {
+    "invoice": "INV-1342",
+    "amount": 22110
+   }
+  ]
+ },
+ {
+  "id": "PAY-0104",
+  "customer": "C025",
+  "date": "2026-10-02",
+  "amount": 43620,
+  "mode": "neft",
+  "reference": "939567096086",
+  "allocations": [
+   {
+    "invoice": "INV-1328",
+    "amount": 43620
+   }
+  ]
+ },
+ {
+  "id": "PAY-0118",
+  "customer": "C035",
+  "date": "2026-10-03",
+  "amount": 17860,
+  "mode": "upi",
+  "reference": "611329945589",
+  "allocations": [
+   {
+    "invoice": "INV-1346",
+    "amount": 17860
+   }
+  ]
+ },
+ {
+  "id": "PAY-0106",
+  "customer": "C023",
+  "date": "2026-10-05",
+  "amount": 8350,
+  "mode": "upi",
+  "reference": "390639511943",
+  "allocations": [
+   {
+    "invoice": "INV-1331",
+    "amount": 8350
+   }
+  ]
+ },
+ {
+  "id": "PAY-0017",
+  "customer": "C005",
+  "date": "2026-10-06",
+  "amount": 36760,
+  "mode": "upi",
+  "reference": "403276019082",
+  "allocations": [
+   {
+    "invoice": "INV-1218",
+    "amount": 36760
+   }
+  ]
+ },
+ {
+  "id": "PAY-0105",
+  "customer": "C003",
+  "date": "2026-10-07",
+  "amount": 37520,
+  "mode": "upi",
+  "reference": "177356332520",
+  "allocations": [
+   {
+    "invoice": "INV-1329",
+    "amount": 37520
+   }
+  ]
+ },
+ {
+  "id": "PAY-0120",
+  "customer": "C015",
+  "date": "2026-10-12",
+  "amount": 33560,
+  "mode": "upi",
+  "reference": "250625078608",
+  "allocations": [
+   {
+    "invoice": "INV-1348",
+    "amount": 33560
+   }
+  ]
+ },
+ {
+  "id": "PAY-0122",
+  "customer": "C043",
+  "date": "2026-10-12",
+  "amount": 50000,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1350",
+    "amount": 50000
+   }
+  ]
+ },
+ {
+  "id": "PAY-0133",
+  "customer": "C032",
+  "date": "2026-10-12",
+  "amount": 51670,
+  "mode": "upi",
+  "reference": "969881642860",
+  "allocations": [
+   {
+    "invoice": "INV-1367",
+    "amount": 51670
+   }
+  ]
+ },
+ {
+  "id": "PAY-0111",
+  "customer": "C015",
+  "date": "2026-10-13",
+  "amount": 30430,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1337",
+    "amount": 30430
+   }
+  ]
+ },
+ {
+  "id": "PAY-0112",
+  "customer": "C020",
+  "date": "2026-10-14",
+  "amount": 36480,
+  "mode": "upi",
+  "reference": "745423523591",
+  "allocations": [
+   {
+    "invoice": "INV-1338",
+    "amount": 36480
+   }
+  ]
+ },
+ {
+  "id": "PAY-0119",
+  "customer": "C013",
+  "date": "2026-10-14",
+  "amount": 5870,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1347",
+    "amount": 5870
+   }
+  ]
+ },
+ {
+  "id": "PAY-0126",
+  "customer": "C041",
+  "date": "2026-10-15",
+  "amount": 2140,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1355",
+    "amount": 2140
+   }
+  ]
+ },
+ {
+  "id": "PAY-0138",
+  "customer": "C036",
+  "date": "2026-10-15",
+  "amount": 8440,
+  "mode": "upi",
+  "reference": "355025928762",
+  "allocations": [
+   {
+    "invoice": "INV-1373",
+    "amount": 8440
+   }
+  ]
+ },
+ {
+  "id": "PAY-0109",
+  "customer": "C038",
+  "date": "2026-10-16",
+  "amount": 23550,
+  "mode": "upi",
+  "reference": "610951468375",
+  "allocations": [
+   {
+    "invoice": "INV-1334",
+    "amount": 23550
+   }
+  ]
+ },
+ {
+  "id": "PAY-0117",
+  "customer": "C019",
+  "date": "2026-10-16",
+  "amount": 13740,
+  "mode": "upi",
+  "reference": "915011329376",
+  "allocations": [
+   {
+    "invoice": "INV-1344",
+    "amount": 13740
+   }
+  ]
+ },
+ {
+  "id": "PAY-0130",
+  "customer": "C039",
+  "date": "2026-10-16",
+  "amount": 27010,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1362",
+    "amount": 27010
+   }
+  ]
+ },
+ {
+  "id": "PAY-0139",
+  "customer": "C013",
+  "date": "2026-10-16",
+  "amount": 53530,
+  "mode": "upi",
+  "reference": "202093839689",
+  "allocations": [
+   {
+    "invoice": "INV-1374",
+    "amount": 53530
+   }
+  ]
+ },
+ {
+  "id": "PAY-0129",
+  "customer": "C009",
+  "date": "2026-10-17",
+  "amount": 15190,
+  "mode": "neft",
+  "reference": "566042637026",
+  "allocations": [
+   {
+    "invoice": "INV-1361",
+    "amount": 15190
+   }
+  ]
+ },
+ {
+  "id": "PAY-0131",
+  "customer": "C036",
+  "date": "2026-10-18",
+  "amount": 6410,
+  "mode": "upi",
+  "reference": "555204113098",
+  "allocations": [
+   {
+    "invoice": "INV-1363",
+    "amount": 6410
+   }
+  ]
+ },
+ {
+  "id": "PAY-0071",
+  "customer": "C011",
+  "date": "2026-10-20",
+  "amount": 21300,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1286",
+    "amount": 21300
+   }
+  ]
+ },
+ {
+  "id": "PAY-0078",
+  "customer": "C034",
+  "date": "2026-10-20",
+  "amount": 25550,
+  "mode": "upi",
+  "reference": "441390178274",
+  "allocations": [
+   {
+    "invoice": "INV-1294",
+    "amount": 25550
+   }
+  ]
+ },
+ {
+  "id": "PAY-0127",
+  "customer": "C039",
+  "date": "2026-10-20",
+  "amount": 44230,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1356",
+    "amount": 44230
+   }
+  ]
+ },
+ {
+  "id": "PAY-0142",
+  "customer": "C036",
+  "date": "2026-10-20",
+  "amount": 40540,
+  "mode": "upi",
+  "reference": "752087594431",
+  "allocations": [
+   {
+    "invoice": "INV-1377",
+    "amount": 40540
+   }
+  ]
+ },
+ {
+  "id": "PAY-0140",
+  "customer": "C015",
+  "date": "2026-10-24",
+  "amount": 3750,
+  "mode": "upi",
+  "reference": "357565988829",
+  "allocations": [
+   {
+    "invoice": "INV-1375",
+    "amount": 3750
+   }
+  ]
+ },
+ {
+  "id": "PAY-0145",
+  "customer": "C013",
+  "date": "2026-10-24",
+  "amount": 22740,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1380",
+    "amount": 22740
+   }
+  ]
+ },
+ {
+  "id": "PAY-0152",
+  "customer": "C030",
+  "date": "2026-10-24",
+  "amount": 24830,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1389",
+    "amount": 24830
+   }
+  ]
+ },
+ {
+  "id": "PAY-0128",
+  "customer": "C014",
+  "date": "2026-10-25",
+  "amount": 30670,
+  "mode": "upi",
+  "reference": "885301193855",
+  "allocations": [
+   {
+    "invoice": "INV-1359",
+    "amount": 30670
+   }
+  ]
+ },
+ {
+  "id": "PAY-0147",
+  "customer": "C010",
+  "date": "2026-10-25",
+  "amount": 44700,
+  "mode": "neft",
+  "reference": "503578596906",
+  "allocations": [
+   {
+    "invoice": "INV-1383",
+    "amount": 44700
+   }
+  ]
+ },
+ {
+  "id": "PAY-0040",
+  "customer": "C005",
+  "date": "2026-10-27",
+  "amount": 59510,
+  "mode": "upi",
+  "reference": "714274673359",
+  "allocations": [
+   {
+    "invoice": "INV-1248",
+    "amount": 59510
+   }
+  ]
+ },
+ {
+  "id": "PAY-0149",
+  "customer": "C035",
+  "date": "2026-10-29",
+  "amount": 44810,
+  "mode": "upi",
+  "reference": "930378439726",
+  "allocations": [
+   {
+    "invoice": "INV-1385",
+    "amount": 44810
+   }
+  ]
+ },
+ {
+  "id": "PAY-0136",
+  "customer": "C028",
+  "date": "2026-10-30",
+  "amount": 10330,
+  "mode": "upi",
+  "reference": "359590770162",
+  "allocations": [
+   {
+    "invoice": "INV-1371",
+    "amount": 10330
+   }
+  ]
+ },
+ {
+  "id": "PAY-0144",
+  "customer": "C012",
+  "date": "2026-11-01",
+  "amount": 38690,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1379",
+    "amount": 38690
+   }
+  ]
+ },
+ {
+  "id": "PAY-0161",
+  "customer": "C033",
+  "date": "2026-11-01",
+  "amount": 48270,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1403",
+    "amount": 48270
+   }
+  ]
+ },
+ {
+  "id": "PAY-0110",
+  "customer": "C027",
+  "date": "2026-11-03",
+  "amount": 1840,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1335",
+    "amount": 1840
+   }
+  ]
+ },
+ {
+  "id": "PAY-0151",
+  "customer": "C022",
+  "date": "2026-11-03",
+  "amount": 11470,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1387",
+    "amount": 11470
+   }
+  ]
+ },
+ {
+  "id": "PAY-0153",
+  "customer": "C003",
+  "date": "2026-11-03",
+  "amount": 59430,
+  "mode": "upi",
+  "reference": "322302264559",
+  "allocations": [
+   {
+    "invoice": "INV-1392",
+    "amount": 59430
+   }
+  ]
+ },
+ {
+  "id": "PAY-0070",
+  "customer": "C011",
+  "date": "2026-11-04",
+  "amount": 50110,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1285",
+    "amount": 50110
+   }
+  ]
+ },
+ {
+  "id": "PAY-0132",
+  "customer": "C020",
+  "date": "2026-11-04",
+  "amount": 17800,
+  "mode": "upi",
+  "reference": "711609938464",
+  "allocations": [
+   {
+    "invoice": "INV-1366",
+    "amount": 17800
+   }
+  ]
+ },
+ {
+  "id": "PAY-0137",
+  "customer": "C015",
+  "date": "2026-11-04",
+  "amount": 35780,
+  "mode": "upi",
+  "reference": "974746181694",
+  "allocations": [
+   {
+    "invoice": "INV-1372",
+    "amount": 35780
+   }
+  ]
+ },
+ {
+  "id": "PAY-0157",
+  "customer": "C041",
+  "date": "2026-11-04",
+  "amount": 57480,
+  "mode": "upi",
+  "reference": "388311770974",
+  "allocations": [
+   {
+    "invoice": "INV-1398",
+    "amount": 57480
+   }
+  ]
+ },
+ {
+  "id": "PAY-0162",
+  "customer": "C044",
+  "date": "2026-11-05",
+  "amount": 5680,
+  "mode": "neft",
+  "reference": "193750412597",
+  "allocations": [
+   {
+    "invoice": "INV-1404",
+    "amount": 5680
+   }
+  ]
+ },
+ {
+  "id": "PAY-0143",
+  "customer": "C044",
+  "date": "2026-11-07",
+  "amount": 19840,
+  "mode": "upi",
+  "reference": "294493605972",
+  "allocations": [
+   {
+    "invoice": "INV-1378",
+    "amount": 19840
+   }
+  ]
+ },
+ {
+  "id": "PAY-0146",
+  "customer": "C043",
+  "date": "2026-11-07",
+  "amount": 60900,
+  "mode": "upi",
+  "reference": "323597496835",
+  "allocations": [
+   {
+    "invoice": "INV-1381",
+    "amount": 60900
+   }
+  ]
+ },
+ {
+  "id": "PAY-0141",
+  "customer": "C026",
+  "date": "2026-11-09",
+  "amount": 51440,
+  "mode": "neft",
+  "reference": "234535431106",
+  "allocations": [
+   {
+    "invoice": "INV-1376",
+    "amount": 51440
+   }
+  ]
+ },
+ {
+  "id": "PAY-0163",
+  "customer": "C029",
+  "date": "2026-11-10",
+  "amount": 53210,
+  "mode": "upi",
+  "reference": "816291236340",
+  "allocations": [
+   {
+    "invoice": "INV-1407",
+    "amount": 53210
+   }
+  ]
+ },
+ {
+  "id": "PAY-0148",
+  "customer": "C032",
+  "date": "2026-11-11",
+  "amount": 16390,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1384",
+    "amount": 16390
+   }
+  ]
+ },
+ {
+  "id": "PAY-0156",
+  "customer": "C001",
+  "date": "2026-11-12",
+  "amount": 6050,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1397",
+    "amount": 6050
+   }
+  ]
+ },
+ {
+  "id": "PAY-0150",
+  "customer": "C001",
+  "date": "2026-11-13",
+  "amount": 38040,
+  "mode": "upi",
+  "reference": "774637928723",
+  "allocations": [
+   {
+    "invoice": "INV-1386",
+    "amount": 38040
+   }
+  ]
+ },
+ {
+  "id": "PAY-0154",
+  "customer": "C012",
+  "date": "2026-11-13",
+  "amount": 37070,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1393",
+    "amount": 37070
+   }
+  ]
+ },
+ {
+  "id": "PAY-0134",
+  "customer": "C014",
+  "date": "2026-11-15",
+  "amount": 49560,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1368",
+    "amount": 49560
+   }
+  ]
+ },
+ {
+  "id": "PAY-0170",
+  "customer": "C030",
+  "date": "2026-11-15",
+  "amount": 47940,
+  "mode": "neft",
+  "reference": "272236705790",
+  "allocations": [
+   {
+    "invoice": "INV-1417",
+    "amount": 47940
+   }
+  ]
+ },
+ {
+  "id": "PAY-0171",
+  "customer": "C040",
+  "date": "2026-11-18",
+  "amount": 21070,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1418",
+    "amount": 21070
+   }
+  ]
+ },
+ {
+  "id": "PAY-0159",
+  "customer": "C021",
+  "date": "2026-11-20",
+  "amount": 21390,
+  "mode": "neft",
+  "reference": "849933397806",
+  "allocations": [
+   {
+    "invoice": "INV-1401",
+    "amount": 21390
+   }
+  ]
+ },
+ {
+  "id": "PAY-0160",
+  "customer": "C029",
+  "date": "2026-11-20",
+  "amount": 42970,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1402",
+    "amount": 42970
+   }
+  ]
+ },
+ {
+  "id": "PAY-0158",
+  "customer": "C012",
+  "date": "2026-11-21",
+  "amount": 11550,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1400",
+    "amount": 11550
+   }
+  ]
+ },
+ {
+  "id": "PAY-0172",
+  "customer": "C010",
+  "date": "2026-11-21",
+  "amount": 19320,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1423",
+    "amount": 19320
+   }
+  ]
+ },
+ {
+  "id": "PAY-0135",
+  "customer": "C002",
+  "date": "2026-11-24",
+  "amount": 25500,
+  "mode": "neft",
+  "reference": "939445099174",
+  "allocations": [
+   {
+    "invoice": "INV-1369",
+    "amount": 25500
+   }
+  ]
+ },
+ {
+  "id": "PAY-0165",
+  "customer": "C026",
+  "date": "2026-11-25",
+  "amount": 7250,
+  "mode": "upi",
+  "reference": "540029686925",
+  "allocations": [
+   {
+    "invoice": "INV-1409",
+    "amount": 7250
+   }
+  ]
+ },
+ {
+  "id": "PAY-0166",
+  "customer": "C040",
+  "date": "2026-11-25",
+  "amount": 25300,
+  "mode": "neft",
+  "reference": "819154551426",
+  "allocations": [
+   {
+    "invoice": "INV-1411",
+    "amount": 25300
+   }
+  ]
+ },
+ {
+  "id": "PAY-0168",
+  "customer": "C006",
+  "date": "2026-11-25",
+  "amount": 32460,
+  "mode": "neft",
+  "reference": "509989410585",
+  "allocations": [
+   {
+    "invoice": "INV-1414",
+    "amount": 32460
+   }
+  ]
+ },
+ {
+  "id": "PAY-0155",
+  "customer": "C031",
+  "date": "2026-11-26",
+  "amount": 3480,
+  "mode": "upi",
+  "reference": "218629416695",
+  "allocations": [
+   {
+    "invoice": "INV-1396",
+    "amount": 3480
+   }
+  ]
+ },
+ {
+  "id": "PAY-0164",
+  "customer": "C016",
+  "date": "2026-11-27",
+  "amount": 42250,
+  "mode": "neft",
+  "reference": "764856594238",
+  "allocations": [
+   {
+    "invoice": "INV-1408",
+    "amount": 42250
+   }
+  ]
+ },
+ {
+  "id": "PAY-0169",
+  "customer": "C009",
+  "date": "2026-11-27",
+  "amount": 11400,
+  "mode": "cheque",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1415",
+    "amount": 11400
+   }
+  ]
+ },
+ {
+  "id": "PAY-0167",
+  "customer": "C037",
+  "date": "2026-11-28",
+  "amount": 42560,
+  "mode": "upi",
+  "reference": "237985317886",
+  "allocations": [
+   {
+    "invoice": "INV-1413",
+    "amount": 42560
+   }
+  ]
+ },
+ {
+  "id": "PAY-0173",
+  "customer": "C018",
+  "date": "2026-11-28",
+  "amount": 55230,
+  "mode": "cash",
+  "reference": "",
+  "allocations": [
+   {
+    "invoice": "INV-1439",
+    "amount": 55230
+   }
+  ]
+ }
+]

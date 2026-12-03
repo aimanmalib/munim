@@ -1,0 +1,5 @@
+# UPI collections export for munimdemo@okaxis (SYNTHETIC - generated test data)
+Date,Time,Transaction ID,UTR,Payer Name,Payer VPA,Amount (INR),Status,Remarks
+2026-11-29,15:29,T261129275661022,369449274076,MILIND JOSHI,joshidepartmen@paytm,48940.00,SUCCESS,bill 1430
+2026-11-30,16:44,T261130881257098,484379570960,NEHA KAPOOR,freshmartretai@oksbi,19310.00,SUCCESS,bal pay
+2026-12-01,13:15,T261201712548999,963775045710,SAMEER P,sameer.504@ybl,7840.00,SUCCESS,goods

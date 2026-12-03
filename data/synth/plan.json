@@ -1,0 +1,21 @@
+{
+  "_note": "Corpus mix: [format, kind, language] per inbound item; upi_csv / pdf items list the kinds of their rows.",
+  "items": [
+    ["text", "pay_ref", "hinglish"], ["text", "pay_ref", "en"], ["text", "pay_ref", "hi"], ["text", "pay_ref", "mr"],
+    ["text", "pay_noref", "hinglish"], ["text", "pay_noref", "mr"], ["text", "pay_noref", "hi"],
+    ["text", "pay_short", "hi"], ["text", "pay_short", "hinglish"], ["text", "pay_round", "hinglish"], ["text", "pay_early", "en"],
+    ["text", "pay_gupta", "hinglish"], ["text", "pay_gupta", "hi"], ["text", "pay_unknown", "en"],
+    ["text", "ext_ok", "hinglish"], ["text", "ext_ok", "mr"], ["text", "ext_hold", "hi"], ["text", "ext_hold", "mr"],
+    ["text", "order_hold", "hinglish"], ["text", "order_hold", "en"], ["text", "dispute", "mr"], ["text", "dispute", "hinglish"],
+    ["voice", "pay_ref", "hi"], ["voice", "pay_ref", "mr"], ["voice", "pay_short", "hi"], ["voice", "pay_short", "mr"],
+    ["voice", "pay_gupta", "hi"], ["voice", "ext_ok", "mr"], ["voice", "ext_hold", "hi"], ["voice", "dispute", "mr"],
+    ["image", "pay_ref", "hi"], ["image", "pay_ref", "mr"], ["image", "pay_ref", "en"], ["image", "pay_noref", "hi"],
+    ["image", "pay_round", "mr"], ["image", "pay_early", "en"], ["image", "pay_short", "hi"], ["image", "pay_gupta", "hi"],
+    ["upi_csv", ["pay_ref", "pay_noref", "pay_unknown"], "en"], ["upi_csv", ["pay_ref", "pay_round", "pay_short"], "en"],
+    ["upi_csv", ["pay_gupta", "pay_ref", "pay_noref"], "en"], ["upi_csv", ["pay_ref", "pay_ref", "pay_unknown", "pay_noref"], "en"],
+    ["upi_csv", ["pay_short", "pay_ref", "pay_early"], "en"], ["upi_csv", ["pay_noref", "pay_ref", "pay_round"], "en"],
+    ["pdf", ["pay_ref", "pay_noref", "pay_unknown"], "en"], ["pdf", ["pay_ref", "pay_short", "pay_ref"], "en"],
+    ["pdf", ["pay_noref", "pay_gupta", "pay_ref"], "en"], ["pdf", ["pay_ref", "pay_round", "pay_noref"], "en"],
+    ["pdf", ["pay_unknown", "pay_ref", "pay_short"], "en"]
+  ]
+}

@@ -1,0 +1,2261 @@
+[
+ {
+  "id": "INV-1201",
+  "customer": "C033",
+  "date": "2026-06-15",
+  "due": "2026-06-30",
+  "amount": 6430,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1202",
+  "customer": "C022",
+  "date": "2026-06-16",
+  "due": "2026-07-01",
+  "amount": 13980,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1203",
+  "customer": "C016",
+  "date": "2026-06-17",
+  "due": "2026-07-02",
+  "amount": 27700,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1204",
+  "customer": "C003",
+  "date": "2026-06-18",
+  "due": "2026-07-18",
+  "amount": 6810,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1205",
+  "customer": "C043",
+  "date": "2026-06-18",
+  "due": "2026-08-02",
+  "amount": 2770,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1206",
+  "customer": "C007",
+  "date": "2026-06-19",
+  "due": "2026-07-19",
+  "amount": 58770,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1207",
+  "customer": "C022",
+  "date": "2026-06-19",
+  "due": "2026-07-04",
+  "amount": 37280,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1208",
+  "customer": "C042",
+  "date": "2026-06-19",
+  "due": "2026-07-04",
+  "amount": 2170,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1209",
+  "customer": "C022",
+  "date": "2026-06-20",
+  "due": "2026-07-05",
+  "amount": 28190,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1210",
+  "customer": "C009",
+  "date": "2026-06-22",
+  "due": "2026-07-22",
+  "amount": 9370,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1211",
+  "customer": "C021",
+  "date": "2026-06-22",
+  "due": "2026-08-06",
+  "amount": 46170,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1212",
+  "customer": "C033",
+  "date": "2026-06-22",
+  "due": "2026-07-07",
+  "amount": 14920,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1213",
+  "customer": "C008",
+  "date": "2026-06-24",
+  "due": "2026-07-24",
+  "amount": 49180,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1214",
+  "customer": "C033",
+  "date": "2026-06-24",
+  "due": "2026-07-09",
+  "amount": 19310,
+  "outstanding": 19310,
+  "status": "open"
+ },
+ {
+  "id": "INV-1215",
+  "customer": "C041",
+  "date": "2026-06-24",
+  "due": "2026-07-09",
+  "amount": 32470,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1216",
+  "customer": "C002",
+  "date": "2026-06-25",
+  "due": "2026-07-10",
+  "amount": 41090,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1217",
+  "customer": "C003",
+  "date": "2026-06-25",
+  "due": "2026-07-25",
+  "amount": 32910,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1218",
+  "customer": "C005",
+  "date": "2026-06-25",
+  "due": "2026-08-09",
+  "amount": 36760,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1219",
+  "customer": "C001",
+  "date": "2026-06-26",
+  "due": "2026-07-26",
+  "amount": 39150,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1220",
+  "customer": "C018",
+  "date": "2026-06-27",
+  "due": "2026-07-27",
+  "amount": 20480,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1221",
+  "customer": "C020",
+  "date": "2026-06-27",
+  "due": "2026-08-11",
+  "amount": 2200,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1222",
+  "customer": "C010",
+  "date": "2026-06-29",
+  "due": "2026-07-14",
+  "amount": 23370,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1223",
+  "customer": "C019",
+  "date": "2026-06-29",
+  "due": "2026-07-29",
+  "amount": 56550,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1224",
+  "customer": "C024",
+  "date": "2026-06-29",
+  "due": "2026-07-29",
+  "amount": 55590,
+  "outstanding": 55590,
+  "status": "open"
+ },
+ {
+  "id": "INV-1225",
+  "customer": "C026",
+  "date": "2026-06-29",
+  "due": "2026-08-13",
+  "amount": 58560,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1226",
+  "customer": "C006",
+  "date": "2026-06-30",
+  "due": "2026-07-30",
+  "amount": 14750,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1227",
+  "customer": "C011",
+  "date": "2026-06-30",
+  "due": "2026-07-15",
+  "amount": 51050,
+  "outstanding": 51050,
+  "status": "open"
+ },
+ {
+  "id": "INV-1228",
+  "customer": "C023",
+  "date": "2026-06-30",
+  "due": "2026-08-14",
+  "amount": 49040,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1229",
+  "customer": "C012",
+  "date": "2026-07-02",
+  "due": "2026-08-01",
+  "amount": 54720,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1230",
+  "customer": "C017",
+  "date": "2026-07-02",
+  "due": "2026-08-16",
+  "amount": 47840,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1231",
+  "customer": "C009",
+  "date": "2026-07-03",
+  "due": "2026-08-02",
+  "amount": 41540,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1232",
+  "customer": "C024",
+  "date": "2026-07-03",
+  "due": "2026-08-02",
+  "amount": 42870,
+  "outstanding": 42870,
+  "status": "open"
+ },
+ {
+  "id": "INV-1233",
+  "customer": "C025",
+  "date": "2026-07-03",
+  "due": "2026-07-18",
+  "amount": 5080,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1234",
+  "customer": "C033",
+  "date": "2026-07-03",
+  "due": "2026-07-18",
+  "amount": 51220,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1235",
+  "customer": "C001",
+  "date": "2026-07-04",
+  "due": "2026-08-03",
+  "amount": 15010,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1236",
+  "customer": "C004",
+  "date": "2026-07-06",
+  "due": "2026-08-05",
+  "amount": 24630,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1237",
+  "customer": "C006",
+  "date": "2026-07-07",
+  "due": "2026-08-06",
+  "amount": 57390,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1238",
+  "customer": "C027",
+  "date": "2026-07-07",
+  "due": "2026-07-22",
+  "amount": 37150,
+  "outstanding": 37150,
+  "status": "open"
+ },
+ {
+  "id": "INV-1239",
+  "customer": "C031",
+  "date": "2026-07-07",
+  "due": "2026-08-06",
+  "amount": 4010,
+  "outstanding": 4010,
+  "status": "open"
+ },
+ {
+  "id": "INV-1240",
+  "customer": "C034",
+  "date": "2026-07-07",
+  "due": "2026-08-06",
+  "amount": 13440,
+  "outstanding": 13440,
+  "status": "open"
+ },
+ {
+  "id": "INV-1241",
+  "customer": "C036",
+  "date": "2026-07-07",
+  "due": "2026-08-06",
+  "amount": 4990,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1242",
+  "customer": "C042",
+  "date": "2026-07-07",
+  "due": "2026-07-22",
+  "amount": 55130,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1243",
+  "customer": "C041",
+  "date": "2026-07-08",
+  "due": "2026-07-23",
+  "amount": 4630,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1244",
+  "customer": "C032",
+  "date": "2026-07-09",
+  "due": "2026-08-08",
+  "amount": 26040,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1245",
+  "customer": "C044",
+  "date": "2026-07-10",
+  "due": "2026-07-25",
+  "amount": 19340,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1246",
+  "customer": "C035",
+  "date": "2026-07-12",
+  "due": "2026-08-11",
+  "amount": 42310,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1247",
+  "customer": "C037",
+  "date": "2026-07-13",
+  "due": "2026-08-12",
+  "amount": 5790,
+  "outstanding": 5790,
+  "status": "open"
+ },
+ {
+  "id": "INV-1248",
+  "customer": "C005",
+  "date": "2026-07-14",
+  "due": "2026-08-28",
+  "amount": 59510,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1249",
+  "customer": "C007",
+  "date": "2026-07-14",
+  "due": "2026-08-13",
+  "amount": 27730,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1250",
+  "customer": "C044",
+  "date": "2026-07-14",
+  "due": "2026-07-29",
+  "amount": 38660,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1251",
+  "customer": "C006",
+  "date": "2026-07-16",
+  "due": "2026-08-15",
+  "amount": 27070,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1252",
+  "customer": "C014",
+  "date": "2026-07-16",
+  "due": "2026-08-30",
+  "amount": 60360,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1253",
+  "customer": "C019",
+  "date": "2026-07-16",
+  "due": "2026-08-15",
+  "amount": 52090,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1254",
+  "customer": "C030",
+  "date": "2026-07-16",
+  "due": "2026-08-15",
+  "amount": 31520,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1255",
+  "customer": "C011",
+  "date": "2026-07-18",
+  "due": "2026-08-02",
+  "amount": 43950,
+  "outstanding": 43950,
+  "status": "open"
+ },
+ {
+  "id": "INV-1256",
+  "customer": "C019",
+  "date": "2026-07-20",
+  "due": "2026-08-19",
+  "amount": 61210,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1257",
+  "customer": "C030",
+  "date": "2026-07-24",
+  "due": "2026-08-23",
+  "amount": 2410,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1258",
+  "customer": "C017",
+  "date": "2026-07-25",
+  "due": "2026-09-08",
+  "amount": 4800,
+  "outstanding": 4800,
+  "status": "open"
+ },
+ {
+  "id": "INV-1259",
+  "customer": "C022",
+  "date": "2026-07-27",
+  "due": "2026-08-11",
+  "amount": 27360,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1260",
+  "customer": "C043",
+  "date": "2026-07-27",
+  "due": "2026-09-10",
+  "amount": 12260,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1261",
+  "customer": "C039",
+  "date": "2026-07-29",
+  "due": "2026-08-13",
+  "amount": 13610,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1262",
+  "customer": "C010",
+  "date": "2026-07-30",
+  "due": "2026-08-14",
+  "amount": 21880,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1263",
+  "customer": "C024",
+  "date": "2026-07-30",
+  "due": "2026-08-29",
+  "amount": 53690,
+  "outstanding": 53690,
+  "status": "open"
+ },
+ {
+  "id": "INV-1264",
+  "customer": "C038",
+  "date": "2026-07-30",
+  "due": "2026-08-14",
+  "amount": 60820,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1265",
+  "customer": "C041",
+  "date": "2026-07-30",
+  "due": "2026-08-14",
+  "amount": 49450,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1266",
+  "customer": "C017",
+  "date": "2026-07-31",
+  "due": "2026-09-14",
+  "amount": 54470,
+  "outstanding": 54470,
+  "status": "open"
+ },
+ {
+  "id": "INV-1267",
+  "customer": "C021",
+  "date": "2026-07-31",
+  "due": "2026-09-14",
+  "amount": 28230,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1268",
+  "customer": "C036",
+  "date": "2026-08-02",
+  "due": "2026-09-01",
+  "amount": 60350,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1269",
+  "customer": "C039",
+  "date": "2026-08-02",
+  "due": "2026-08-17",
+  "amount": 39570,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1270",
+  "customer": "C005",
+  "date": "2026-08-06",
+  "due": "2026-09-20",
+  "amount": 46030,
+  "outstanding": 46030,
+  "status": "open"
+ },
+ {
+  "id": "INV-1271",
+  "customer": "C010",
+  "date": "2026-08-06",
+  "due": "2026-08-21",
+  "amount": 21240,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1272",
+  "customer": "C026",
+  "date": "2026-08-06",
+  "due": "2026-09-20",
+  "amount": 25270,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1273",
+  "customer": "C015",
+  "date": "2026-08-08",
+  "due": "2026-09-07",
+  "amount": 47680,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1274",
+  "customer": "C025",
+  "date": "2026-08-08",
+  "due": "2026-08-23",
+  "amount": 20060,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1275",
+  "customer": "C028",
+  "date": "2026-08-08",
+  "due": "2026-09-22",
+  "amount": 44060,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1276",
+  "customer": "C005",
+  "date": "2026-08-09",
+  "due": "2026-09-23",
+  "amount": 25460,
+  "outstanding": 25460,
+  "status": "open"
+ },
+ {
+  "id": "INV-1277",
+  "customer": "C012",
+  "date": "2026-08-09",
+  "due": "2026-09-08",
+  "amount": 46170,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1278",
+  "customer": "C042",
+  "date": "2026-08-09",
+  "due": "2026-08-24",
+  "amount": 35760,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1279",
+  "customer": "C042",
+  "date": "2026-08-09",
+  "due": "2026-08-24",
+  "amount": 17010,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1280",
+  "customer": "C016",
+  "date": "2026-08-10",
+  "due": "2026-08-25",
+  "amount": 20960,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1281",
+  "customer": "C017",
+  "date": "2026-08-11",
+  "due": "2026-09-25",
+  "amount": 18980,
+  "outstanding": 18980,
+  "status": "open"
+ },
+ {
+  "id": "INV-1282",
+  "customer": "C028",
+  "date": "2026-08-12",
+  "due": "2026-09-26",
+  "amount": 24430,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1283",
+  "customer": "C041",
+  "date": "2026-08-12",
+  "due": "2026-08-27",
+  "amount": 47300,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1284",
+  "customer": "C041",
+  "date": "2026-08-12",
+  "due": "2026-08-27",
+  "amount": 57500,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1285",
+  "customer": "C011",
+  "date": "2026-08-13",
+  "due": "2026-08-28",
+  "amount": 50110,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1286",
+  "customer": "C011",
+  "date": "2026-08-13",
+  "due": "2026-08-28",
+  "amount": 21300,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1287",
+  "customer": "C002",
+  "date": "2026-08-15",
+  "due": "2026-08-30",
+  "amount": 60160,
+  "outstanding": 60160,
+  "status": "open"
+ },
+ {
+  "id": "INV-1288",
+  "customer": "C036",
+  "date": "2026-08-15",
+  "due": "2026-09-14",
+  "amount": 22310,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1289",
+  "customer": "C013",
+  "date": "2026-08-16",
+  "due": "2026-09-30",
+  "amount": 61790,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1290",
+  "customer": "C037",
+  "date": "2026-08-17",
+  "due": "2026-09-16",
+  "amount": 14490,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1291",
+  "customer": "C042",
+  "date": "2026-08-17",
+  "due": "2026-09-01",
+  "amount": 30110,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1292",
+  "customer": "C001",
+  "date": "2026-08-18",
+  "due": "2026-09-17",
+  "amount": 9250,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1293",
+  "customer": "C029",
+  "date": "2026-08-18",
+  "due": "2026-09-02",
+  "amount": 54290,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1294",
+  "customer": "C034",
+  "date": "2026-08-18",
+  "due": "2026-09-17",
+  "amount": 25550,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1295",
+  "customer": "C028",
+  "date": "2026-08-19",
+  "due": "2026-10-03",
+  "amount": 28230,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1296",
+  "customer": "C032",
+  "date": "2026-08-19",
+  "due": "2026-09-18",
+  "amount": 13800,
+  "outstanding": 13800,
+  "status": "open"
+ },
+ {
+  "id": "INV-1297",
+  "customer": "C004",
+  "date": "2026-08-20",
+  "due": "2026-09-19",
+  "amount": 34250,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1298",
+  "customer": "C015",
+  "date": "2026-08-21",
+  "due": "2026-09-20",
+  "amount": 55110,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1299",
+  "customer": "C013",
+  "date": "2026-08-22",
+  "due": "2026-10-06",
+  "amount": 51080,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1300",
+  "customer": "C032",
+  "date": "2026-08-23",
+  "due": "2026-09-22",
+  "amount": 18210,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1301",
+  "customer": "C002",
+  "date": "2026-08-24",
+  "due": "2026-09-08",
+  "amount": 23280,
+  "outstanding": 23280,
+  "status": "open"
+ },
+ {
+  "id": "INV-1302",
+  "customer": "C023",
+  "date": "2026-08-24",
+  "due": "2026-10-08",
+  "amount": 21080,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1303",
+  "customer": "C043",
+  "date": "2026-08-24",
+  "due": "2026-10-08",
+  "amount": 22140,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1304",
+  "customer": "C007",
+  "date": "2026-08-25",
+  "due": "2026-09-24",
+  "amount": 45870,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1305",
+  "customer": "C021",
+  "date": "2026-08-25",
+  "due": "2026-10-09",
+  "amount": 18340,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1306",
+  "customer": "C024",
+  "date": "2026-08-25",
+  "due": "2026-09-24",
+  "amount": 6200,
+  "outstanding": 6200,
+  "status": "open"
+ },
+ {
+  "id": "INV-1307",
+  "customer": "C028",
+  "date": "2026-08-25",
+  "due": "2026-10-09",
+  "amount": 30140,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1308",
+  "customer": "C019",
+  "date": "2026-08-27",
+  "due": "2026-09-26",
+  "amount": 47590,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1309",
+  "customer": "C044",
+  "date": "2026-08-27",
+  "due": "2026-09-11",
+  "amount": 29390,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1310",
+  "customer": "C005",
+  "date": "2026-08-28",
+  "due": "2026-10-12",
+  "amount": 34210,
+  "outstanding": 34210,
+  "status": "open"
+ },
+ {
+  "id": "INV-1311",
+  "customer": "C013",
+  "date": "2026-08-28",
+  "due": "2026-10-12",
+  "amount": 18260,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1312",
+  "customer": "C029",
+  "date": "2026-08-28",
+  "due": "2026-09-12",
+  "amount": 14740,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1313",
+  "customer": "C038",
+  "date": "2026-08-29",
+  "due": "2026-09-13",
+  "amount": 19120,
+  "outstanding": 19120,
+  "status": "open"
+ },
+ {
+  "id": "INV-1314",
+  "customer": "C021",
+  "date": "2026-08-30",
+  "due": "2026-10-14",
+  "amount": 56830,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1315",
+  "customer": "C023",
+  "date": "2026-08-30",
+  "due": "2026-10-14",
+  "amount": 51960,
+  "outstanding": 51960,
+  "status": "open"
+ },
+ {
+  "id": "INV-1316",
+  "customer": "C027",
+  "date": "2026-08-30",
+  "due": "2026-09-14",
+  "amount": 55130,
+  "outstanding": 27630,
+  "status": "partial"
+ },
+ {
+  "id": "INV-1317",
+  "customer": "C026",
+  "date": "2026-08-31",
+  "due": "2026-10-15",
+  "amount": 48630,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1318",
+  "customer": "C044",
+  "date": "2026-08-31",
+  "due": "2026-09-15",
+  "amount": 47470,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1319",
+  "customer": "C016",
+  "date": "2026-09-03",
+  "due": "2026-09-18",
+  "amount": 54020,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1320",
+  "customer": "C035",
+  "date": "2026-09-03",
+  "due": "2026-10-03",
+  "amount": 19350,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1321",
+  "customer": "C031",
+  "date": "2026-09-06",
+  "due": "2026-10-06",
+  "amount": 15670,
+  "outstanding": 15670,
+  "status": "open"
+ },
+ {
+  "id": "INV-1322",
+  "customer": "C037",
+  "date": "2026-09-06",
+  "due": "2026-10-06",
+  "amount": 49570,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1323",
+  "customer": "C007",
+  "date": "2026-09-07",
+  "due": "2026-10-07",
+  "amount": 59110,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1324",
+  "customer": "C011",
+  "date": "2026-09-09",
+  "due": "2026-09-24",
+  "amount": 57390,
+  "outstanding": 57390,
+  "status": "open"
+ },
+ {
+  "id": "INV-1325",
+  "customer": "C036",
+  "date": "2026-09-09",
+  "due": "2026-10-09",
+  "amount": 53670,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1326",
+  "customer": "C033",
+  "date": "2026-09-10",
+  "due": "2026-09-25",
+  "amount": 57020,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1327",
+  "customer": "C004",
+  "date": "2026-09-11",
+  "due": "2026-10-11",
+  "amount": 40240,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1328",
+  "customer": "C025",
+  "date": "2026-09-11",
+  "due": "2026-09-26",
+  "amount": 43620,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1329",
+  "customer": "C003",
+  "date": "2026-09-13",
+  "due": "2026-10-13",
+  "amount": 37520,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1330",
+  "customer": "C009",
+  "date": "2026-09-13",
+  "due": "2026-10-13",
+  "amount": 60170,
+  "outstanding": 60170,
+  "status": "open"
+ },
+ {
+  "id": "INV-1331",
+  "customer": "C023",
+  "date": "2026-09-13",
+  "due": "2026-10-28",
+  "amount": 8350,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1332",
+  "customer": "C029",
+  "date": "2026-09-13",
+  "due": "2026-09-28",
+  "amount": 37170,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1333",
+  "customer": "C021",
+  "date": "2026-09-14",
+  "due": "2026-10-29",
+  "amount": 18340,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1334",
+  "customer": "C038",
+  "date": "2026-09-15",
+  "due": "2026-09-30",
+  "amount": 23550,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1335",
+  "customer": "C027",
+  "date": "2026-09-17",
+  "due": "2026-10-02",
+  "amount": 1840,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1336",
+  "customer": "C034",
+  "date": "2026-09-17",
+  "due": "2026-10-17",
+  "amount": 39320,
+  "outstanding": 39320,
+  "status": "open"
+ },
+ {
+  "id": "INV-1337",
+  "customer": "C015",
+  "date": "2026-09-18",
+  "due": "2026-10-18",
+  "amount": 30430,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1338",
+  "customer": "C020",
+  "date": "2026-09-18",
+  "due": "2026-11-02",
+  "amount": 36480,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1339",
+  "customer": "C012",
+  "date": "2026-09-19",
+  "due": "2026-10-19",
+  "amount": 42380,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1340",
+  "customer": "C018",
+  "date": "2026-09-19",
+  "due": "2026-10-19",
+  "amount": 39510,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1341",
+  "customer": "C043",
+  "date": "2026-09-19",
+  "due": "2026-11-03",
+  "amount": 37410,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1342",
+  "customer": "C007",
+  "date": "2026-09-20",
+  "due": "2026-10-20",
+  "amount": 22110,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1343",
+  "customer": "C011",
+  "date": "2026-09-21",
+  "due": "2026-10-06",
+  "amount": 49510,
+  "outstanding": 49510,
+  "status": "open"
+ },
+ {
+  "id": "INV-1344",
+  "customer": "C019",
+  "date": "2026-09-21",
+  "due": "2026-10-21",
+  "amount": 13740,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1345",
+  "customer": "C030",
+  "date": "2026-09-22",
+  "due": "2026-10-22",
+  "amount": 28180,
+  "outstanding": 28180,
+  "status": "open"
+ },
+ {
+  "id": "INV-1346",
+  "customer": "C035",
+  "date": "2026-09-22",
+  "due": "2026-10-22",
+  "amount": 17860,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1347",
+  "customer": "C013",
+  "date": "2026-09-23",
+  "due": "2026-11-07",
+  "amount": 5870,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1348",
+  "customer": "C015",
+  "date": "2026-09-23",
+  "due": "2026-10-23",
+  "amount": 33560,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1349",
+  "customer": "C035",
+  "date": "2026-09-23",
+  "due": "2026-10-23",
+  "amount": 30680,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1350",
+  "customer": "C043",
+  "date": "2026-09-23",
+  "due": "2026-11-07",
+  "amount": 50000,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1351",
+  "customer": "C004",
+  "date": "2026-09-24",
+  "due": "2026-10-24",
+  "amount": 28120,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1352",
+  "customer": "C011",
+  "date": "2026-09-24",
+  "due": "2026-10-09",
+  "amount": 31520,
+  "outstanding": 31520,
+  "status": "open"
+ },
+ {
+  "id": "INV-1353",
+  "customer": "C016",
+  "date": "2026-09-24",
+  "due": "2026-10-09",
+  "amount": 14410,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1354",
+  "customer": "C018",
+  "date": "2026-09-25",
+  "due": "2026-10-25",
+  "amount": 32170,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1355",
+  "customer": "C041",
+  "date": "2026-09-25",
+  "due": "2026-10-10",
+  "amount": 2140,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1356",
+  "customer": "C039",
+  "date": "2026-09-26",
+  "due": "2026-10-11",
+  "amount": 44230,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1357",
+  "customer": "C008",
+  "date": "2026-09-27",
+  "due": "2026-10-27",
+  "amount": 44490,
+  "outstanding": 44490,
+  "status": "open"
+ },
+ {
+  "id": "INV-1358",
+  "customer": "C034",
+  "date": "2026-09-27",
+  "due": "2026-10-27",
+  "amount": 21960,
+  "outstanding": 21960,
+  "status": "open"
+ },
+ {
+  "id": "INV-1359",
+  "customer": "C014",
+  "date": "2026-09-28",
+  "due": "2026-11-12",
+  "amount": 30670,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1360",
+  "customer": "C034",
+  "date": "2026-09-28",
+  "due": "2026-10-28",
+  "amount": 28170,
+  "outstanding": 28170,
+  "status": "open"
+ },
+ {
+  "id": "INV-1361",
+  "customer": "C009",
+  "date": "2026-09-29",
+  "due": "2026-10-29",
+  "amount": 15190,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1362",
+  "customer": "C039",
+  "date": "2026-10-01",
+  "due": "2026-10-16",
+  "amount": 27010,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1363",
+  "customer": "C036",
+  "date": "2026-10-03",
+  "due": "2026-11-02",
+  "amount": 6410,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1364",
+  "customer": "C038",
+  "date": "2026-10-04",
+  "due": "2026-10-19",
+  "amount": 30710,
+  "outstanding": 30710,
+  "status": "open"
+ },
+ {
+  "id": "INV-1365",
+  "customer": "C040",
+  "date": "2026-10-05",
+  "due": "2026-11-04",
+  "amount": 14700,
+  "outstanding": 14700,
+  "status": "open"
+ },
+ {
+  "id": "INV-1366",
+  "customer": "C020",
+  "date": "2026-10-06",
+  "due": "2026-11-20",
+  "amount": 35700,
+  "outstanding": 17900,
+  "status": "partial"
+ },
+ {
+  "id": "INV-1367",
+  "customer": "C032",
+  "date": "2026-10-07",
+  "due": "2026-11-06",
+  "amount": 51670,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1368",
+  "customer": "C014",
+  "date": "2026-10-09",
+  "due": "2026-11-23",
+  "amount": 49560,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1369",
+  "customer": "C002",
+  "date": "2026-10-10",
+  "due": "2026-10-25",
+  "amount": 51140,
+  "outstanding": 25640,
+  "status": "partial"
+ },
+ {
+  "id": "INV-1370",
+  "customer": "C031",
+  "date": "2026-10-10",
+  "due": "2026-11-09",
+  "amount": 20840,
+  "outstanding": 20840,
+  "status": "open"
+ },
+ {
+  "id": "INV-1371",
+  "customer": "C028",
+  "date": "2026-10-11",
+  "due": "2026-11-25",
+  "amount": 10330,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1372",
+  "customer": "C015",
+  "date": "2026-10-12",
+  "due": "2026-11-11",
+  "amount": 35780,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1373",
+  "customer": "C036",
+  "date": "2026-10-13",
+  "due": "2026-11-12",
+  "amount": 8440,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1374",
+  "customer": "C013",
+  "date": "2026-10-14",
+  "due": "2026-11-28",
+  "amount": 53530,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1375",
+  "customer": "C015",
+  "date": "2026-10-14",
+  "due": "2026-11-13",
+  "amount": 3750,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1376",
+  "customer": "C026",
+  "date": "2026-10-16",
+  "due": "2026-11-30",
+  "amount": 51440,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1377",
+  "customer": "C036",
+  "date": "2026-10-16",
+  "due": "2026-11-15",
+  "amount": 40540,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1378",
+  "customer": "C044",
+  "date": "2026-10-16",
+  "due": "2026-10-31",
+  "amount": 19840,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1379",
+  "customer": "C012",
+  "date": "2026-10-17",
+  "due": "2026-11-16",
+  "amount": 38690,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1380",
+  "customer": "C013",
+  "date": "2026-10-17",
+  "due": "2026-12-01",
+  "amount": 22740,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1381",
+  "customer": "C043",
+  "date": "2026-10-17",
+  "due": "2026-12-01",
+  "amount": 60900,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1382",
+  "customer": "C034",
+  "date": "2026-10-18",
+  "due": "2026-11-17",
+  "amount": 16360,
+  "outstanding": 16360,
+  "status": "open"
+ },
+ {
+  "id": "INV-1383",
+  "customer": "C010",
+  "date": "2026-10-19",
+  "due": "2026-11-03",
+  "amount": 44700,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1384",
+  "customer": "C032",
+  "date": "2026-10-19",
+  "due": "2026-11-18",
+  "amount": 16390,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1385",
+  "customer": "C035",
+  "date": "2026-10-19",
+  "due": "2026-11-18",
+  "amount": 44810,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1386",
+  "customer": "C001",
+  "date": "2026-10-21",
+  "due": "2026-11-20",
+  "amount": 38040,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1387",
+  "customer": "C022",
+  "date": "2026-10-21",
+  "due": "2026-11-05",
+  "amount": 11470,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1388",
+  "customer": "C024",
+  "date": "2026-10-21",
+  "due": "2026-11-20",
+  "amount": 16560,
+  "outstanding": 16560,
+  "status": "open"
+ },
+ {
+  "id": "INV-1389",
+  "customer": "C030",
+  "date": "2026-10-21",
+  "due": "2026-11-20",
+  "amount": 24830,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1390",
+  "customer": "C005",
+  "date": "2026-10-22",
+  "due": "2026-12-06",
+  "amount": 44900,
+  "outstanding": 44900,
+  "status": "open"
+ },
+ {
+  "id": "INV-1391",
+  "customer": "C024",
+  "date": "2026-10-22",
+  "due": "2026-11-21",
+  "amount": 3180,
+  "outstanding": 3180,
+  "status": "open"
+ },
+ {
+  "id": "INV-1392",
+  "customer": "C003",
+  "date": "2026-10-23",
+  "due": "2026-11-22",
+  "amount": 59430,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1393",
+  "customer": "C012",
+  "date": "2026-10-23",
+  "due": "2026-11-22",
+  "amount": 37070,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1394",
+  "customer": "C034",
+  "date": "2026-10-24",
+  "due": "2026-11-23",
+  "amount": 24960,
+  "outstanding": 24960,
+  "status": "open"
+ },
+ {
+  "id": "INV-1395",
+  "customer": "C029",
+  "date": "2026-10-26",
+  "due": "2026-11-10",
+  "amount": 38650,
+  "outstanding": 38650,
+  "status": "open"
+ },
+ {
+  "id": "INV-1396",
+  "customer": "C031",
+  "date": "2026-10-26",
+  "due": "2026-11-25",
+  "amount": 3480,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1397",
+  "customer": "C001",
+  "date": "2026-10-27",
+  "due": "2026-11-26",
+  "amount": 6050,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1398",
+  "customer": "C041",
+  "date": "2026-10-27",
+  "due": "2026-11-11",
+  "amount": 57480,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1399",
+  "customer": "C005",
+  "date": "2026-10-30",
+  "due": "2026-12-14",
+  "amount": 12580,
+  "outstanding": 12580,
+  "status": "open"
+ },
+ {
+  "id": "INV-1400",
+  "customer": "C012",
+  "date": "2026-10-30",
+  "due": "2026-11-29",
+  "amount": 11550,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1401",
+  "customer": "C021",
+  "date": "2026-10-30",
+  "due": "2026-12-14",
+  "amount": 21390,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1402",
+  "customer": "C029",
+  "date": "2026-10-30",
+  "due": "2026-11-14",
+  "amount": 42970,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1403",
+  "customer": "C033",
+  "date": "2026-10-30",
+  "due": "2026-11-14",
+  "amount": 48270,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1404",
+  "customer": "C044",
+  "date": "2026-11-01",
+  "due": "2026-11-16",
+  "amount": 5680,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1405",
+  "customer": "C002",
+  "date": "2026-11-02",
+  "due": "2026-11-17",
+  "amount": 44480,
+  "outstanding": 44480,
+  "status": "open"
+ },
+ {
+  "id": "INV-1406",
+  "customer": "C020",
+  "date": "2026-11-02",
+  "due": "2026-12-17",
+  "amount": 21080,
+  "outstanding": 21080,
+  "status": "open"
+ },
+ {
+  "id": "INV-1407",
+  "customer": "C029",
+  "date": "2026-11-02",
+  "due": "2026-11-17",
+  "amount": 53210,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1408",
+  "customer": "C016",
+  "date": "2026-11-03",
+  "due": "2026-11-18",
+  "amount": 42250,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1409",
+  "customer": "C026",
+  "date": "2026-11-03",
+  "due": "2026-12-18",
+  "amount": 7250,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1410",
+  "customer": "C008",
+  "date": "2026-11-05",
+  "due": "2026-12-05",
+  "amount": 58080,
+  "outstanding": 58080,
+  "status": "open"
+ },
+ {
+  "id": "INV-1411",
+  "customer": "C040",
+  "date": "2026-11-07",
+  "due": "2026-12-07",
+  "amount": 25300,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1412",
+  "customer": "C027",
+  "date": "2026-11-08",
+  "due": "2026-11-23",
+  "amount": 50650,
+  "outstanding": 50650,
+  "status": "open"
+ },
+ {
+  "id": "INV-1413",
+  "customer": "C037",
+  "date": "2026-11-08",
+  "due": "2026-12-08",
+  "amount": 42560,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1414",
+  "customer": "C006",
+  "date": "2026-11-09",
+  "due": "2026-12-09",
+  "amount": 32460,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1415",
+  "customer": "C009",
+  "date": "2026-11-10",
+  "due": "2026-12-10",
+  "amount": 11400,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1416",
+  "customer": "C014",
+  "date": "2026-11-10",
+  "due": "2026-12-25",
+  "amount": 39590,
+  "outstanding": 39590,
+  "status": "open"
+ },
+ {
+  "id": "INV-1417",
+  "customer": "C030",
+  "date": "2026-11-12",
+  "due": "2026-12-12",
+  "amount": 47940,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1418",
+  "customer": "C040",
+  "date": "2026-11-12",
+  "due": "2026-12-12",
+  "amount": 21070,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1419",
+  "customer": "C040",
+  "date": "2026-11-12",
+  "due": "2026-12-12",
+  "amount": 51730,
+  "outstanding": 51730,
+  "status": "open"
+ },
+ {
+  "id": "INV-1420",
+  "customer": "C020",
+  "date": "2026-11-13",
+  "due": "2026-12-28",
+  "amount": 9020,
+  "outstanding": 9020,
+  "status": "open"
+ },
+ {
+  "id": "INV-1421",
+  "customer": "C030",
+  "date": "2026-11-13",
+  "due": "2026-12-13",
+  "amount": 14890,
+  "outstanding": 14890,
+  "status": "open"
+ },
+ {
+  "id": "INV-1422",
+  "customer": "C009",
+  "date": "2026-11-14",
+  "due": "2026-12-14",
+  "amount": 49160,
+  "outstanding": 49160,
+  "status": "open"
+ },
+ {
+  "id": "INV-1423",
+  "customer": "C010",
+  "date": "2026-11-14",
+  "due": "2026-11-29",
+  "amount": 19320,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1424",
+  "customer": "C021",
+  "date": "2026-11-14",
+  "due": "2026-12-29",
+  "amount": 43110,
+  "outstanding": 43110,
+  "status": "open"
+ },
+ {
+  "id": "INV-1425",
+  "customer": "C033",
+  "date": "2026-11-15",
+  "due": "2026-11-30",
+  "amount": 30270,
+  "outstanding": 30270,
+  "status": "open"
+ },
+ {
+  "id": "INV-1426",
+  "customer": "C009",
+  "date": "2026-11-16",
+  "due": "2026-12-16",
+  "amount": 60470,
+  "outstanding": 60470,
+  "status": "open"
+ },
+ {
+  "id": "INV-1427",
+  "customer": "C025",
+  "date": "2026-11-16",
+  "due": "2026-12-01",
+  "amount": 51960,
+  "outstanding": 51960,
+  "status": "open"
+ },
+ {
+  "id": "INV-1428",
+  "customer": "C043",
+  "date": "2026-11-16",
+  "due": "2026-12-31",
+  "amount": 45450,
+  "outstanding": 45450,
+  "status": "open"
+ },
+ {
+  "id": "INV-1429",
+  "customer": "C020",
+  "date": "2026-11-17",
+  "due": "2027-01-01",
+  "amount": 5890,
+  "outstanding": 5890,
+  "status": "open"
+ },
+ {
+  "id": "INV-1430",
+  "customer": "C023",
+  "date": "2026-11-18",
+  "due": "2027-01-02",
+  "amount": 48940,
+  "outstanding": 48940,
+  "status": "open"
+ },
+ {
+  "id": "INV-1431",
+  "customer": "C004",
+  "date": "2026-11-19",
+  "due": "2026-12-19",
+  "amount": 20950,
+  "outstanding": 20950,
+  "status": "open"
+ },
+ {
+  "id": "INV-1432",
+  "customer": "C014",
+  "date": "2026-11-19",
+  "due": "2027-01-03",
+  "amount": 60050,
+  "outstanding": 60050,
+  "status": "open"
+ },
+ {
+  "id": "INV-1433",
+  "customer": "C044",
+  "date": "2026-11-19",
+  "due": "2026-12-04",
+  "amount": 12910,
+  "outstanding": 12910,
+  "status": "open"
+ },
+ {
+  "id": "INV-1434",
+  "customer": "C007",
+  "date": "2026-11-20",
+  "due": "2026-12-20",
+  "amount": 2580,
+  "outstanding": 2580,
+  "status": "open"
+ },
+ {
+  "id": "INV-1435",
+  "customer": "C026",
+  "date": "2026-11-20",
+  "due": "2027-01-04",
+  "amount": 34240,
+  "outstanding": 34240,
+  "status": "open"
+ },
+ {
+  "id": "INV-1436",
+  "customer": "C015",
+  "date": "2026-11-21",
+  "due": "2026-12-21",
+  "amount": 17700,
+  "outstanding": 17700,
+  "status": "open"
+ },
+ {
+  "id": "INV-1437",
+  "customer": "C022",
+  "date": "2026-11-21",
+  "due": "2026-12-06",
+  "amount": 6930,
+  "outstanding": 6930,
+  "status": "open"
+ },
+ {
+  "id": "INV-1438",
+  "customer": "C001",
+  "date": "2026-11-22",
+  "due": "2026-12-22",
+  "amount": 28860,
+  "outstanding": 28860,
+  "status": "open"
+ },
+ {
+  "id": "INV-1439",
+  "customer": "C018",
+  "date": "2026-11-22",
+  "due": "2026-12-22",
+  "amount": 55230,
+  "outstanding": 0,
+  "status": "paid"
+ },
+ {
+  "id": "INV-1440",
+  "customer": "C019",
+  "date": "2026-11-22",
+  "due": "2026-12-22",
+  "amount": 61780,
+  "outstanding": 61780,
+  "status": "open"
+ },
+ {
+  "id": "INV-1441",
+  "customer": "C013",
+  "date": "2026-11-23",
+  "due": "2027-01-07",
+  "amount": 22850,
+  "outstanding": 22850,
+  "status": "open"
+ },
+ {
+  "id": "INV-1442",
+  "customer": "C024",
+  "date": "2026-11-23",
+  "due": "2026-12-23",
+  "amount": 47530,
+  "outstanding": 47530,
+  "status": "open"
+ },
+ {
+  "id": "INV-1443",
+  "customer": "C032",
+  "date": "2026-11-23",
+  "due": "2026-12-23",
+  "amount": 30020,
+  "outstanding": 30020,
+  "status": "open"
+ },
+ {
+  "id": "INV-1444",
+  "customer": "C042",
+  "date": "2026-11-23",
+  "due": "2026-12-08",
+  "amount": 27910,
+  "outstanding": 27910,
+  "status": "open"
+ },
+ {
+  "id": "INV-1445",
+  "customer": "C010",
+  "date": "2026-11-25",
+  "due": "2026-12-10",
+  "amount": 20220,
+  "outstanding": 20220,
+  "status": "open"
+ },
+ {
+  "id": "INV-1446",
+  "customer": "C008",
+  "date": "2026-11-27",
+  "due": "2026-12-27",
+  "amount": 15090,
+  "outstanding": 15090,
+  "status": "open"
+ },
+ {
+  "id": "INV-1447",
+  "customer": "C019",
+  "date": "2026-11-29",
+  "due": "2026-12-29",
+  "amount": 39220,
+  "outstanding": 39220,
+  "status": "open"
+ },
+ {
+  "id": "INV-1448",
+  "customer": "C001",
+  "date": "2026-11-30",
+  "due": "2026-12-30",
+  "amount": 17640,
+  "outstanding": 17640,
+  "status": "open"
+ },
+ {
+  "id": "INV-1449",
+  "customer": "C040",
+  "date": "2026-11-30",
+  "due": "2026-12-30",
+  "amount": 30870,
+  "outstanding": 30870,
+  "status": "open"
+ },
+ {
+  "id": "INV-1450",
+  "customer": "C004",
+  "date": "2026-12-01",
+  "due": "2026-12-31",
+  "amount": 44120,
+  "outstanding": 44120,
+  "status": "open"
+ },
+ {
+  "id": "INV-1451",
+  "customer": "C020",
+  "date": "2026-12-01",
+  "due": "2027-01-15",
+  "amount": 25570,
+  "outstanding": 25570,
+  "status": "open"
+ }
+]

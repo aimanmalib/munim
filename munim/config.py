@@ -26,3 +26,12 @@ def state_dir() -> Path:
     path = ROOT / "state"
     path.mkdir(mode=0o700, exist_ok=True)
     return path
+
+
+@lru_cache(maxsize=8)
+def load_json(relpath: str):
+    """Read a JSON data file relative to the repo root (pools, templates)."""
+    import json
+
+    with open(ROOT / relpath, encoding="utf-8") as fh:
+        return json.load(fh)

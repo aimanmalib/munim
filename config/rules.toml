@@ -1,0 +1,26 @@
+# Credit and collection rules Munim applies (P4 decide.py reads these; the P1 generator labels ground truth with them).
+# A distributor changes behaviour here, not in code.
+
+[credit]
+# Customer credit limit when the ledger does not set one (INR).
+default_limit_inr = 50000
+# Any invoice overdue by more than this many days puts new credit / dispatch on hold.
+hold_overdue_days = 60
+# A credit-period extension is only considered when the oldest overdue invoice is younger than this.
+extension_max_overdue_days = 30
+# Longest extension Munim may propose (a human still approves it).
+extension_max_days = 15
+
+[payment]
+# Short payments within this tolerance are treated as rounding: accepted, write-off goes to approval.
+underpay_tolerance_inr = 50
+underpay_tolerance_pct = 0.5
+# Early-payment discount the customer may deduct when paying within N days of the invoice date.
+early_discount_pct = 2.0
+early_discount_within_days = 7
+# Payment without a usable invoice reference is allocated oldest-first (FIFO).
+allocation = "fifo"
+
+[approval]
+# Every money action waits for a human. Listed here so the approval queue and the guard agree on what counts.
+money_actions = ["credit_note", "discount", "write_off", "credit_extension", "credit_limit_increase", "dispatch_on_credit"]
