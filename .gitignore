@@ -1,0 +1,14 @@
+# local state + caches (repo will be public at submission)
+state/
+cache/
+out/
+dalaman/
+.autopilot/
+.env
+.env.*
+!.env.example
+*.pass
+__pycache__/
+.venv/
+node_modules/
+.pytest_cache/
