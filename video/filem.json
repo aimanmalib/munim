@@ -1,0 +1,78 @@
+{
+ "_nota": "Film values editable without code changes: length, start time of each voice line (s), caption limits, {{key}} template text. Written by video/susun.py; then rebuild index.html with the video kit's `bina` step.",
+ "tempoh": 132.7,
+ "sari": {
+  "maks_perkataan": 7,
+  "tanpa": [
+   "tutup"
+  ]
+ },
+ "suara": [
+  {
+   "id": "buka",
+   "mula": 3.5
+  },
+  {
+   "id": "apa",
+   "mula": 15.66
+  },
+  {
+   "id": "sie",
+   "mula": 26.15
+  },
+  {
+   "id": "kes1",
+   "mula": 36.88
+  },
+  {
+   "id": "kes2",
+   "mula": 48.39
+  },
+  {
+   "id": "kes3",
+   "mula": 57.18
+  },
+  {
+   "id": "kes4",
+   "mula": 67.75
+  },
+  {
+   "id": "kes5",
+   "mula": 79.02
+  },
+  {
+   "id": "guard",
+   "mula": 90.14
+  },
+  {
+   "id": "lulus",
+   "mula": 102.15
+  },
+  {
+   "id": "angka",
+   "mula": 109.82
+  },
+  {
+   "id": "tutup",
+   "mula": 122.76
+  }
+ ],
+ "teks": {
+  "tajuk": "Munim",
+  "slogan": "Who paid what, read from WhatsApp, voice notes and slips. Money waits for the owner.",
+  "url": "github.com/aimanmalib/munim",
+  "label_ai": "Voice: AI clone of the author's own voice. Synthetic demo data. Built with Claude Code; the agent uses SIE + Claude.",
+  "t_buka": "What arrives every evening",
+  "t_apa": "Munim, the approval desk",
+  "t_sie": "SIE reads the voice note",
+  "t_kes1": "Messy reference, matched",
+  "t_kes2": "Not sure? It asks",
+  "t_kes3": "Held by a credit rule",
+  "t_kes4": "Marathi voice note, paid in part",
+  "t_kes5": "One UPI file, three customers",
+  "t_guard": "Every reply is checked",
+  "t_lulus": "Money waits for the owner",
+  "t_angka": "Measured on a frozen split",
+  "t_tutup": "Munim"
+ }
+}

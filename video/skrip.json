@@ -1,0 +1,61 @@
+{
+ "_nota": "Narration. sari = on-screen caption, baca = what the voice reads (numbers, acronyms). Every claim traces to README.md / docs/evidence/ (demo/README.md, match.md, decide.md, reply.md).",
+ "baris": [
+  {
+   "id": "buka",
+   "sari": "Every evening, a small distributor's accountant in India works out who paid what: WhatsApp texts, voice notes, photos of handwritten slips, UPI exports and bank statements."
+  },
+  {
+   "id": "apa",
+   "sari": "Munim does that work. It reads each message, finds the shop and the bill, decides by the credit rules, and drafts the reply. Anything that moves money waits for the owner."
+  },
+  {
+   "id": "sie",
+   "sari": "SIE does the reading: Whisper for voice notes, OCR for handwritten slips, extraction into typed records, and a reranker to find the customer.",
+   "baca": "S I E does the reading: Whisper for voice notes, O C R for handwritten slips, extraction into typed records, and a reranker to find the customer."
+  },
+  {
+   "id": "kes1",
+   "sari": "A handwritten Hindi slip. OCR misreads the shop's name, but bill INV-1434 belongs to Jain Medical & General. Matched, with confidence 0.95.",
+   "baca": "A handwritten Hindi slip. O C R misreads the shop's name, but the bill number on the slip belongs to Jain Medical and General. Matched, with confidence zero point nine five."
+  },
+  {
+   "id": "kes2",
+   "sari": "A Hinglish text from 'Gupta ji'. Two Gupta shops are in the book, so Munim doesn't guess. It asks for the shop name and town.",
+   "baca": "A Hinglish text from Gupta ji. Two Gupta shops are in the book, so Munim doesn't guess. It asks for the shop name and town."
+  },
+  {
+   "id": "kes3",
+   "sari": "A Hindi voice note asks for 30 more days. The oldest bill is 75 days overdue, past the 60-day limit. Credit is held, and the reply says why.",
+   "baca": "A Hindi voice note asks for thirty more days. The oldest bill is seventy five days overdue, past the sixty day limit. Credit is held, and the reply says why."
+  },
+  {
+   "id": "kes4",
+   "sari": "A Marathi voice note. The shop's name is heard differently, and still matched. ₹5,000 against ₹20,950 due: the reply states the ₹15,950 still owed.",
+   "baca": "A Marathi voice note. The shop's name is heard differently, and still matched. Five thousand rupees against twenty thousand nine hundred and fifty due: the reply states what is still owed."
+  },
+  {
+   "id": "kes5",
+   "sari": "A UPI export: three customers in one file, each matched by UPI handle. A ₹14 short payment becomes a write-off, waiting for approval.",
+   "baca": "A U P I export: three customers in one file, each matched by U P I handle. A fourteen rupee short payment becomes a write-off, waiting for approval."
+  },
+  {
+   "id": "guard",
+   "sari": "Every reply goes through the SIE guard model and Munim's own policy check. Seven bad replies, seven blocked. The guard alone caught one; the policy check caught the rest.",
+   "baca": "Every reply goes through the S I E guard model and Munim's own policy check. Seven bad replies, seven blocked. The guard alone caught one; the policy check caught the rest."
+  },
+  {
+   "id": "lulus",
+   "sari": "A credit extension or a write-off is never done by the agent. It waits on the desk until the owner approves it."
+  },
+  {
+   "id": "angka",
+   "sari": "On the frozen test set: no payment booked to the wrong customer, and 43 of 44 claims decided as expected. Honestly, SIE matches as well as a careful lexical baseline here, not better.",
+   "baca": "On the frozen test set: no payment booked to the wrong customer, and forty three of forty four claims decided as expected. Honestly, S I E matches as well as a careful lexical baseline here, not better."
+  },
+  {
+   "id": "tutup",
+   "sari": "Munim. Synthetic data, real models. The code and every number are on GitHub."
+  }
+ ]
+}

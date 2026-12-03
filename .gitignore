@@ -17,3 +17,6 @@ CLAUDE.md
 CLAUDE.local.md
 NEXT.md
 .ruff_cache/
+video/work/
+video/out/
+video/.hyperframes/

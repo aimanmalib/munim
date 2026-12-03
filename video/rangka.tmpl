@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- Source for susun.py → index.tmpl → (house kit `pakej video bina`) index.html. Look lives here; timings and text in filem.json. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <!--TOKEN-->
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--latar); }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--latar); color: var(--dakwat); font-family: var(--fon-teks); }
+      .scene { position: absolute; inset: 0; overflow: hidden; background: var(--latar); }
+      .card { display: flex; flex-direction: column; justify-content: center; padding: 0 160px; }
+      .tajuk { font: 800 150px/1 var(--fon-paparan); letter-spacing: -0.03em; }
+      .slogan { font: 500 54px/1.25 var(--fon-teks); color: var(--aksen); margin-top: 36px; max-width: 1400px; }
+      .url { font: 500 42px/1 var(--fon-mono); color: var(--aksen); margin-top: 48px; }
+      .halus { position: absolute; left: 160px; bottom: 150px; font: 500 28px/1.35 var(--fon-mono); color: var(--lembut); max-width: 1500px; }
+      .garis-aksen { width: 160px; height: 10px; background: var(--aksen); margin-bottom: 40px; }
+      .shot .label { position: absolute; left: 210px; top: 44px; font: 700 46px/1.1 var(--fon-paparan); letter-spacing: -0.01em; }
+      .shot .frame { position: absolute; left: 210px; top: 118px; width: 1500px; padding: 28px; overflow: hidden; border-radius: 18px;
+        background: #fff; border: 2px solid var(--garis); box-shadow: 0 18px 50px rgba(27, 40, 56, .14); }
+      .shot .frame img { display: block; width: 1444px; height: auto; }
+      .card .label { position: absolute; left: 160px; top: 120px; font: 700 46px/1.1 var(--fon-paparan); }
+      .bahi { position: absolute; top: 0; bottom: 0; left: 96px; width: 10px; border-left: 3px solid var(--aksen); border-right: 3px solid var(--aksen); }
+      .shot .frame.narrow img { width: auto; }
+      .daftar { list-style: none; font: 600 58px/1.2 var(--fon-teks); margin-top: 70px; }
+      .daftar li { margin: 18px 0; padding-left: 0; }
+      .daftar li small { display: block; font: 400 34px/1.3 var(--fon-teks); color: var(--lembut); margin-top: 4px; }
+      .daftar.blok li { font-size: 50px; color: var(--dakwat); }
+      .daftar.blok li::before { content: "\2715"; display: inline-block; width: 74px; color: var(--aksen); font-weight: 800; }
+      .angka { display: grid; grid-template-columns: repeat(4, 1fr); gap: 56px; margin-top: 80px; }
+      .angka div { border-top: 8px solid var(--aksen); padding-top: 28px; }
+      .angka b { display: block; font: 800 120px/1 var(--fon-paparan); letter-spacing: -0.02em; }
+      .angka span { display: block; font: 400 36px/1.3 var(--fon-teks); color: var(--lembut); margin-top: 18px; }
+      .jujur { margin-top: 70px; font: 400 36px/1.35 var(--fon-teks); color: var(--dakwat); max-width: 1500px; }
+      .cap { position: absolute; left: 0; right: 0; bottom: 40px; text-align: center; z-index: 50; }
+      .cap span { display: inline-block; font: 600 40px/1.25 var(--fon-teks); color: #fff; background: rgba(27,40,56,.9); padding: 8px 22px 10px; border-radius: 10px; max-width: 1600px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{{tempoh}}" data-width="1920" data-height="1080">
+      <!--ADEGAN-->
+      <div id="captions" data-track-kind="captions">
+        <!--SARI-->
+      </div>
+      <!--SUARA-->
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      /*TWEEN*/
+      document.querySelectorAll(".cap span").forEach((s) => {
+        const c = s.parentElement, st = +c.dataset.start, du = +c.dataset.duration;
+        tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, st);
+        tl.to(s, { opacity: 0, duration: 0.1, ease: "power2.in" }, st + du - 0.1);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

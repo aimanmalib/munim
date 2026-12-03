@@ -10,7 +10,7 @@
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3b3fb6)](LICENSE) · Built by Aiman Malib (Malaysia) for
 [Infer-a-thon with Superlinked (Geek Room)](https://luma.com/f7ef30j2), Track 1: Agentic Businesses in India · [Ringkasan Bahasa Melayu](README.ms.md)
 
-Approval desk: <code>site/index.html</code> (English) · <code>site/hi.html</code> (Hindi) · Demo case files: [docs/evidence/demo/](docs/evidence/demo/README.md)
+<a href="video/demo.mp4"><b>▶︎ Demo video, 133 s</b></a> · <a href="deck/deck.pdf">Deck (PDF)</a> · Approval desk: <code>site/index.html</code> (English) · <code>site/hi.html</code> (Hindi) · Demo case files: [docs/evidence/demo/](docs/evidence/demo/README.md)
 
 ## Judges in 2 minutes
 
@@ -157,7 +157,7 @@ eval-split inbound file, generated from a fixed seed by `scripts/make_data.py`. 
 ## AI use
 
 Built with Claude Code. In the product, Claude Sonnet 5.5 (via the Claude Agent SDK) drafts customer replies, and SIE models read,
-extract, match and guard. Details, and how AI was used to build this repo: [AI_USAGE.md](AI_USAGE.md).
+extract, match and guard. The demo video's narration is an AI clone of the author's own voice. Details, and how AI was used to build this repo: [AI_USAGE.md](AI_USAGE.md).
 
 ## License
 

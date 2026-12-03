@@ -1,0 +1,9 @@
+/* Deck tokens for the house deck engine: the approval desk's own palette and type (site/desk.css), named the way the
+   engine reads them. Accent = the bahi's red margin rule; one family (Mukta) for everything. */
+:root {
+  --accent: #a3122a;
+  --muted: #46566a;
+  --font-sans: "Mukta", system-ui, sans-serif;
+  --font-display: "Mukta", system-ui, sans-serif;
+  --mono: "Mukta", system-ui, sans-serif;
+}

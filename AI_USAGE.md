@@ -21,4 +21,6 @@ and a reply without a passing guard verdict is held. Nothing is sent to anyone; 
   directed and reviewed by the author. Technical decisions and their reasons: `docs/decisions/`.
 - The synthetic voice notes are text-to-speech, not real people, and are labelled synthetic. Slip images are drawn with the Kalam
   font (SIL OFL 1.1).
+- The demo video (`video/demo.mp4`) is narrated by an AI clone of the author's own voice and shows captures of the real approval
+  desk; the deck (`deck/deck.pdf`) is rendered from `deck/kandungan.json`, whose numbers must exist in `docs/evidence/`.
 - Every number in the README comes from committed files in `docs/evidence/`; none is written by hand.

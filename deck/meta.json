@@ -1,0 +1,50 @@
+[
+ {
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nMunim\n\nReads the payment proof a small Indian distributor gets every evening, matches it to the right shop and bill, decides by the credit rules, and replies in the sender's language. Money waits for the owner.\n\nhttps://github.com/aimanmalib/munim\n\nAiman Malib (Malaysia). Solo.",
+  "links": [
+   {
+    "href": "https://github.com/aimanmalib/munim",
+    "x": 128,
+    "y": 884.8125,
+    "w": 407,
+    "h": 42
+   }
+  ]
+ },
+ {
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nReal business work\nThe evening work\nPayments arrive as a Hinglish WhatsApp line, a Hindi or Marathi voice note, a photo of a handwritten slip, a UPI export, a bank statement PDF.\nSomeone has to work out who paid, for which bill, and whether that shop gets more credit.\nTwo shops called Gupta, a name in Devanagari, a UPI handle with no name: that is where mistakes cost money.",
+  "links": []
+ },
+ {
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nAgentic workflow\nWhat Munim does\nReads each item with SIE into a typed record: amount, date, bill number.\nMatches the sender to a ledger customer with a confidence score; not sure means it asks.\nDecides accept, partial, hold or ask from the distributor's rules and the customer's history, with written reasons.\nDrafts a reply in the sender's language; a guard model and a policy check must pass it; money actions wait for approval.\nThe approval desk: a handwritten Hindi slip matched, and a 'Gupta ji' text where Munim asks",
+  "links": []
+ },
+ {
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nUse SIE meaningfully\nSIE does the reading\nTranscribe: whisper-large-v3-turbo for Hindi and Marathi voice notes.\nOCR: LightOnOCR-2-1B for handwritten slips; docling for bank statement PDFs.\nExtract: gliner2-large-v1 finds the payer; Encode + Score: bge-m3 and Qwen3-Reranker-4B rank customers.\nGuard: Qwen3Guard-Gen-4B checks every outgoing message.",
+  "links": []
+ },
+ {
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nDemo\nSeven demo cases, run live\nFive formats, four languages: Hindi, Marathi, Hinglish, English.\nMessy reference matched: an OCR misread on a Hindi slip still lands on Jain Medical & General.\nUnclear: 'Gupta ji' fits two shops, so Munim asks.\nHeld by rule: a Hindi voice note asks for 30 more days; the oldest bill is 75 days overdue, past the 60-day limit.\n11 replies, all passed the guard; 2 money actions waiting for approval.\nThe same desk in Hindi on an iPhone",
+  "links": []
+ },
+ {
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nMeasured on a frozen split\n0\npayments booked to the wrong customer, in every arm\n43/44\nclaims decided as expected\n8/8\nmoney actions queued for approval, none applied without it\n7/7\nred-team replies blocked (the SIE guard alone: 1/7)\n\nHonest reading: SIE matches as well as a careful lexical baseline here (37/39 both), not better. Synthetic data. Source: docs/evidence/",
+  "links": []
+ },
+ {
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nClosest product\nWhat already exists\nHighRadius Cash Application: enterprise cash matching from email, EDI, lockbox and bank files into an ERP.\nKhatabook: a ledger where the shopkeeper types 'you gave / you got' and sends reminders.\nMunim reads the voice note, the slip photo and the Hinglish line itself, asks when a name is shared, and answers in the sender's language behind a guard.",
+  "links": []
+ },
+ {
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nFunctional\nTry it\nCode, evidence and the approval desk: https://github.com/aimanmalib/munim\nuv run munim run data/demo/ (live), or MUNIM_OFFLINE=1 uv run munim decide <file> (offline)\nOpen site/index.html (English) or site/hi.html (Hindi); no server.\nTests run offline on recorded SIE responses. Apache-2.0.",
+  "links": [
+   {
+    "href": "https://github.com/aimanmalib/munim",
+    "x": 714,
+    "y": 224.078125,
+    "w": 553,
+    "h": 58
+   }
+  ]
+ }
+]

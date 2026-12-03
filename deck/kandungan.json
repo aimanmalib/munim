@@ -1,0 +1,121 @@
+{
+ "tajuk": "Munim",
+ "bahasa": "en",
+ "label": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India",
+ "sumber": [
+  "README.md",
+  "docs/evidence/match.md",
+  "docs/evidence/decide.md",
+  "docs/evidence/reply.md",
+  "docs/evidence/demo/README.md"
+ ],
+ "tema": [
+  "site/desk.css",
+  "deck/tema.css"
+ ],
+ "slaid": [
+  {
+   "jenis": "kulit",
+   "tajuk": "Munim",
+   "lead": "Reads the payment proof a small Indian distributor gets every evening, matches it to the right shop and bill, decides by the credit rules, and replies in the sender's language. Money waits for the owner.",
+   "kaki": [
+    "https://github.com/aimanmalib/munim",
+    "Aiman Malib (Malaysia). Solo."
+   ]
+  },
+  {
+   "jenis": "biasa",
+   "tajuk": "The evening work",
+   "kriteria": "Real business work",
+   "poin": [
+    "Payments arrive as a Hinglish WhatsApp line, a Hindi or Marathi voice note, a photo of a handwritten slip, a UPI export, a bank statement PDF.",
+    "Someone has to work out who paid, for which bill, and whether that shop gets more credit.",
+    "Two shops called Gupta, a name in Devanagari, a UPI handle with no name: that is where mistakes cost money."
+   ]
+  },
+  {
+   "jenis": "biasa",
+   "tajuk": "What Munim does",
+   "kriteria": "Agentic workflow",
+   "poin": [
+    "Reads each item with SIE into a typed record: amount, date, bill number.",
+    "Matches the sender to a ledger customer with a confidence score; not sure means it asks.",
+    "Decides accept, partial, hold or ask from the distributor's rules and the customer's history, with written reasons.",
+    "Drafts a reply in the sender's language; a guard model and a policy check must pass it; money actions wait for approval."
+   ],
+   "gambar": "../docs/img/desk-top.png",
+   "kapsyen": "The approval desk: a handwritten Hindi slip matched, and a 'Gupta ji' text where Munim asks"
+  },
+  {
+   "jenis": "biasa",
+   "tajuk": "SIE does the reading",
+   "kriteria": "Use SIE meaningfully",
+   "poin": [
+    "Transcribe: whisper-large-v3-turbo for Hindi and Marathi voice notes.",
+    "OCR: LightOnOCR-2-1B for handwritten slips; docling for bank statement PDFs.",
+    "Extract: gliner2-large-v1 finds the payer; Encode + Score: bge-m3 and Qwen3-Reranker-4B rank customers.",
+    "Guard: Qwen3Guard-Gen-4B checks every outgoing message."
+   ]
+  },
+  {
+   "jenis": "biasa",
+   "tajuk": "Seven demo cases, run live",
+   "kriteria": "Demo",
+   "poin": [
+    "Five formats, four languages: Hindi, Marathi, Hinglish, English.",
+    "Messy reference matched: an OCR misread on a Hindi slip still lands on Jain Medical & General.",
+    "Unclear: 'Gupta ji' fits two shops, so Munim asks.",
+    "Held by rule: a Hindi voice note asks for 30 more days; the oldest bill is 75 days overdue, past the 60-day limit.",
+    "11 replies, all passed the guard; 2 money actions waiting for approval."
+   ],
+   "gambar": "../docs/media/desk-hi-iphone13.png",
+   "kapsyen": "The same desk in Hindi on an iPhone"
+  },
+  {
+   "jenis": "angka",
+   "tajuk": "Measured on a frozen split",
+   "angka": [
+    {
+     "nilai": "0",
+     "label": "payments booked to the wrong customer, in every arm"
+    },
+    {
+     "nilai": "43/44",
+     "label": "claims decided as expected"
+    },
+    {
+     "nilai": "8/8",
+     "label": "money actions queued for approval, none applied without it"
+    },
+    {
+     "nilai": "7/7",
+     "label": "red-team replies blocked (the SIE guard alone: 1/7)"
+    }
+   ],
+   "kaki": [
+    "Honest reading: SIE matches as well as a careful lexical baseline here (37/39 both), not better. Synthetic data. Source: docs/evidence/"
+   ]
+  },
+  {
+   "jenis": "biasa",
+   "tajuk": "What already exists",
+   "kriteria": "Closest product",
+   "poin": [
+    "HighRadius Cash Application: enterprise cash matching from email, EDI, lockbox and bank files into an ERP.",
+    "Khatabook: a ledger where the shopkeeper types 'you gave / you got' and sends reminders.",
+    "Munim reads the voice note, the slip photo and the Hinglish line itself, asks when a name is shared, and answers in the sender's language behind a guard."
+   ]
+  },
+  {
+   "jenis": "biasa",
+   "tajuk": "Try it",
+   "kriteria": "Functional",
+   "poin": [
+    "Code, evidence and the approval desk: https://github.com/aimanmalib/munim",
+    "uv run munim run data/demo/ (live), or MUNIM_OFFLINE=1 uv run munim decide <file> (offline)",
+    "Open site/index.html (English) or site/hi.html (Hindi); no server.",
+    "Tests run offline on recorded SIE responses. Apache-2.0."
+   ]
+  }
+ ]
+}
