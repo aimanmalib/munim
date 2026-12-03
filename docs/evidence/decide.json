@@ -1,0 +1,85 @@
+{
+ "arm": "sie",
+ "results": {
+  "dev": {
+   "claims": 28,
+   "decision": 28,
+   "items": 19,
+   "item_decision": 19,
+   "approvals_expected": 6,
+   "approvals_right": 6,
+   "approvals_extra": 0,
+   "allocations": 16,
+   "allocations_right": 16,
+   "not_pending": 0,
+   "misses": []
+  },
+  "eval": {
+   "claims": 44,
+   "decision": 43,
+   "items": 30,
+   "item_decision": 29,
+   "approvals_expected": 8,
+   "approvals_right": 8,
+   "approvals_extra": 0,
+   "allocations": 34,
+   "allocations_right": 34,
+   "not_pending": 0,
+   "misses": [
+    "in-028 ext_ok: want accept, got partial"
+   ]
+  }
+ },
+ "eval_by_kind": {
+  "dispute": {
+   "want": "ask",
+   "claims": 2,
+   "right": 2
+  },
+  "ext_hold": {
+   "want": "hold",
+   "claims": 2,
+   "right": 2
+  },
+  "ext_ok": {
+   "want": "accept",
+   "claims": 1,
+   "right": 0
+  },
+  "pay_early": {
+   "want": "accept",
+   "claims": 2,
+   "right": 2
+  },
+  "pay_gupta": {
+   "want": "ask",
+   "claims": 4,
+   "right": 4
+  },
+  "pay_noref": {
+   "want": "accept",
+   "claims": 8,
+   "right": 8
+  },
+  "pay_ref": {
+   "want": "accept",
+   "claims": 14,
+   "right": 14
+  },
+  "pay_round": {
+   "want": "accept",
+   "claims": 3,
+   "right": 3
+  },
+  "pay_short": {
+   "want": "partial",
+   "claims": 7,
+   "right": 7
+  },
+  "pay_unknown": {
+   "want": "ask",
+   "claims": 1,
+   "right": 1
+  }
+ }
+}

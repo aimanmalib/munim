@@ -1,12 +1,43 @@
 {
- "match": {
-  "vpa": "UPI handle {vpa} is on file for this customer.",
-  "phone": "Message came from {phone}, the number on file.",
-  "invoice_ref": "Invoice {invoice} belongs to this customer.",
-  "name": "\"{hint}\" reads as \"{ledger}\" (name similarity {score:.2f}).",
-  "rerank": "SIE reranker puts this customer at the top of the shortlist (relative score {score:.2f}).",
-  "matched": "Matched to {name} with confidence {confidence:.2f}.",
-  "ambiguous": "More than one customer fits ({names}); Munim asks before booking it.",
-  "no_match": "No customer in the ledger fits this sender (best guess {best}, confidence {confidence:.2f}); Munim asks who paid."
- }
+  "match": {
+    "vpa": "UPI handle {vpa} is on file for this customer.",
+    "phone": "Message came from {phone}, the number on file.",
+    "invoice_ref": "Invoice {invoice} belongs to this customer.",
+    "name": "\"{hint}\" reads as \"{ledger}\" (name similarity {score:.2f}).",
+    "rerank": "SIE reranker puts this customer at the top of the shortlist (relative score {score:.2f}).",
+    "matched": "Matched to {name} with confidence {confidence:.2f}.",
+    "ambiguous": "More than one customer fits ({names}); Munim asks before booking it.",
+    "no_match": "No customer in the ledger fits this sender (best guess {best}, confidence {confidence:.2f}); Munim asks who paid."
+  },
+  "decide": {
+    "ask_ambiguous": "Munim does not book money it cannot place; it asks the sender first.",
+    "ask_no_match": "The sender is not in the ledger; Munim asks who paid before booking anything.",
+    "ask_unclear": "Munim could not tell what this message asks for and asks the sender.",
+    "ask_amount": "No amount could be read; Munim asks for it.",
+    "nothing_owed": "This customer has no open bills; the ₹{amount} needs a person to place it.",
+    "ref_not_open": "Bill {invoice} is not open for this customer, so it was not used.",
+    "by_reference": "Applied to the bill the customer named: {invoices}.",
+    "fifo": "No usable bill number, so the payment goes to the oldest open bills first.",
+    "overpaid": "₹{extra} more than the ₹{owed} owed; Munim asks whether it is an advance or a mistake.",
+    "paid_full": "₹{amount} settles the bill in full.",
+    "early_discount": "Paid within {days} days of the bill, less the {pct}% early-payment discount (₹{discount}); the discount waits for approval.",
+    "rounding": "Short by ₹{short}, within the ₹{tolerance} rounding tolerance; the write-off waits for approval.",
+    "short": "₹{amount} received against ₹{due} due; ₹{balance} stays open.",
+    "balance_promised": "The customer says the balance will follow.",
+    "history": "History: {on_time} of {settled} past bills paid on time; oldest open bill {overdue_days} days overdue; owes ₹{outstanding} of a ₹{limit} limit.",
+    "history_late": "Late bills were paid {days} days late on average.",
+    "hold_overdue": "On hold: a bill is {days} days overdue, past the {max}-day limit. No new credit until it is cleared.",
+    "hold_limit": "On hold: this order would take the balance to ₹{after}, above the ₹{limit} credit limit.",
+    "order_ok": "Order of ₹{amount} fits the credit limit (balance after: ₹{after}); dispatch on credit waits for approval.",
+    "extension_overdue": "On hold: an extension is only considered when nothing is more than {max} days overdue (oldest is {days} days).",
+    "extension_ok": "{days} more days on {invoice} is within policy; the extension waits for approval.",
+    "extension_capped": "Asked for {asked} days; policy allows at most {days} on {invoice}. Munim offers {days}, pending approval.",
+    "dispute": "The customer disputes ₹{amount} on {invoices}; Munim asks for details and a credit note waits for approval."
+  },
+  "decision": {
+    "accept": "Accept",
+    "partial": "Partly paid",
+    "hold": "Hold",
+    "ask": "Ask"
+  }
 }

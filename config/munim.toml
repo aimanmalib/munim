@@ -62,6 +62,19 @@ pay_delay_days = { good = [2, 25], late = [20, 55], chronic = [50, 110] }
 hi = "hi-IN-SwaraNeural"
 mr = "mr-IN-AarohiNeural"
 
+[ledger]
+# Book date: overdue days and credit history are measured against this day. The synthetic book is built for [synth] today;
+# a real deployment sets it to the date the ledger export was taken.
+as_of = "2026-12-02"
+
+[decide]
+# A referenced invoice that is already paid (or unknown) does not stop the payment: it is allocated oldest-first instead.
+# A payment larger than everything the customer owes is never kept silently: Munim asks what the extra is for.
+# Early-payment discount is recognised when the amount paid is within this many rupees of bill x (1 - early_discount_pct).
+early_discount_slack_inr = 2
+# Rupee amounts below this are treated as fully settled (floating point, paise).
+settled_below_inr = 1
+
 [match]
 # Arm Munim runs (the others are ablations for docs/evidence/match.md). Chosen on DEV; ADR 0005.
 arm = "sie"

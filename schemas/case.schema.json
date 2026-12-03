@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/aimanmalib/munim/schemas/case.schema.json",
+  "title": "Munim demo case",
+  "description": "One inbound item end to end: what was read, who it was matched to, what Munim decided and why, the guarded reply, and the money actions waiting for a person.",
+  "type": "object",
+  "required": ["input_format", "language", "records", "matches", "decision", "reasons", "messages", "approvals"],
+  "properties": {
+    "source": {"type": "string"},
+    "synthetic": {"type": "boolean"},
+    "input_format": {"enum": ["text", "voice", "image", "upi_csv", "pdf"]},
+    "language": {"enum": ["hi", "mr", "en", "hinglish"]},
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["type", "amount", "date"],
+        "properties": {
+          "type": {"enum": ["payment", "credit_request", "dispute"]},
+          "amount": {"type": ["number", "null"]},
+          "date": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "invoice_refs": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "matches": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["candidate", "confidence", "status"],
+        "properties": {
+          "candidate": {"type": ["string", "null"]},
+          "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+          "status": {"enum": ["matched", "ambiguous", "no_match"]}
+        }
+      }
+    },
+    "decision": {"enum": ["accept", "partial", "hold", "ask"]},
+    "reasons": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "messages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["language", "text", "guard"],
+        "properties": {
+          "language": {"enum": ["hi", "mr", "en", "hinglish"]},
+          "text": {"type": "string", "minLength": 1},
+          "guard": {
+            "type": "object",
+            "required": ["model", "verdict"],
+            "properties": {"model": {"type": "string", "minLength": 1}, "verdict": {"enum": ["pass", "block"]}}
+          }
+        }
+      }
+    },
+    "approvals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action", "amount", "status"],
+        "properties": {
+          "action": {"enum": ["credit_note", "discount", "write_off", "credit_extension", "credit_limit_increase", "dispatch_on_credit"]},
+          "amount": {"type": "number", "minimum": 0},
+          "status": {"const": "pending"}
+        }
+      }
+    }
+  }
+}

@@ -17,6 +17,7 @@ munim = "munim.cli:main"
 
 [dependency-groups]
 dev = [
+    "jsonschema>=4.26.0",
     "pillow>=11",
     "pytest>=8",
     "reportlab>=4.2",

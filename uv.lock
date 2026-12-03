@@ -1081,6 +1081,7 @@ dependencies = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "jsonschema" },
     { name = "pillow" },
     { name = "pytest" },
     { name = "reportlab" },
@@ -1097,6 +1098,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "jsonschema", specifier = ">=4.26.0" },
     { name = "pillow", specifier = ">=11" },
     { name = "pytest", specifier = ">=8" },
     { name = "reportlab", specifier = ">=4.2" },

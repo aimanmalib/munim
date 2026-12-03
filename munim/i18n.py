@@ -19,3 +19,17 @@ def strings(lang: str) -> dict:
 def text(section: str, code: str, lang: str = "en", **params) -> str:
     vals = {k: (", ".join(map(str, v)) if isinstance(v, list) else ("-" if v is None else v)) for k, v in params.items()}
     return strings(lang)[section][code].format(**vals)
+
+
+def inr(x: float) -> str:
+    """12400 -> '12,400'; 123456.5 -> '1,23,456.50' (Indian digit grouping; paise only when present)."""
+    neg, x = x < 0, abs(round(float(x), 2))
+    whole, paise = divmod(round(x * 100), 100)
+    s = str(whole)
+    head, tail = s[:-3], s[-3:]
+    parts = []
+    while len(head) > 2:
+        parts.insert(0, head[-2:])
+        head = head[:-2]
+    grouped = ",".join(p for p in (head, *parts, tail) if p)
+    return ("-" if neg else "") + grouped + (f".{paise:02d}" if paise else "")

@@ -35,6 +35,21 @@ def _read(paths: list[str], offline_rules: bool, arm: str | None = None, lang: s
     return 0
 
 
+def _decide(paths: list[str], arm: str | None, lang: str | None, queue: str | None) -> int:
+    """JSON line per inbound file: the case document (records, matches, decision, reasons, pending approvals)."""
+    from . import approvals, case
+    from .book import Book
+
+    book = Book.load()
+    for f in _files(paths):
+        doc, recs, ms, ds = case.run(f, book, arm)
+        out = case.build(doc, recs, ms, ds, lang=lang)
+        if queue:
+            approvals.enqueue(Path(queue), out["approvals"])
+        print(json.dumps(out, ensure_ascii=False))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="munim", description="Receivables clerk agent for small Indian distributors.")
     parser.add_argument("--version", action="version", version=f"munim {__version__}")
@@ -46,6 +61,11 @@ def main(argv: list[str] | None = None) -> int:
     mt.add_argument("paths", nargs="+")
     mt.add_argument("--arm", default=None, help="sie | baseline | sie_only (default: config match.arm)")
     mt.add_argument("--lang", default=None, help="language of the explanations (default: the message's own)")
+    dc = sub.add_parser("decide", help="read, match and decide each inbound file (accept/partial/hold/ask + reasons)")
+    dc.add_argument("paths", nargs="+")
+    dc.add_argument("--arm", default=None, help="matching arm (default: config match.arm)")
+    dc.add_argument("--lang", default=None, help="language of the reasons (default: the message's own)")
+    dc.add_argument("--queue", default=None, help="append pending money actions to this JSON-lines approval queue")
     a = parser.parse_args(argv)
     if a.cmd == "read":
         return _read(a.paths, a.rules_only)
@@ -53,6 +73,8 @@ def main(argv: list[str] | None = None) -> int:
         from . import config
 
         return _read(a.paths, False, a.arm or config.load()["match"]["arm"], a.lang)
+    if a.cmd == "decide":
+        return _decide(a.paths, a.arm, a.lang, a.queue)
     parser.print_help()
     return 0
 

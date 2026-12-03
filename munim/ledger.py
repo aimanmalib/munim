@@ -48,3 +48,8 @@ def digits(phone: str | None) -> str:
 def profile_names(c: dict) -> str:
     """Names only, both scripts (the text bge-m3 embeds for cross-script recall)."""
     return " / ".join(s for s in (c["name"], c.get("name_devanagari"), c["owner"], c.get("owner_devanagari")) if s)
+
+
+@lru_cache(maxsize=1)
+def payments() -> list[dict]:
+    return config.load_json("data/ledger/payments.json")
