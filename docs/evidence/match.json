@@ -38,6 +38,101 @@
    "cosine": 0.0
   }
  },
+ "arms": {
+  "sie": {
+   "split": "eval",
+   "top1": 1.0,
+   "abstain": 0.8,
+   "wrong": 0,
+   "counts": {
+    "top1": [
+     39,
+     39
+    ],
+    "abstain": [
+     4,
+     5
+    ]
+   },
+   "names_only": {
+    "top1": 0.9487,
+    "abstain": 0.8,
+    "wrong": 0,
+    "counts": {
+     "top1": [
+      37,
+      39
+     ],
+     "abstain": [
+      4,
+      5
+     ]
+    }
+   }
+  },
+  "baseline": {
+   "split": "eval",
+   "top1": 1.0,
+   "abstain": 1.0,
+   "wrong": 0,
+   "counts": {
+    "top1": [
+     39,
+     39
+    ],
+    "abstain": [
+     5,
+     5
+    ]
+   },
+   "names_only": {
+    "top1": 0.9487,
+    "abstain": 1.0,
+    "wrong": 0,
+    "counts": {
+     "top1": [
+      37,
+      39
+     ],
+     "abstain": [
+      5,
+      5
+     ]
+    }
+   }
+  },
+  "sie_only": {
+   "split": "eval",
+   "top1": 0.9744,
+   "abstain": 0.8,
+   "wrong": 0,
+   "counts": {
+    "top1": [
+     38,
+     39
+    ],
+    "abstain": [
+     4,
+     5
+    ]
+   },
+   "names_only": {
+    "top1": 0.7949,
+    "abstain": 0.8,
+    "wrong": 0,
+    "counts": {
+     "top1": [
+      31,
+      39
+     ],
+     "abstain": [
+      4,
+      5
+     ]
+    }
+   }
+  }
+ },
  "results": {
   "sie": {
    "full": {

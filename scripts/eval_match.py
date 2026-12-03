@@ -114,6 +114,16 @@ def table(results: dict) -> str:
     return "\n".join(lines)
 
 
+def headline(results: dict) -> dict:
+    """Per arm, the frozen eval split as rates: top1 and abstain under `full`, plus the same under `names_only`."""
+    def rates(s: dict) -> dict:
+        return {"top1": round(s["top1"] / s["matched_claims"], 4), "abstain": round(s["abstain"] / s["abstain_claims"], 4),
+                "wrong": s["wrong"], "counts": {"top1": [s["top1"], s["matched_claims"]],
+                                                "abstain": [s["abstain"], s["abstain_claims"]]}}
+    return {arm: {"split": "eval", **rates(results[arm]["full"]["eval"]),
+                  "names_only": rates(results[arm]["names_only"]["eval"])} for arm in match.ARMS}
+
+
 def reading(results: dict) -> list[str]:
     """Plain-language notes; every number is taken from `results`."""
     wrong = sum(s["wrong"] for arm in results.values() for cond in arm.values() for s in cond.values())
@@ -149,7 +159,7 @@ def main() -> int:
     doc = {"note": "Customer matching on the synthetic corpus; SIE answers replayed from tests/fixtures/sie (recorded live). "
                    "Thresholds tuned on the dev split only; eval is the frozen split (data/eval/FROZEN.json).",
            "models": {k: config.load()["sie"]["models"][k] for k in ("encode", "score")},
-           "thresholds": cfg["thresholds"], "weights": cfg["weights"], "results": results}
+           "thresholds": cfg["thresholds"], "weights": cfg["weights"], "arms": headline(results), "results": results}
     out = config.ROOT / a.out
     out.parent.mkdir(parents=True, exist_ok=True)
     out.with_suffix(".json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

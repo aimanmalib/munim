@@ -125,7 +125,9 @@ def test_evidence_file_matches_a_fresh_run(evaluation):
         for cond in mod.CONDITIONS:
             fresh = mod.score(rows, ranks[arm][cond], cfg["thresholds"][arm])
             assert fresh == doc["results"][arm][cond], (arm, cond)
+    assert doc["arms"] == mod.headline(doc["results"])
     for arm in ("sie", "baseline"):
+        assert {"top1", "abstain"} <= set(doc["arms"][arm])
         for split in ("dev", "eval"):
             assert {"top1", "abstain", "wrong"} <= set(doc["results"][arm]["full"][split])
 
