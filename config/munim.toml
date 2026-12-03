@@ -39,6 +39,8 @@ temperature = 0.0
 [languages]
 # Languages Munim reads and answers in (ISO 639-1, plus "hinglish" for romanised Hindi-English).
 supported = ["hi", "mr", "en", "hinglish"]
+# UI/explanation strings fall back to this locale when locales/<lang>.json does not exist (mr, hinglish -> en for now).
+fallback_locale = "en"
 
 [synth]
 # Synthetic ledger + inbound corpus (scripts/make_data.py). Fixed seed: two runs produce byte-identical files.
@@ -59,3 +61,47 @@ pay_delay_days = { good = [2, 25], late = [20, 55], chronic = [50, 110] }
 [synth.voices]
 hi = "hi-IN-SwaraNeural"
 mr = "mr-IN-AarohiNeural"
+
+[match]
+# Arm Munim runs (the others are ablations for docs/evidence/match.md). Chosen on DEV; ADR 0005.
+arm = "sie"
+# Exact identifiers outrank names: a UPI handle or phone on file is the customer; an invoice number points to its owner.
+id_scores = { vpa = 1.0, phone = 1.0, invoice_ref = 0.95 }
+# When some customer is pinned by an identifier, every customer that only matches by name is scaled by this.
+unidentified_factor = 0.8
+# Candidates kept in the output for the approval desk.
+keep_candidates = 3
+
+[match.sie]
+# Shortlist sent to the reranker: best lexical names plus nearest bge-m3 vectors (catches cross-script spellings).
+top_k_lexical = 5
+top_k_cosine = 3
+# Reranker scores are divided by the shortlist's best score, but never by less than this (keeps unknown senders low).
+rel_floor = 0.2
+# The reranker sees one name as written per query: longer instructions made it call every shop relevant (probe, ADR 0005).
+query = "{name}"
+# Bank/UPI rows cut surnames to an initial; saying so lifted the right owner's score in the probe (ADR 0005).
+query_rows = "Name on a bank or UPI credit (surname may be cut to its first letter): {name}"
+
+# Name evidence per arm = weighted lexical + relative rerank + cosine. `sie` is what Munim runs; the other two are the
+# ablations scripts/eval_match.py reports (baseline = lexical alone; sie_only = SIE alone).
+[match.weights]
+sie = { lexical = 0.5, rerank = 0.5, cosine = 0.0 }
+baseline = { lexical = 1.0, rerank = 0.0, cosine = 0.0 }
+sie_only = { lexical = 0.0, rerank = 1.0, cosine = 0.0 }
+
+# Decision thresholds per arm, tuned on the DEV split only (scripts/eval_match.py --tune prints them; ADR 0005).
+[match.thresholds.sie]
+matched_min = 0.85
+margin_min = 0.1
+ambiguous_min = 0.8
+
+[match.thresholds.sie_only]
+matched_min = 0.95
+margin_min = 0.08
+ambiguous_min = 0.9
+
+[match.thresholds.baseline]
+matched_min = 0.75
+margin_min = 0.12
+ambiguous_min = 0.7

@@ -1,0 +1,38 @@
+{
+ "capability": "score",
+ "model": "Qwen/Qwen3-Reranker-4B",
+ "label": "rerank data/inbound/in-016-text-mr.txt",
+ "synthetic_input": true,
+ "result": {
+  "scores": [
+   {
+    "item_id": "C040",
+    "score": 0.9971007704734802
+   },
+   {
+    "item_id": "C004",
+    "score": 0.9968594312667847
+   },
+   {
+    "item_id": "C019",
+    "score": 0.014314082451164722
+   },
+   {
+    "item_id": "C021",
+    "score": 0.005419144872575998
+   },
+   {
+    "item_id": "C027",
+    "score": 0.005006577353924513
+   },
+   {
+    "item_id": "C034",
+    "score": 0.00472473306581378
+   },
+   {
+    "item_id": "C038",
+    "score": 0.004195865243673325
+   }
+  ]
+ }
+}

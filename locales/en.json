@@ -1,0 +1,12 @@
+{
+ "match": {
+  "vpa": "UPI handle {vpa} is on file for this customer.",
+  "phone": "Message came from {phone}, the number on file.",
+  "invoice_ref": "Invoice {invoice} belongs to this customer.",
+  "name": "\"{hint}\" reads as \"{ledger}\" (name similarity {score:.2f}).",
+  "rerank": "SIE reranker puts this customer at the top of the shortlist (relative score {score:.2f}).",
+  "matched": "Matched to {name} with confidence {confidence:.2f}.",
+  "ambiguous": "More than one customer fits ({names}); Munim asks before booking it.",
+  "no_match": "No customer in the ledger fits this sender (best guess {best}, confidence {confidence:.2f}); Munim asks who paid."
+ }
+}

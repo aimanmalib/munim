@@ -192,3 +192,19 @@ signature_patterns = ['(?:^|\s)[-—]\s*(?P<name>[^\n\-—]{2,40})\s*$', 'Regard
 # Words that are never a payer even when a model or pattern offers them (payment modes, forms of address).
 not_names = ["upi", "नकद", "रोख", "चेक", "cash", "cheque", "gpay", "phonepe", "paytm", "neft", "imps", "bhai", "bhaiya", "भैया"]
 strip_words = ["नमस्ते", "नमस्कार", "मैं", "मी", "हाँ", "भैया", "भाई", "साहब", "भाईया", "hi", "hello"]
+
+[names]
+# Cross-script name keys (munim/names.py). Devanagari -> Harvard-Kyoto, then these marks, then the Latin fold rules in order.
+hk = { "M" = "n", "H" = "", "G" = "n", "J" = "n", "N" = "n", "T" = "t", "D" = "d", "A" = "a", "I" = "i", "U" = "u", "RR" = "ri", "R" = "ri", "z" = "sh", "S" = "sh" }
+# [regex, replacement] applied to lowercase Latin: long vowels, diphthongs, aspirates, w/v, doubled letters.
+fold = [
+  ["aa", "a"], ["ee", "i"], ["ii", "i"], ["oo", "u"], ["uu", "u"], ["au", "o"], ["ou", "o"], ["ai", "e"],
+  ["w", "v"], ["z", "j"], ["q", "k"], ["x", "ks"], ["f", "p"],
+  ["([kgcjtdpbs])h", "\\1"], ["([a-z])\\1", "\\1"],
+]
+# Words that carry no identity: honorifics and the "&"/"and" of firm names (compared after folding).
+drop_words = ["ji", "and", "end", "sri"]
+# A hint that is a strict whole-word subset of a ledger name ("Gupta" in "Gupta Traders") scores at most this.
+subset_weight = 0.9
+# "RAHUL S" expands to "rahul shinde" only when the spelled-out words match at least this well (0..1).
+initial_anchor = 0.85

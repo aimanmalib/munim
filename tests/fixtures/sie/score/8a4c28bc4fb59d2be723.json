@@ -1,0 +1,30 @@
+{
+ "capability": "score",
+ "model": "Qwen/Qwen3-Reranker-4B",
+ "label": "rerank data/inbound/in-029-voice-hi.mp3",
+ "synthetic_input": true,
+ "result": {
+  "scores": [
+   {
+    "item_id": "C032",
+    "score": 0.9998436570167542
+   },
+   {
+    "item_id": "C017",
+    "score": 0.8422747850418091
+   },
+   {
+    "item_id": "C002",
+    "score": 0.7241504192352295
+   },
+   {
+    "item_id": "C043",
+    "score": 0.5039610266685486
+   },
+   {
+    "item_id": "C027",
+    "score": 0.2961120903491974
+   }
+  ]
+ }
+}

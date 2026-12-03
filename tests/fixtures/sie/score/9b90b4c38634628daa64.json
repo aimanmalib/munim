@@ -1,0 +1,30 @@
+{
+ "capability": "score",
+ "model": "Qwen/Qwen3-Reranker-4B",
+ "label": "rerank data/inbound/in-026-voice-mr.mp3",
+ "synthetic_input": true,
+ "result": {
+  "scores": [
+   {
+    "item_id": "C004",
+    "score": 0.9996399283409119
+   },
+   {
+    "item_id": "C027",
+    "score": 0.7146582007408142
+   },
+   {
+    "item_id": "C038",
+    "score": 0.571479320526123
+   },
+   {
+    "item_id": "C019",
+    "score": 0.4614822268486023
+   },
+   {
+    "item_id": "C002",
+    "score": 0.010473394766449928
+   }
+  ]
+ }
+}

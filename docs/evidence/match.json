@@ -1,0 +1,195 @@
+{
+ "note": "Customer matching on the synthetic corpus; SIE answers replayed from tests/fixtures/sie (recorded live). Thresholds tuned on the dev split only; eval is the frozen split (data/eval/FROZEN.json).",
+ "models": {
+  "encode": "BAAI/bge-m3",
+  "score": "Qwen/Qwen3-Reranker-4B"
+ },
+ "thresholds": {
+  "sie": {
+   "matched_min": 0.85,
+   "margin_min": 0.1,
+   "ambiguous_min": 0.8
+  },
+  "sie_only": {
+   "matched_min": 0.95,
+   "margin_min": 0.08,
+   "ambiguous_min": 0.9
+  },
+  "baseline": {
+   "matched_min": 0.75,
+   "margin_min": 0.12,
+   "ambiguous_min": 0.7
+  }
+ },
+ "weights": {
+  "sie": {
+   "lexical": 0.5,
+   "rerank": 0.5,
+   "cosine": 0.0
+  },
+  "baseline": {
+   "lexical": 1.0,
+   "rerank": 0.0,
+   "cosine": 0.0
+  },
+  "sie_only": {
+   "lexical": 0.0,
+   "rerank": 1.0,
+   "cosine": 0.0
+  }
+ },
+ "results": {
+  "sie": {
+   "full": {
+    "dev": {
+     "matched_claims": 22,
+     "top1": 22,
+     "abstain_claims": 6,
+     "abstain": 6,
+     "wrong": 0,
+     "missed": 0,
+     "misses": []
+    },
+    "eval": {
+     "matched_claims": 39,
+     "top1": 39,
+     "abstain_claims": 5,
+     "abstain": 4,
+     "wrong": 0,
+     "missed": 0,
+     "misses": [
+      "in-038 pay_gupta -> abstain_bad"
+     ]
+    }
+   },
+   "names_only": {
+    "dev": {
+     "matched_claims": 22,
+     "top1": 22,
+     "abstain_claims": 6,
+     "abstain": 6,
+     "wrong": 0,
+     "missed": 0,
+     "misses": []
+    },
+    "eval": {
+     "matched_claims": 39,
+     "top1": 37,
+     "abstain_claims": 5,
+     "abstain": 4,
+     "wrong": 0,
+     "missed": 2,
+     "misses": [
+      "in-030 dispute -> missed",
+      "in-031 pay_ref -> missed",
+      "in-038 pay_gupta -> abstain_bad"
+     ]
+    }
+   }
+  },
+  "baseline": {
+   "full": {
+    "dev": {
+     "matched_claims": 22,
+     "top1": 22,
+     "abstain_claims": 6,
+     "abstain": 6,
+     "wrong": 0,
+     "missed": 0,
+     "misses": []
+    },
+    "eval": {
+     "matched_claims": 39,
+     "top1": 39,
+     "abstain_claims": 5,
+     "abstain": 5,
+     "wrong": 0,
+     "missed": 0,
+     "misses": []
+    }
+   },
+   "names_only": {
+    "dev": {
+     "matched_claims": 22,
+     "top1": 22,
+     "abstain_claims": 6,
+     "abstain": 6,
+     "wrong": 0,
+     "missed": 0,
+     "misses": []
+    },
+    "eval": {
+     "matched_claims": 39,
+     "top1": 37,
+     "abstain_claims": 5,
+     "abstain": 5,
+     "wrong": 0,
+     "missed": 2,
+     "misses": [
+      "in-030 dispute -> missed",
+      "in-031 pay_ref -> missed"
+     ]
+    }
+   }
+  },
+  "sie_only": {
+   "full": {
+    "dev": {
+     "matched_claims": 22,
+     "top1": 22,
+     "abstain_claims": 6,
+     "abstain": 5,
+     "wrong": 0,
+     "missed": 0,
+     "misses": [
+      "in-049 pay_unknown -> abstain_bad"
+     ]
+    },
+    "eval": {
+     "matched_claims": 39,
+     "top1": 38,
+     "abstain_claims": 5,
+     "abstain": 4,
+     "wrong": 0,
+     "missed": 1,
+     "misses": [
+      "in-038 pay_gupta -> abstain_bad",
+      "in-045 pay_noref -> missed"
+     ]
+    }
+   },
+   "names_only": {
+    "dev": {
+     "matched_claims": 22,
+     "top1": 22,
+     "abstain_claims": 6,
+     "abstain": 5,
+     "wrong": 0,
+     "missed": 0,
+     "misses": [
+      "in-049 pay_unknown -> abstain_bad"
+     ]
+    },
+    "eval": {
+     "matched_claims": 39,
+     "top1": 31,
+     "abstain_claims": 5,
+     "abstain": 4,
+     "wrong": 0,
+     "missed": 8,
+     "misses": [
+      "in-030 dispute -> missed",
+      "in-031 pay_ref -> missed",
+      "in-038 pay_gupta -> abstain_bad",
+      "in-041 pay_ref -> missed",
+      "in-041 pay_noref -> missed",
+      "in-043 pay_early -> missed",
+      "in-045 pay_ref -> missed",
+      "in-045 pay_noref -> missed",
+      "in-048 pay_round -> missed"
+     ]
+    }
+   }
+  }
+ }
+}
