@@ -1,0 +1,34 @@
+[project]
+name = "munim"
+version = "0.1.0"
+description = "Receivables agent for small Indian distributors: WhatsApp text, voice notes, slip photos and UPI exports become typed records, confident ledger matches, rule-based decisions and guarded replies."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+  "sie-sdk==0.11.3",
+  "claude-agent-sdk==0.2.189",
+  "rapidfuzz>=3.9",
+  "indic-transliteration>=2.3",
+]
+
+[project.scripts]
+munim = "munim.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["network: needs SIE or Claude over the network; skipped when MUNIM_OFFLINE=1"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

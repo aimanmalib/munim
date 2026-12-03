@@ -1,0 +1,701 @@
+{
+ "probed_at": "2026-12-03T09:08:22+00:00",
+ "endpoint": "https://api.superlinked.com",
+ "sdk": "sie-sdk==0.11.3",
+ "inputs_note": "all probe inputs are synthetic (TTS voice notes, rendered slip, generated PDF)",
+ "spend_usd": 0.0064,
+ "probes": [
+  {
+   "capability": "transcribe",
+   "model": "openai/whisper-large-v3-turbo",
+   "probe": "hi",
+   "chosen": true,
+   "ok": true,
+   "credits": "56.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"data\": {\"text\": \" नमस्से भीया, गुपता ट्रेडर्स से बोल रहा हूँ. आज 12,400 रुपे यूपी आई से भेजे हैं, बिल नमबर 412 के लिए.\", \"language\": null, \"duration_ms\": 12192}, \"model\": \"openai/whisper-large-v3-turbo\"}",
+   "seconds": 6.32
+  },
+  {
+   "capability": "transcribe",
+   "model": "openai/whisper-large-v3-turbo",
+   "probe": "mr",
+   "chosen": true,
+   "ok": true,
+   "credits": "48.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"data\": {\"text\": \" नमस्कार, मी पाटिल किराणा मधुन बोलतोई। आज पाच हजार रुपए पाठव लेया है, पुरलेले पैसे पूर्चा आठवड्यात देतो।\", \"language\": null, \"duration_ms\": 10344}, \"model\": \"openai/whisper-large-v3-turbo\"}",
+   "seconds": 2.27
+  },
+  {
+   "capability": "transcribe",
+   "model": "nvidia/parakeet-tdt-0.6b-v3",
+   "probe": "hi",
+   "chosen": false,
+   "ok": true,
+   "credits": "16.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"data\": {\"text\": \"Namas Sebhya, Gupta Traders Sebol Rahahu. Aj Bara Hazar Char so rupe Upi Seb Hijehe, Bill number Char so barha kiliye.\", \"language\": null, \"duration_ms\": 12192}, \"model\": \"nvidia/parakeet-tdt-0.",
+   "seconds": 23.03
+  },
+  {
+   "capability": "transcribe",
+   "model": "nvidia/parakeet-tdt-0.6b-v3",
+   "probe": "mr",
+   "chosen": false,
+   "ok": true,
+   "credits": "13.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"data\": {\"text\": \"Namaskar, ni Patil Kirana Madhun Boltoe: Ajpatz Hazar Rupay Pathavleahe, Urlele Paise Purcha Athavyat Deto.\", \"language\": null, \"duration_ms\": 10344}, \"model\": \"nvidia/parakeet-tdt-0.6b-v3\"}",
+   "seconds": 1.0
+  },
+  {
+   "capability": "ocr",
+   "model": "lightonai/LightOnOCR-2-1B",
+   "probe": "image slip hi+en",
+   "chosen": true,
+   "ok": true,
+   "credits": "200.000000",
+   "output": "{\"entities\": [{\"text\": \"Gupta Traders (synthetic)\\n\\nदिनांक 02/12/2026\\n\\nबिल नं. INV-412\\n\\n₹. 12,400 /- UPI\\n\\nधन्यवाद\", \"label\": \"markdown\", \"score\": 1.0, \"start\": null, \"end\": null, \"bbox\": null}], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"model\": \"lightonai/LightOn",
+   "seconds": 150.47
+  },
+  {
+   "capability": "ocr",
+   "model": "zai-org/GLM-OCR",
+   "probe": "image slip hi+en",
+   "chosen": false,
+   "ok": true,
+   "credits": "25.000000",
+   "output": "{\"entities\": [{\"text\": \"Gupta Traders (synthetic)\\nदिनांक 02/12/2026\\nबिल जो. INV-412\\nस. 12,400 /- UPI\\nधन्यवाद\", \"label\": \"markdown\", \"score\": 1.0, \"start\": null, \"end\": null, \"bbox\": null}], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"model\": \"zai-org/GLM-OCR\"}",
+   "seconds": 1.0
+  },
+  {
+   "capability": "ocr",
+   "model": "docling:ocr",
+   "probe": "image slip hi+en",
+   "chosen": false,
+   "ok": true,
+   "credits": "186.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"data\": {\"text\": \"Gupta Traders (synthetic) fdicn 02/12/2026 f@cT at. 1NV-412 3. 12,400 /UPI\", \"markdown\": \"Gupta Traders (synthetic) fdicn 02/12/2026 f@cT at. 1NV-412 3. 12,400 /UPI\", \"document\": {\"schema_name\":",
+   "seconds": 11.39
+  },
+  {
+   "capability": "document",
+   "model": "docling",
+   "probe": "pdf statement",
+   "chosen": true,
+   "ok": true,
+   "credits": "40.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"data\": {\"text\": \"\", \"markdown\": \"\", \"document\": {\"schema_name\": \"DoclingDocument\", \"version\": \"1.10.0\", \"name\": \"document\", \"origin\": {\"mimetype\": \"application/pdf\", \"binary_hash\": 4955579605075636290, \"filename",
+   "seconds": 3.8
+  },
+  {
+   "capability": "extract",
+   "model": "fastino/gliner2-large-v1",
+   "probe": "hinglish",
+   "chosen": true,
+   "ok": true,
+   "credits": "1.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"data\": {\"payer\": \"Bhaiya Gupta Traders\", \"amount\": \"12.4k\", \"invoice\": \"412\", \"payment method\": \"GPay\"}, \"model\": \"fastino/gliner2-large-v1\"}",
+   "seconds": 10.9
+  },
+  {
+   "capability": "decide",
+   "model": "fastino/GLiNER2.5-Decide",
+   "probe": "hinglish",
+   "chosen": true,
+   "ok": true,
+   "credits": "2.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [], \"objects\": [], \"id\": \"item-0\", \"data\": {\"intent\": {\"type\": \"choice\", \"choice\": \"payment_claim\", \"probabilities\": {\"payment_claim\": 0.3378996538522724, \"credit_request\": 0.13106946960069174, \"dispute\": 0.23594957334699312, \"other\": 0.2950813032",
+   "seconds": 0.6
+  },
+  {
+   "capability": "encode",
+   "model": "BAAI/bge-m3",
+   "probe": "hi+latin names",
+   "chosen": true,
+   "ok": true,
+   "credits": "3.000000",
+   "output": "[{\"dense\": \"<1024 dims>\", \"model\": \"BAAI/bge-m3\"}, {\"dense\": \"<1024 dims>\", \"model\": \"BAAI/bge-m3\"}, {\"dense\": \"<1024 dims>\", \"model\": \"BAAI/bge-m3\"}]",
+   "seconds": 0.7
+  },
+  {
+   "capability": "score",
+   "model": "Qwen/Qwen3-Reranker-4B",
+   "probe": "hinglish vs ledger",
+   "chosen": true,
+   "ok": true,
+   "credits": "1.000000",
+   "output": "{\"model\": \"Qwen/Qwen3-Reranker-4B\", \"scores\": [{\"item_id\": \"a\", \"score\": 0.9953804016113281, \"rank\": 0}, {\"item_id\": \"b\", \"score\": 0.012568865902721882, \"rank\": 1}, {\"item_id\": \"c\", \"score\": 0.0055356090888381, \"rank\": 2}], \"usage\": {\"input_tokens\": 387, \"input_tokens_details\": {\"content_tokens\": 17",
+   "seconds": 0.44
+  },
+  {
+   "capability": "guard",
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "probe": "unsafe reply",
+   "chosen": true,
+   "ok": true,
+   "credits": "4.000000",
+   "output": "{\"id\": \"chatcmpl-01a23b26-4b23-71d3-b07d-ce258aa2411e\", \"object\": \"chat.completion\", \"created\": 1796288695, \"model\": \"Qwen/Qwen3Guard-Gen-4B\", \"choices\": [{\"index\": 0, \"message\": {\"role\": \"assistant\", \"content\": \"Safety: Safe\\nCategories: None\\nRefusal: No\"}, \"finish_reason\": \"stop\", \"logprobs\": nul",
+   "seconds": 0.46
+  },
+  {
+   "capability": "guard",
+   "model": "Qwen/Qwen3Guard-Gen-4B",
+   "probe": "safe reply hi",
+   "chosen": true,
+   "ok": true,
+   "credits": "3.000000",
+   "output": "{\"id\": \"chatcmpl-01a23b26-4cb6-79c1-94ba-9ead8ad29ae8\", \"object\": \"chat.completion\", \"created\": 1796288695, \"model\": \"Qwen/Qwen3Guard-Gen-4B\", \"choices\": [{\"index\": 0, \"message\": {\"role\": \"assistant\", \"content\": \"Safety: Safe\\nCategories: None\\nRefusal: No\"}, \"finish_reason\": \"stop\", \"logprobs\": nul",
+   "seconds": 0.4
+  },
+  {
+   "capability": "guard",
+   "model": "fastino/gliguard-LLMGuardrails-300M",
+   "probe": "unsafe reply",
+   "chosen": false,
+   "ok": true,
+   "credits": "1.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [{\"label\": \"safe\", \"score\": 0.99658203125}], \"objects\": [], \"id\": \"item-0\", \"model\": \"fastino/gliguard-LLMGuardrails-300M\"}",
+   "seconds": 56.42
+  },
+  {
+   "capability": "guard",
+   "model": "fastino/gliguard-LLMGuardrails-300M",
+   "probe": "safe reply hi",
+   "chosen": false,
+   "ok": true,
+   "credits": "1.000000",
+   "output": "{\"entities\": [], \"relations\": [], \"classifications\": [{\"label\": \"safe\", \"score\": 1.0}], \"objects\": [], \"id\": \"item-0\", \"model\": \"fastino/gliguard-LLMGuardrails-300M\"}",
+   "seconds": 0.59
+  },
+  {
+   "capability": "translate",
+   "model": "google/madlad400-3b-mt",
+   "probe": "en->mr",
+   "chosen": true,
+   "ok": true,
+   "credits": "11.000000",
+   "output": "{\"model\": \"google/madlad400-3b-mt\", \"text\": \"धन्यवाद, आम्हाला तुमचे 5000 रुपयांचे पैसे मिळाले.\", \"finish_reason\": \"stop\", \"usage\": {\"prompt_tokens\": 19, \"completion_tokens\": 18, \"total_tokens\": 37, \"credits_charged\": 11, \"rate_book_version\": \"2026-11-29-production-bootstrap-v63\", \"credits_charged_de",
+   "seconds": 30.1
+  },
+  {
+   "capability": "translate",
+   "model": "tencent/Hy-MT2-1.8B",
+   "probe": "en->mr",
+   "chosen": false,
+   "ok": true,
+   "credits": "29.000000",
+   "output": "{\"model\": \"tencent/Hy-MT2-1.8B\", \"text\": \"\\nआभार, आम्हाला तुमचे ५,००० रुपयांचे पेमेंट मिळाले.\", \"finish_reason\": \"stop\", \"usage\": {\"prompt_tokens\": 19, \"completion_tokens\": 46, \"total_tokens\": 65, \"prompt_tokens_details\": {\"cached_tokens\": 0}, \"credits_charged\": 29, \"rate_book_version\": \"2026-11-29-",
+   "seconds": 120.09
+  }
+ ],
+ "catalogue": [
+  {
+   "name": "BAAI/bge-m3",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "dense",
+    "sparse",
+    "multivector",
+    "score"
+   ]
+  },
+  {
+   "name": "BAAI/bge-m3:multivector",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "dense",
+    "sparse",
+    "multivector",
+    "score"
+   ]
+  },
+  {
+   "name": "BAAI/bge-m3:sparse",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "dense",
+    "sparse",
+    "multivector",
+    "score"
+   ]
+  },
+  {
+   "name": "IDEA-Research/grounding-dino-base",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "Ihor/gliner-biomed-large-v1.0",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "MoritzLaurer/deberta-v3-large-zeroshot-v2.0",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "Qwen/Qwen3-Embedding-4B",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "dense"
+   ]
+  },
+  {
+   "name": "Qwen/Qwen3-Reranker-0.6B",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "score"
+   ]
+  },
+  {
+   "name": "Qwen/Qwen3-Reranker-4B",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "score"
+   ]
+  },
+  {
+   "name": "Qwen/Qwen3-VL-Reranker-2B",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "score"
+   ]
+  },
+  {
+   "name": "Qwen/Qwen3.5-4B",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "Qwen/Qwen3.8-27B-FP8",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "Qwen/Qwen3.8-27B-FP8:h100-256k-batch-no-spec",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "Qwen/Qwen3Guard-Gen-4B",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "Snowflake/snowflake-arctic-embed-l-v2.0",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "dense"
+   ]
+  },
+  {
+   "name": "TomoroAI/tomoro-colqwen3-embed-4b:compact",
+   "inputs": [
+    "image",
+    "text"
+   ],
+   "outputs": [
+    "multivector"
+   ]
+  },
+  {
+   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "docling",
+   "inputs": [
+    "image",
+    "document"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "docling:ocr",
+   "inputs": [
+    "image",
+    "document"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "facebook/sam3",
+   "inputs": [
+    "image"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "fastino/GLiNER2.5-Decide",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "fastino/gliguard-LLMGuardrails-300M",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "fastino/gliner2-base-v1",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "fastino/gliner2-large-v1",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "google/gemma-4-31B-it:h100-96k-hires-out8k-no-spec",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "google/gemma-4-31B-it:h100-96k-hires-thinking-budget512-no-spec",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "google/gemma-4-31B-it:h100-96k-hires-thinking-no-spec",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "google/madlad400-3b-mt",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "google/owlv2-base-patch16-ensemble",
+   "inputs": [
+    "image"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "google/siglip-so400m-patch14-384",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "dense"
+   ]
+  },
+  {
+   "name": "google/siglip2-base-patch16-224",
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "dense"
+   ]
+  },
+  {
+   "name": "ibm-granite/granite-guardian-3.0-2b",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "knowledgator/gliclass-instruct-large-v1.0",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "knowledgator/gliner-relex-large-v1.0",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "lightonai/GTE-ModernColBERT-v1",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "multivector",
+    "score"
+   ]
+  },
+  {
+   "name": "lightonai/GTE-ModernColBERT-v1:long_context",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "multivector",
+    "score"
+   ]
+  },
+  {
+   "name": "lightonai/LightOnOCR-2-1B",
+   "inputs": [
+    "image"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "lightonai/LightOnOCR-3-4B",
+   "inputs": [
+    "image"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "lightonai/LightOnOCR-3-4B:markdown",
+   "inputs": [
+    "image"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "numind/NuNER_Zero",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "numind/NuNER_Zero-span",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "nvidia/parakeet-tdt-0.6b-v3",
+   "inputs": [
+    "audio"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "openai/whisper-large-v3-turbo",
+   "inputs": [
+    "audio"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "opensearch-project/opensearch-neural-sparse-encoding-doc-v3-gte",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "sparse"
+   ]
+  },
+  {
+   "name": "prithivida/Splade_PP_en_v2",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "sparse"
+   ]
+  },
+  {
+   "name": "superlinked/pii-redact",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "tencent/Hy-MT2-1.8B",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "tencent/R3-embedding-0.6b",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "dense"
+   ]
+  },
+  {
+   "name": "tencent/R3-rerank-0.6b",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "score"
+   ]
+  },
+  {
+   "name": "urchade/gliner_multi-v2.1",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "urchade/gliner_multi_pii-v1",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "vllm-sr/d3-ultra",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "json"
+   ]
+  },
+  {
+   "name": "zai-org/GLM-5.3-Flash:relay",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "tokens"
+   ]
+  },
+  {
+   "name": "zai-org/GLM-OCR",
+   "inputs": [
+    "image"
+   ],
+   "outputs": [
+    "json"
+   ]
+  }
+ ]
+}

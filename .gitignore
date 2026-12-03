@@ -12,3 +12,8 @@ __pycache__/
 .venv/
 node_modules/
 .pytest_cache/
+# agent notes stay local (repo will be public)
+CLAUDE.md
+CLAUDE.local.md
+NEXT.md
+.ruff_cache/
