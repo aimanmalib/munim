@@ -1,0 +1,45 @@
+{
+  "what": "Every SIE call this project has made (probe, recording, demo run), from the logged credits of each call.",
+  "budget_usd": 3.0,
+  "spent_usd": 0.04027,
+  "within_budget": true,
+  "calls": 502,
+  "by_capability": {
+    "decide": {
+      "calls": 1,
+      "usd": 2e-05
+    },
+    "document": {
+      "calls": 6,
+      "usd": 0.0024
+    },
+    "encode": {
+      "calls": 66,
+      "usd": 0.0026
+    },
+    "extract": {
+      "calls": 50,
+      "usd": 0.00058
+    },
+    "guard": {
+      "calls": 102,
+      "usd": 0.00307
+    },
+    "ocr": {
+      "calls": 11,
+      "usd": 0.02011
+    },
+    "score": {
+      "calls": 252,
+      "usd": 0.00575
+    },
+    "transcribe": {
+      "calls": 12,
+      "usd": 0.00534
+    },
+    "translate": {
+      "calls": 2,
+      "usd": 0.0004
+    }
+  }
+}

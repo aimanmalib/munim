@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "नमस्कार पाटील प्रोव्हिजन स्टोअर्स,\n₹20,9",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23bc3-0a7b-7270-9c04-c415f8c771c8",
+  "object": "chat.completion",
+  "created": 1796298967,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 690,
+   "completion_tokens": 13,
+   "total_tokens": 703,
+   "prompt_tokens_details": {
+    "cached_tokens": 267
+   },
+   "credits_charged": 4,
+   "credits_charged_decimal": "4.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

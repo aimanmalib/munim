@@ -52,6 +52,9 @@ invoices_per_customer = [4, 7]
 invoice_amount_inr = [1800, 62000]
 eval_share = 0.6
 font = "data/fonts/Kalam-Regular.ttf"
+# Voice notes the generator rendered with text to speech. MP3s carry no text label, so ingest marks a voice note synthetic
+# when this manifest names it (the files sit in data/inbound/ next to the other synthetic inputs).
+voice_manifest = "data/synth/voice-manifest.json"
 seller = "Munim Demo Distributors (synthetic)"
 seller_vpa = "munimdemo@okaxis"
 # Paid-on-time probability per customer profile; "chronic" customers keep invoices open far past the hold threshold.

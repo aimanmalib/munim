@@ -1,0 +1,167 @@
+/* Munim approval desk. A page from a bahi-khata: cool ledger paper, blue-black ink, the bahi's red double margin rule.
+   Decisions are written in the margin, the way a munim notes a line. One family (Mukta) for the desk, Kalam for what
+   customers wrote. Fonts: SIL OFL 1.1 (fonts/*-OFL.txt). */
+
+@font-face { font-family: "Mukta"; font-weight: 400; font-display: swap; src: url(fonts/mukta-400-deva.woff2) format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+@font-face { font-family: "Mukta"; font-weight: 400; font-display: swap; src: url(fonts/mukta-400-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Mukta"; font-weight: 600; font-display: swap; src: url(fonts/mukta-600-deva.woff2) format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+@font-face { font-family: "Mukta"; font-weight: 600; font-display: swap; src: url(fonts/mukta-600-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Mukta"; font-weight: 800; font-display: swap; src: url(fonts/mukta-800-deva.woff2) format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+@font-face { font-family: "Mukta"; font-weight: 800; font-display: swap; src: url(fonts/mukta-800-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Kalam"; font-weight: 400; font-display: swap; src: url(fonts/kalam-400-deva.woff2) format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+@font-face { font-family: "Kalam"; font-weight: 400; font-display: swap; src: url(fonts/kalam-400-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+:root {
+  --paper: #f2f4f1;
+  --paper-deep: #e6ebe6;
+  --ink: #1b2838;
+  --ink-soft: #46566a;
+  --rule: #c9d6e3;
+  --bahi: #a3122a;
+  --accept: #1e6a4c;
+  --partial: #8a5b00;
+  --ask: #2e4a96;
+  --hold: var(--bahi);
+  --bubble: #ffffff;
+  --margin: 4.5rem;
+  --gap: clamp(1rem, 2.5vw, 2rem);
+  --lift: 0 1px 2px rgba(27, 40, 56, .08), 0 4px 14px rgba(27, 40, 56, .06);
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 400 1rem/1.55 "Mukta", system-ui, sans-serif; font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+::selection { background: rgba(163, 18, 42, .18); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--ask); outline-offset: 2px; }
+a { color: var(--ask); text-underline-offset: .2em; }
+
+/* the sheet: red double margin rule down the page, as in a bahi */
+.sheet {
+  position: relative; max-width: 88rem; margin: 0 auto; padding: 0 var(--gap) 3rem calc(var(--margin) + var(--gap));
+}
+.sheet::before { content: ""; position: absolute; top: 0; bottom: 0; left: calc(var(--margin) - 6px); width: 5px;
+  border-left: 1px solid var(--bahi); border-right: 1px solid var(--bahi); pointer-events: none; }
+
+.top { padding: 2.5rem 0 1.5rem; display: grid; grid-template-columns: 1fr auto; column-gap: 1rem; align-items: start; }
+.brand { margin: 0; font-weight: 800; font-size: 1.05rem; color: var(--bahi); letter-spacing: .01em; }
+.brand span { color: var(--ink); font-weight: 600; margin-left: .35em; }
+.switch { justify-self: end; font-weight: 600; padding: .35rem .75rem; border: 1px solid var(--rule); border-radius: 999px;
+  text-decoration: none; background: var(--bubble); white-space: nowrap; }
+.switch:hover { border-color: var(--ask); }
+.top h1 { grid-column: 1 / -1; margin: 1.25rem 0 .5rem; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.05; font-weight: 800;
+  letter-spacing: -.02em; text-wrap: balance; }
+.lede { grid-column: 1 / -1; margin: 0; max-width: 62ch; font-size: 1.125rem; color: var(--ink-soft); }
+.synth { grid-column: 1 / -1; margin: .75rem 0 0; font-size: .9rem; color: var(--ink-soft); max-width: 70ch; }
+
+/* totals line, like the foot of a ledger page */
+.tally { grid-column: 1 / -1; list-style: none; margin: 1.5rem 0 0; padding: .75rem 0; display: flex; flex-wrap: wrap; gap: .25rem 1.75rem;
+  border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); font-weight: 600; }
+
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1.5rem 0 .5rem; }
+.filters span { color: var(--ink-soft); margin-right: .25rem; }
+.filters button, .ap-do button {
+  font: inherit; font-weight: 600; min-height: 44px; padding: .4rem 1rem; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--rule); background: var(--bubble); color: var(--ink);
+  transition: background-color .2s var(--ease), border-color .2s var(--ease), color .2s var(--ease);
+}
+.filters button:hover { border-color: var(--ink-soft); }
+.filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+.entries { list-style: none; margin: 0; padding: 0; }
+.entry { position: relative; padding: 2rem 0 2.25rem; border-bottom: 1px solid var(--rule); }
+.entry[hidden] { display: none; }
+.entry:target { background: linear-gradient(var(--paper-deep), var(--paper-deep)) no-repeat; }
+
+/* the margin note: decision written sideways in the bahi margin */
+.margin { position: absolute; top: 2rem; left: calc(-1 * var(--margin) - var(--gap)); width: calc(var(--margin) - 8px); margin: 0;
+  display: flex; flex-direction: column; align-items: center; gap: .75rem; }
+.dword { writing-mode: vertical-rl; transform: rotate(180deg); font-weight: 800; font-size: 1.6rem; line-height: 1; letter-spacing: .02em; }
+.cid { font-size: .75rem; color: var(--ink-soft); }
+.d-accept .dword { color: var(--accept); }
+.d-partial .dword { color: var(--partial); }
+.d-ask .dword { color: var(--ask); }
+.d-hold .dword { color: var(--hold); }
+
+.cols { display: grid; gap: var(--gap); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 60rem) { .cols { grid-template-columns: minmax(0, .8fr) minmax(0, 1.1fr) minmax(0, 1.1fr); } }
+.cols h2 { margin: 0 0 .75rem; font-size: 1.25rem; font-weight: 800; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.cols h3 { margin: 1.5rem 0 .4rem; font-size: .875rem; font-weight: 600; color: var(--ink-soft); }
+.ic { width: 1.35rem; height: 1.35rem; flex: none; }
+.lang { font-weight: 400; color: var(--ink-soft); font-size: .95rem; }
+
+.shows { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.shows li { font-size: .875rem; padding: .1rem .6rem; border-radius: 999px; background: var(--paper-deep); }
+
+blockquote { margin: 0; padding: .9rem 1.1rem; background: var(--bubble); border-radius: 2px 14px 14px 14px; box-shadow: var(--lift);
+  font-family: "Kalam", "Mukta", cursive; font-size: 1.1rem; line-height: 1.6; white-space: pre-line; }
+
+.scroll { max-width: 100%; overflow-x: auto; }
+.recs { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.recs th { text-align: left; font-weight: 600; color: var(--ink-soft); padding: .3rem .6rem .3rem 0; border-bottom: 1px solid var(--ink); }
+.recs td { padding: .4rem .6rem .4rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.recs .num { white-space: nowrap; }
+
+.matches, .reasons, .aps { margin: 0; padding: 0; list-style: none; }
+.matches li { padding: .2rem 0; }
+.who { font-weight: 600; }
+.st { color: var(--ink-soft); }
+.m-ambiguous .st { color: var(--ask); }
+.m-no_match .who, .m-no_match .st { color: var(--bahi); }
+.reasons li { position: relative; padding: .2rem 0 .2rem 1rem; max-width: 65ch; }
+.reasons li::before { content: ""; position: absolute; left: 0; top: .85em; width: .4rem; height: 1px; background: var(--ink-soft); }
+
+.msg { margin: 0 0 1.25rem; }
+.msg figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; font-size: .9rem; margin-bottom: .4rem; }
+.to { font-weight: 600; }
+.verdict { display: inline-flex; align-items: center; gap: .3rem; color: var(--accept); font-weight: 600; }
+.held .verdict { color: var(--bahi); }
+.verdict .ic { width: 1.1rem; height: 1.1rem; }
+.flag { font-weight: 400; color: var(--partial); }
+.bubble { margin: 0; padding: .9rem 1.1rem; background: #e4f1e8; border-radius: 14px 2px 14px 14px; white-space: pre-line;
+  box-shadow: var(--lift); max-width: 62ch; }
+.held .bubble { background: #f6e6e8; }
+.fine { margin: .4rem 0 0; font-size: .85rem; color: var(--ink-soft); }
+.quiet { margin: 0; color: var(--ink-soft); }
+
+.ap { padding: .75rem 0; border-top: 1px solid var(--rule); }
+.ap-what { display: flex; flex-wrap: wrap; gap: .25rem .9rem; align-items: baseline; }
+.ap-what strong { color: var(--partial); }
+.ap-do { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .6rem; }
+.ap-do [data-act="approved"] { background: var(--accept); border-color: var(--accept); color: #fff; }
+.ap-do [data-act="approved"]:hover { background: #17573e; }
+.ap-do [data-act="rejected"]:hover { border-color: var(--bahi); color: var(--bahi); }
+.ap-do .undo { background: transparent; }
+.ap-state { font-weight: 800; }
+.ap[data-state="approved"] .ap-state { color: var(--accept); }
+.ap[data-state="rejected"] .ap-state { color: var(--bahi); }
+
+footer { margin-top: 2rem; font-size: .85rem; color: var(--ink-soft); max-width: 70ch; }
+
+@media (max-width: 40rem) {
+  :root { --margin: 2.75rem; --gap: 1rem; }
+  .dword { font-size: 1.25rem; }
+  .top { padding-top: 1.5rem; }
+  .lede { font-size: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.slip { display: block; width: 100%; height: auto; margin-bottom: 1rem; border-radius: 4px; box-shadow: var(--lift); background: var(--bubble); }
+.voice { display: block; width: 100%; margin-bottom: .25rem; }
+.cap { margin: 1rem 0 .4rem; font-size: .9rem; font-weight: 600; color: var(--ink-soft); }
+.synth .when { white-space: nowrap; }
+.recs th, .recs td { overflow-wrap: normal; }
+@media (max-width: 24rem) { .recs { font-size: .8125rem; } .recs th, .recs td { padding-right: .4rem; } }

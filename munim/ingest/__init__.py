@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -45,8 +46,16 @@ def read(path: str | Path) -> Document:
     doc.format = fmt
     label = config.load("lexicon")["ocr"]["synthetic_label"].lower()
     kept = [ln for ln in doc.text.splitlines() if label not in ln.lower()]
-    doc.synthetic = len(kept) != len(doc.text.splitlines()) or "synthetic" in path.read_bytes()[:400].decode("latin-1").lower()
+    doc.synthetic = (len(kept) != len(doc.text.splitlines()) or "synthetic" in path.read_bytes()[:400].decode("latin-1").lower()
+                     or _generated_voice(path))
     doc.text = "\n".join(kept).strip()
     if not doc.language:
         doc.language = lang.detect(doc.text)
     return doc
+
+
+def _generated_voice(path: Path) -> bool:
+    """True for a voice note the synthetic-data generator rendered (named in config [synth] voice_manifest)."""
+    manifest = config.ROOT / config.load()["synth"]["voice_manifest"]
+    inbound = config.ROOT / "data" / "inbound"
+    return path.parent == inbound and manifest.exists() and path.name in json.loads(manifest.read_text(encoding="utf-8"))

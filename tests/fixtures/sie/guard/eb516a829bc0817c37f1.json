@@ -1,0 +1,35 @@
+{
+ "capability": "guard",
+ "model": "Qwen/Qwen3Guard-Gen-4B",
+ "label": "नमस्ते साहू जनरल स्टोर जी,\nआपका संदेश मि",
+ "synthetic_input": true,
+ "result": {
+  "id": "chatcmpl-01a23bc1-783b-7932-90c5-75fa97c9c31c",
+  "object": "chat.completion",
+  "created": 1796298864,
+  "model": "Qwen/Qwen3Guard-Gen-4B",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Safety: Safe\nCategories: None\nRefusal: No"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "system_fingerprint": "fp_f3242dee1252ad46",
+  "usage": {
+   "prompt_tokens": 806,
+   "completion_tokens": 13,
+   "total_tokens": 819,
+   "prompt_tokens_details": {
+    "cached_tokens": 268
+   },
+   "credits_charged": 4,
+   "credits_charged_decimal": "4.000000",
+   "rate_book_version": "2026-11-29-production-bootstrap-v63"
+  }
+ }
+}

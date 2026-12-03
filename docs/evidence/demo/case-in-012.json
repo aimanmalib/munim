@@ -1,0 +1,100 @@
+{
+  "source": "data/inbound/in-012-text-hinglish.txt",
+  "synthetic": true,
+  "input_format": "text",
+  "language": "hinglish",
+  "records": [
+    {
+      "type": "payment",
+      "source": "data/inbound/in-012-text-hinglish.txt",
+      "source_format": "text",
+      "language": "hinglish",
+      "amount": 15000.0,
+      "date": "2026-12-02",
+      "invoice_refs": [],
+      "payer": "Gupta",
+      "payer_hints": [
+        "Gupta",
+        "Gupta ji"
+      ],
+      "vpa": null,
+      "phone": "+91 95899 34899",
+      "utr": null,
+      "raw": "Gupta ji ki taraf se ₹15,000 bheje hain, receive kar lena",
+      "provenance": {
+        "amount": "rule",
+        "invoice_refs": "",
+        "payer": "rule"
+      },
+      "method": null,
+      "says_partial": false,
+      "early_discount_claimed": false,
+      "says_rounded": false,
+      "remark": ""
+    }
+  ],
+  "matches": [
+    {
+      "candidate": "C002",
+      "confidence": 1.0,
+      "status": "ambiguous"
+    }
+  ],
+  "decision": "ask",
+  "decisions": [
+    {
+      "decision": "ask",
+      "customer": null,
+      "reasons": [
+        {
+          "code": "ask_ambiguous",
+          "names": [
+            "Gupta General Stores",
+            "Gupta Traders"
+          ]
+        }
+      ],
+      "allocations": [],
+      "approvals": []
+    }
+  ],
+  "reasons": [
+    "More than one customer fits (Gupta General Stores, Gupta Traders); Munim asks before booking it.",
+    "Munim does not book money it cannot place; it asks the sender first."
+  ],
+  "messages": [
+    {
+      "to": "sender",
+      "language": "hinglish",
+      "text": "Namaste ji, payment ke liye dhanyavaad. Sahi khate mein jama karne ke liye please apni dukaan ka naam aur shehar bata dein. Details milte hi hum aage dekh lenge.",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "46b03ef76ab724b97b58049a0291661ff638dc7a82e020cb961226c4928a737f"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    }
+  ],
+  "approvals": [],
+  "id": "in-012",
+  "shows": [
+    "ask"
+  ],
+  "reasons_by_lang": {
+    "en": [
+      "More than one customer fits (Gupta General Stores, Gupta Traders); Munim asks before booking it.",
+      "Munim does not book money it cannot place; it asks the sender first."
+    ],
+    "hi": [
+      "एक से ज़्यादा ग्राहक मेल खाते हैं (Gupta General Stores, Gupta Traders); दर्ज करने से पहले मुनीम पूछेगा।",
+      "जो रक़म किसके खाते में जाए यह पक्का न हो, मुनीम उसे दर्ज नहीं करता; पहले भेजने वाले से पूछता है।"
+    ]
+  },
+  "inbound_text": "Gupta ji ki taraf se ₹15,000 bheje hain, receive kar lena"
+}

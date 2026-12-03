@@ -1,0 +1,118 @@
+{
+  "source": "data/inbound/in-031-image-hi.jpg",
+  "synthetic": true,
+  "input_format": "image",
+  "language": "hi",
+  "records": [
+    {
+      "type": "payment",
+      "source": "data/inbound/in-031-image-hi.jpg",
+      "source_format": "image",
+      "language": "hi",
+      "amount": 2580.0,
+      "date": "2026-12-02",
+      "invoice_refs": [
+        "INV-1434"
+      ],
+      "payer": "पंकन वैन",
+      "payer_hints": [
+        "पंकन वैन",
+        "वैन मेडिकल अँड ननरल"
+      ],
+      "vpa": null,
+      "phone": null,
+      "utr": null,
+      "raw": "वैन मेडिकल अँड ननरल\nदिनांक 02/12/2026\nबिल नं. inv 1434\nरु. 2,580 /-\nनकद\n— पंकन वैन",
+      "provenance": {
+        "amount": "rule",
+        "invoice_refs": "rule",
+        "payer": "rule"
+      },
+      "method": null,
+      "says_partial": false,
+      "early_discount_claimed": false,
+      "says_rounded": false,
+      "remark": ""
+    }
+  ],
+  "matches": [
+    {
+      "candidate": "C007",
+      "confidence": 0.95,
+      "status": "matched"
+    }
+  ],
+  "decision": "accept",
+  "decisions": [
+    {
+      "decision": "accept",
+      "customer": "C007",
+      "reasons": [
+        {
+          "code": "by_reference",
+          "invoices": [
+            "INV-1434"
+          ]
+        },
+        {
+          "code": "paid_full",
+          "amount": 2580.0
+        }
+      ],
+      "allocations": [
+        {
+          "invoice": "INV-1434",
+          "amount": 2580.0,
+          "balance": 0.0
+        }
+      ],
+      "approvals": []
+    }
+  ],
+  "reasons": [
+    "बिल INV-1434 इसी ग्राहक का है।",
+    "Jain Medical & General से मिलान, भरोसा 0.95।",
+    "ग्राहक के बताए बिल में लगाया: INV-1434।",
+    "₹2,580 से बिल पूरा चुकता।"
+  ],
+  "messages": [
+    {
+      "to": "sender",
+      "language": "hi",
+      "text": "नमस्ते जैन मेडिकल अँड जनरल जी,\nआपके ₹2,580 मिल गए, धन्यवाद। यह रकम बिल INV-1434 में जमा कर दी गई है और बिल पूरा चुक गया है।",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "e9152b5509627decbc4ed3a714a808bdda140e640eabf96231470a4e76baf79d"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    }
+  ],
+  "approvals": [],
+  "id": "in-031",
+  "shows": [
+    "messy_reference",
+    "handwriting"
+  ],
+  "reasons_by_lang": {
+    "en": [
+      "Invoice INV-1434 belongs to this customer.",
+      "Matched to Jain Medical & General with confidence 0.95.",
+      "Applied to the bill the customer named: INV-1434.",
+      "₹2,580 settles the bill in full."
+    ],
+    "hi": [
+      "बिल INV-1434 इसी ग्राहक का है।",
+      "Jain Medical & General से मिलान, भरोसा 0.95।",
+      "ग्राहक के बताए बिल में लगाया: INV-1434।",
+      "₹2,580 से बिल पूरा चुकता।"
+    ]
+  },
+  "inbound_text": "वैन मेडिकल अँड ननरल\nदिनांक 02/12/2026\nबिल नं. inv 1434\nरु. 2,580 /-\nनकद\n— पंकन वैन"
+}

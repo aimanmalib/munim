@@ -1,0 +1,123 @@
+{
+  "source": "data/inbound/in-026-voice-mr.mp3",
+  "synthetic": true,
+  "input_format": "voice",
+  "language": "mr",
+  "records": [
+    {
+      "type": "payment",
+      "source": "data/inbound/in-026-voice-mr.mp3",
+      "source_format": "voice",
+      "language": "mr",
+      "amount": 5000.0,
+      "date": "2026-12-02",
+      "invoice_refs": [],
+      "payer": "पातील प्रोविजन स्टोर्स",
+      "payer_hints": [
+        "पातील प्रोविजन स्टोर्स"
+      ],
+      "vpa": null,
+      "phone": null,
+      "utr": null,
+      "raw": "पातील प्रोविजन स्टोर्स मधून बोलतों आत्ता पाच हजार पाठवले आहेद बिल चवदाशे एकतिस साथी बाकी पुर्चा आठवन्यात।",
+      "provenance": {
+        "amount": "rule",
+        "invoice_refs": "",
+        "payer": "rule"
+      },
+      "method": null,
+      "says_partial": true,
+      "early_discount_claimed": false,
+      "says_rounded": false,
+      "remark": ""
+    }
+  ],
+  "matches": [
+    {
+      "candidate": "C004",
+      "confidence": 0.9762,
+      "status": "matched"
+    }
+  ],
+  "decision": "partial",
+  "decisions": [
+    {
+      "decision": "partial",
+      "customer": "C004",
+      "reasons": [
+        {
+          "code": "fifo"
+        },
+        {
+          "code": "short",
+          "amount": 5000.0,
+          "due": 20950.0,
+          "balance": 15950.0
+        },
+        {
+          "code": "balance_promised"
+        }
+      ],
+      "allocations": [
+        {
+          "invoice": "INV-1431",
+          "amount": 5000.0,
+          "balance": 15950.0
+        }
+      ],
+      "approvals": []
+    }
+  ],
+  "reasons": [
+    "\"पातील प्रोविजन स्टोर्स\" reads as \"पाटील प्रोव्हिजन स्टोअर्स\" (name similarity 0.95).",
+    "SIE reranker puts this customer at the top of the shortlist (relative score 1.00).",
+    "Matched to Patil Provision Stores with confidence 0.98.",
+    "No usable bill number, so the payment goes to the oldest open bills first.",
+    "₹5,000 received against ₹20,950 due; ₹15,950 stays open.",
+    "The customer says the balance will follow."
+  ],
+  "messages": [
+    {
+      "to": "sender",
+      "language": "mr",
+      "text": "नमस्कार पाटील प्रोव्हिजन स्टोअर्स,\n₹20,950 पैकी ₹5,000 मिळाले आहेत, त्याबद्दल धन्यवाद. ₹15,950 अजून बाकी आहे. उरलेली रक्कम नंतर पाठवणार असल्याची नोंद आम्ही घेतली आहे. मिळालेली रक्कम INV-1431 मध्ये ₹5,000 जमा केली आहे.",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "26f2685f92d2c76cf19df9f64e25aa04eb3e45a0638ccb7965d727f7e95dd9e7"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    }
+  ],
+  "approvals": [],
+  "id": "in-026",
+  "shows": [
+    "messy_name",
+    "partial"
+  ],
+  "reasons_by_lang": {
+    "en": [
+      "\"पातील प्रोविजन स्टोर्स\" reads as \"पाटील प्रोव्हिजन स्टोअर्स\" (name similarity 0.95).",
+      "SIE reranker puts this customer at the top of the shortlist (relative score 1.00).",
+      "Matched to Patil Provision Stores with confidence 0.98.",
+      "No usable bill number, so the payment goes to the oldest open bills first.",
+      "₹5,000 received against ₹20,950 due; ₹15,950 stays open.",
+      "The customer says the balance will follow."
+    ],
+    "hi": [
+      "\"पातील प्रोविजन स्टोर्स\" को \"पाटील प्रोव्हिजन स्टोअर्स\" पढ़ा गया (नाम मिलान 0.95)।",
+      "SIE रीरैंकर भी इसी ग्राहक को सबसे ऊपर रखता है (सापेक्ष स्कोर 1.00)।",
+      "Patil Provision Stores से मिलान, भरोसा 0.98।",
+      "काम का बिल नंबर नहीं मिला, इसलिए भुगतान सबसे पुराने खुले बिलों में पहले लगाया गया।",
+      "₹20,950 बकाया पर ₹5,000 मिले; ₹15,950 बाक़ी रहे।",
+      "ग्राहक कहता है बाक़ी रक़म बाद में आएगी।"
+    ]
+  },
+  "inbound_text": "पातील प्रोविजन स्टोर्स मधून बोलतों आत्ता पाच हजार पाठवले आहेद बिल चवदाशे एकतिस साथी बाकी पुर्चा आठवन्यात।"
+}

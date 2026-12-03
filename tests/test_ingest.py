@@ -130,3 +130,11 @@ def test_offline_missing_fixture_is_an_error(monkeypatch):
 def test_recorded_sie_failure_degrades_to_rules():
     r = one("in-025-voice-hi.mp3")  # GLiNER2 answered with a server error for this transcript (recorded)
     assert r.amount == 8000 and r.invoice_refs == ["INV-1444"]
+
+
+def test_generated_voice_note_is_marked_synthetic(tmp_path):
+    # MP3s carry no text label: the generator's voice manifest is what marks them synthetic (regression: was False).
+    from munim import ingest
+
+    assert ingest.read("data/inbound/in-026-voice-mr.mp3").synthetic is True
+    assert ingest._generated_voice(tmp_path / "in-026-voice-mr.mp3") is False  # same name outside data/inbound

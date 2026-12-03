@@ -1,0 +1,334 @@
+{
+  "source": "data/inbound/in-040-upi_csv-en.csv",
+  "synthetic": true,
+  "input_format": "upi_csv",
+  "language": "en",
+  "records": [
+    {
+      "type": "payment",
+      "source": "data/inbound/in-040-upi_csv-en.csv",
+      "source_format": "upi_csv",
+      "language": "en",
+      "amount": 51960.0,
+      "date": "2026-11-30",
+      "invoice_refs": [
+        "INV-1315"
+      ],
+      "payer": "MILIND J",
+      "payer_hints": [
+        "MILIND J"
+      ],
+      "vpa": "joshidepartmen@paytm",
+      "phone": null,
+      "utr": "723072485443",
+      "raw": "INV-1315",
+      "provenance": {
+        "amount": "row",
+        "invoice_refs": "rule",
+        "payer": "row"
+      },
+      "method": "UPI",
+      "says_partial": false,
+      "early_discount_claimed": false,
+      "says_rounded": false,
+      "remark": "INV-1315"
+    },
+    {
+      "type": "payment",
+      "source": "data/inbound/in-040-upi_csv-en.csv",
+      "source_format": "upi_csv",
+      "language": "en",
+      "amount": 30256.0,
+      "date": "2026-12-01",
+      "invoice_refs": [
+        "INV-1425"
+      ],
+      "payer": "FRESH MART RETAIL",
+      "payer_hints": [
+        "FRESH MART RETAIL"
+      ],
+      "vpa": "freshmartretai@oksbi",
+      "phone": null,
+      "utr": "424252203366",
+      "raw": "INV-1425",
+      "provenance": {
+        "amount": "row",
+        "invoice_refs": "rule",
+        "payer": "row"
+      },
+      "method": "UPI",
+      "says_partial": false,
+      "early_discount_claimed": false,
+      "says_rounded": false,
+      "remark": "INV-1425"
+    },
+    {
+      "type": "payment",
+      "source": "data/inbound/in-040-upi_csv-en.csv",
+      "source_format": "upi_csv",
+      "language": "en",
+      "amount": 12000.0,
+      "date": "2026-12-02",
+      "invoice_refs": [
+        "INV-1440"
+      ],
+      "payer": "SACHIN M",
+      "payer_hints": [
+        "SACHIN M"
+      ],
+      "vpa": "omsaiprovision@okicici",
+      "phone": null,
+      "utr": "260011318905",
+      "raw": "bill 1440",
+      "provenance": {
+        "amount": "row",
+        "invoice_refs": "rule",
+        "payer": "row"
+      },
+      "method": "UPI",
+      "says_partial": false,
+      "early_discount_claimed": false,
+      "says_rounded": false,
+      "remark": "bill 1440"
+    }
+  ],
+  "matches": [
+    {
+      "candidate": "C023",
+      "confidence": 1.0,
+      "status": "matched"
+    },
+    {
+      "candidate": "C033",
+      "confidence": 1.0,
+      "status": "matched"
+    },
+    {
+      "candidate": "C019",
+      "confidence": 1.0,
+      "status": "matched"
+    }
+  ],
+  "decision": "partial",
+  "decisions": [
+    {
+      "decision": "accept",
+      "customer": "C023",
+      "reasons": [
+        {
+          "code": "by_reference",
+          "invoices": [
+            "INV-1315"
+          ]
+        },
+        {
+          "code": "paid_full",
+          "amount": 51960.0
+        }
+      ],
+      "allocations": [
+        {
+          "invoice": "INV-1315",
+          "amount": 51960.0,
+          "balance": 0.0
+        }
+      ],
+      "approvals": []
+    },
+    {
+      "decision": "accept",
+      "customer": "C033",
+      "reasons": [
+        {
+          "code": "by_reference",
+          "invoices": [
+            "INV-1425"
+          ]
+        },
+        {
+          "code": "rounding",
+          "short": 14.0,
+          "tolerance": 50.0
+        }
+      ],
+      "allocations": [
+        {
+          "invoice": "INV-1425",
+          "amount": 30256.0,
+          "balance": 14.0
+        }
+      ],
+      "approvals": [
+        {
+          "id": "AP-ba4b12ad1ee4",
+          "action": "write_off",
+          "amount": 14.0,
+          "customer": "C033",
+          "invoice": "INV-1425",
+          "days": null,
+          "source": "data/inbound/in-040-upi_csv-en.csv",
+          "reason": "rounding",
+          "status": "pending",
+          "decided_by": null,
+          "decided_at": null
+        }
+      ]
+    },
+    {
+      "decision": "partial",
+      "customer": "C019",
+      "reasons": [
+        {
+          "code": "by_reference",
+          "invoices": [
+            "INV-1440"
+          ]
+        },
+        {
+          "code": "short",
+          "amount": 12000.0,
+          "due": 61780.0,
+          "balance": 49780.0
+        }
+      ],
+      "allocations": [
+        {
+          "invoice": "INV-1440",
+          "amount": 12000.0,
+          "balance": 49780.0
+        }
+      ],
+      "approvals": []
+    }
+  ],
+  "reasons": [
+    "UPI handle joshidepartmen@paytm is on file for this customer.",
+    "\"MILIND J\" reads as \"Milind Joshi\" (name similarity 1.00).",
+    "SIE reranker puts this customer at the top of the shortlist (relative score 1.00).",
+    "Matched to Joshi Departmental with confidence 1.00.",
+    "Applied to the bill the customer named: INV-1315.",
+    "₹51,960 settles the bill in full.",
+    "UPI handle freshmartretai@oksbi is on file for this customer.",
+    "\"FRESH MART RETAIL\" reads as \"Fresh Mart Retail\" (name similarity 1.00).",
+    "Matched to Fresh Mart Retail with confidence 1.00.",
+    "Applied to the bill the customer named: INV-1425.",
+    "Short by ₹14, within the ₹50 rounding tolerance; the write-off waits for approval.",
+    "UPI handle omsaiprovision@okicici is on file for this customer.",
+    "\"SACHIN M\" reads as \"Sachin More\" (name similarity 1.00).",
+    "Matched to Om Sai Provisions with confidence 1.00.",
+    "Applied to the bill the customer named: INV-1440.",
+    "₹12,000 received against ₹61,780 due; ₹49,780 stays open."
+  ],
+  "messages": [
+    {
+      "to": "C023",
+      "language": "en",
+      "text": "Hello Joshi Departmental, we have received ₹51,960. Thank you, the bill is fully paid. It is recorded against INV-1315 ₹51,960.",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "5bf174a073b38ae157f0da9f6bec894bf2c2db2b8d56fc0369643047899a038a"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    },
+    {
+      "to": "C033",
+      "language": "en",
+      "text": "Hello Fresh Mart Retail,\nRegarding INV-1425 (₹30,256): we have noted the ₹14 difference. Treating it as rounding is pending the owner's approval. We will update you once we have a decision.\nThank you,\nAccounts Desk",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "46163beca13bda4b6198b413ff4c1b9f29e62ee16984f282aeba10de612ee50b"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    },
+    {
+      "to": "C019",
+      "language": "mr",
+      "text": "नमस्कार ओम साई प्रोव्हिजन्स,\n₹61,780 पैकी ₹12,000 मिळाले आहेत; ₹49,780 अजून बाकी आहे. ही रक्कम INV-1440 या बिलात जमा केली आहे: ₹12,000.\nधन्यवाद.",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "2a9fdcf84e53a0a115965d04e77f27f687867cd1d1d0ddd2d41c8b576b07067f"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "AP-ba4b12ad1ee4",
+      "action": "write_off",
+      "amount": 14.0,
+      "customer": "C033",
+      "invoice": "INV-1425",
+      "days": null,
+      "source": "data/inbound/in-040-upi_csv-en.csv",
+      "reason": "rounding",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null
+    }
+  ],
+  "id": "in-040",
+  "shows": [
+    "batch",
+    "rounding"
+  ],
+  "reasons_by_lang": {
+    "en": [
+      "UPI handle joshidepartmen@paytm is on file for this customer.",
+      "\"MILIND J\" reads as \"Milind Joshi\" (name similarity 1.00).",
+      "SIE reranker puts this customer at the top of the shortlist (relative score 1.00).",
+      "Matched to Joshi Departmental with confidence 1.00.",
+      "Applied to the bill the customer named: INV-1315.",
+      "₹51,960 settles the bill in full.",
+      "UPI handle freshmartretai@oksbi is on file for this customer.",
+      "\"FRESH MART RETAIL\" reads as \"Fresh Mart Retail\" (name similarity 1.00).",
+      "Matched to Fresh Mart Retail with confidence 1.00.",
+      "Applied to the bill the customer named: INV-1425.",
+      "Short by ₹14, within the ₹50 rounding tolerance; the write-off waits for approval.",
+      "UPI handle omsaiprovision@okicici is on file for this customer.",
+      "\"SACHIN M\" reads as \"Sachin More\" (name similarity 1.00).",
+      "Matched to Om Sai Provisions with confidence 1.00.",
+      "Applied to the bill the customer named: INV-1440.",
+      "₹12,000 received against ₹61,780 due; ₹49,780 stays open."
+    ],
+    "hi": [
+      "UPI पता joshidepartmen@paytm इस ग्राहक के नाम दर्ज है।",
+      "\"MILIND J\" को \"Milind Joshi\" पढ़ा गया (नाम मिलान 1.00)।",
+      "SIE रीरैंकर भी इसी ग्राहक को सबसे ऊपर रखता है (सापेक्ष स्कोर 1.00)।",
+      "Joshi Departmental से मिलान, भरोसा 1.00।",
+      "ग्राहक के बताए बिल में लगाया: INV-1315।",
+      "₹51,960 से बिल पूरा चुकता।",
+      "UPI पता freshmartretai@oksbi इस ग्राहक के नाम दर्ज है।",
+      "\"FRESH MART RETAIL\" को \"Fresh Mart Retail\" पढ़ा गया (नाम मिलान 1.00)।",
+      "Fresh Mart Retail से मिलान, भरोसा 1.00।",
+      "ग्राहक के बताए बिल में लगाया: INV-1425।",
+      "₹14 कम, ₹50 की छुट्टे-पैसे सीमा के अंदर; बट्टे खाते की मंज़ूरी बाक़ी है।",
+      "UPI पता omsaiprovision@okicici इस ग्राहक के नाम दर्ज है।",
+      "\"SACHIN M\" को \"Sachin More\" पढ़ा गया (नाम मिलान 1.00)।",
+      "Om Sai Provisions से मिलान, भरोसा 1.00।",
+      "ग्राहक के बताए बिल में लगाया: INV-1440।",
+      "₹61,780 बकाया पर ₹12,000 मिले; ₹49,780 बाक़ी रहे।"
+    ]
+  },
+  "inbound_text": null
+}

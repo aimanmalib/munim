@@ -69,6 +69,27 @@ def _reply(paths: list[str], arm: str | None, writer: str | None, queue: str | N
     return 0
 
 
+def _run(paths: list[str], arm: str | None, writer: str | None, out: str | None, queue: str | None, site: str | None) -> int:
+    """The whole loop on a demo set: case-<id>.json per item (+ cost.json beside them), approval queue, static desk."""
+    from . import approvals, desk, run
+
+    cases = run.run(paths, writer, arm)
+    if out:
+        run.write_cases(cases, Path(out))
+        spend = run.cost()
+        (Path(out) / "cost.json").write_text(json.dumps(spend, indent=2) + "\n", encoding="utf-8")
+        (Path(out) / "README.md").write_text(run.summary_md(cases, spend), encoding="utf-8")
+    if queue:
+        for c in cases:
+            approvals.enqueue(Path(queue), c["approvals"])
+    if site:
+        desk.write(cases, Path(site))
+    for c in cases:
+        print(json.dumps({"id": c["id"], "format": c["input_format"], "language": c["language"], "decision": c["decision"],
+                          "messages": [m["status"] for m in c["messages"]], "approvals": len(c["approvals"])}))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="munim", description="Receivables clerk agent for small Indian distributors.")
     parser.add_argument("--version", action="version", version=f"munim {__version__}")
@@ -91,6 +112,16 @@ def main(argv: list[str] | None = None) -> int:
     rp.add_argument("--writer", default=None, help="claude | template (default: config reply.writer; offline: template)")
     rp.add_argument("--queue", default=None, help="append pending money actions to this JSON-lines approval queue")
     rp.add_argument("--outbox", default=None, help="append replies that passed the guard to this JSON-lines outbox")
+    rn = sub.add_parser("run", help="the whole loop on a demo folder (cases.toml) or files: case files, queue, approval desk")
+    rn.add_argument("paths", nargs="+")
+    rn.add_argument("--arm", default=None, help="matching arm (default: config match.arm)")
+    rn.add_argument("--writer", default=None, help="claude | template (default: config reply.writer; offline: template)")
+    rn.add_argument("--out", default=None, help="write case-<id>.json and cost.json into this folder")
+    rn.add_argument("--queue", default=None, help="append pending money actions to this JSON-lines approval queue")
+    rn.add_argument("--site", default=None, help="render the static approval desk (index.html) into this folder")
+    dk = sub.add_parser("desk", help="re-render the static approval desk from saved case files (no SIE, no Claude)")
+    dk.add_argument("cases", help="folder with case-<id>.json (e.g. docs/evidence/demo)")
+    dk.add_argument("--site", default="site", help="output folder (default: site)")
     a = parser.parse_args(argv)
     if a.cmd == "read":
         return _read(a.paths, a.rules_only)
@@ -102,6 +133,14 @@ def main(argv: list[str] | None = None) -> int:
         return _decide(a.paths, a.arm, a.lang, a.queue)
     if a.cmd == "reply":
         return _reply(a.paths, a.arm, a.writer, a.queue, a.outbox)
+    if a.cmd == "desk":
+        from . import desk
+
+        for p in desk.write(desk.load_cases(Path(a.cases)), Path(a.site)):
+            print(p)
+        return 0
+    if a.cmd == "run":
+        return _run(a.paths, a.arm, a.writer, a.out, a.queue, a.site)
     parser.print_help()
     return 0
 

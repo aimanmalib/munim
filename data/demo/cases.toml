@@ -1,0 +1,33 @@
+# The demo set: seven synthetic inbound items that together cover what the Track 1 brief asks a demo to show
+# (5+ cases, 3+ input formats, 2+ languages, a messy reference matched, an unclear case where Munim asks,
+# a case held by a credit rule, the final records plus the guarded message). `munim run data/demo/` reads this list;
+# the inbound files themselves stay in data/inbound/ (one copy of every file).
+# `shows` keys are labels in locales/<lang>.json "desk"; order = the order the approval desk lists them.
+
+[[case]]
+file = "data/inbound/in-031-image-hi.jpg"
+shows = ["messy_reference", "handwriting"]
+
+[[case]]
+file = "data/inbound/in-012-text-hinglish.txt"
+shows = ["ask"]
+
+[[case]]
+file = "data/inbound/in-029-voice-hi.mp3"
+shows = ["hold"]
+
+[[case]]
+file = "data/inbound/in-015-text-hinglish.txt"
+shows = ["credit_request", "approval"]
+
+[[case]]
+file = "data/inbound/in-026-voice-mr.mp3"
+shows = ["messy_name", "partial"]
+
+[[case]]
+file = "data/inbound/in-040-upi_csv-en.csv"
+shows = ["batch", "rounding"]
+
+[[case]]
+file = "data/inbound/in-046-pdf-en.pdf"
+shows = ["batch"]

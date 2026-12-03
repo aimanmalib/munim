@@ -1,0 +1,116 @@
+{
+  "source": "data/inbound/in-029-voice-hi.mp3",
+  "synthetic": true,
+  "input_format": "voice",
+  "language": "hi",
+  "records": [
+    {
+      "type": "credit_request",
+      "source": "data/inbound/in-029-voice-hi.mp3",
+      "source_format": "voice",
+      "language": "hi",
+      "amount": null,
+      "date": "2026-12-02",
+      "invoice_refs": [
+        "INV-1296"
+      ],
+      "payer": "साहु जनरल स्टोर",
+      "payer_hints": [
+        "साहु जनरल स्टोर"
+      ],
+      "vpa": null,
+      "phone": null,
+      "utr": null,
+      "raw": "भाई साहब, साहु जनरल स्टोर से बोल रहा हूँ, बिल 1296 के पैसे 30 दिन बाद दूंगा, थोड़ा टाइम दे दो.",
+      "provenance": {
+        "amount": "",
+        "invoice_refs": "rule",
+        "payer": "rule"
+      },
+      "days": 30,
+      "is_order": false
+    }
+  ],
+  "matches": [
+    {
+      "candidate": "C032",
+      "confidence": 1.0,
+      "status": "matched"
+    }
+  ],
+  "decision": "hold",
+  "decisions": [
+    {
+      "decision": "hold",
+      "customer": "C032",
+      "reasons": [
+        {
+          "code": "history",
+          "settled": 4,
+          "on_time": 4,
+          "overdue_days": 75,
+          "outstanding": 43820.0,
+          "limit": 50000.0
+        },
+        {
+          "code": "hold_overdue",
+          "days": 75,
+          "max": 60
+        }
+      ],
+      "allocations": [],
+      "approvals": []
+    }
+  ],
+  "reasons": [
+    "बिल INV-1296 इसी ग्राहक का है।",
+    "\"साहु जनरल स्टोर\" को \"साहू जनरल स्टोर\" पढ़ा गया (नाम मिलान 1.00)।",
+    "SIE रीरैंकर भी इसी ग्राहक को सबसे ऊपर रखता है (सापेक्ष स्कोर 1.00)।",
+    "Sahu General Store से मिलान, भरोसा 1.00।",
+    "इतिहास: पिछले 4 में से 4 बिल समय पर; सबसे पुराना खुला बिल 75 दिन से बकाया; ₹50,000 की सीमा में से ₹43,820 बाक़ी।",
+    "रोका गया: एक बिल 75 दिन से बकाया है, 60 दिन की सीमा से ज़्यादा। साफ़ होने तक नया उधार नहीं।"
+  ],
+  "messages": [
+    {
+      "to": "sender",
+      "language": "hi",
+      "text": "नमस्ते साहू जनरल स्टोर जी,\nआपका सबसे पुराना बिल 75 दिन से बकाया है (सीमा 60 दिन), इसलिए पुराना बकाया साफ़ होने तक नया उधार रुका है। अतिरिक्त समय देने की बात अभी हम तय नहीं कर सकते; यह मालिक की मंज़ूरी पर निर्भर है। जवाब मिलते ही हम आपको बता देंगे। धन्यवाद।",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "7fd610de65ecb0d3ecec9757e6c1f1bf907273afc1c345e20bf63abbe97bb985"
+      },
+      "status": "ready",
+      "attempts": 2,
+      "writer": "claude"
+    }
+  ],
+  "approvals": [],
+  "id": "in-029",
+  "shows": [
+    "hold"
+  ],
+  "reasons_by_lang": {
+    "en": [
+      "Invoice INV-1296 belongs to this customer.",
+      "\"साहु जनरल स्टोर\" reads as \"साहू जनरल स्टोर\" (name similarity 1.00).",
+      "SIE reranker puts this customer at the top of the shortlist (relative score 1.00).",
+      "Matched to Sahu General Store with confidence 1.00.",
+      "History: 4 of 4 past bills paid on time; oldest open bill 75 days overdue; owes ₹43,820 of a ₹50,000 limit.",
+      "On hold: a bill is 75 days overdue, past the 60-day limit. No new credit until it is cleared."
+    ],
+    "hi": [
+      "बिल INV-1296 इसी ग्राहक का है।",
+      "\"साहु जनरल स्टोर\" को \"साहू जनरल स्टोर\" पढ़ा गया (नाम मिलान 1.00)।",
+      "SIE रीरैंकर भी इसी ग्राहक को सबसे ऊपर रखता है (सापेक्ष स्कोर 1.00)।",
+      "Sahu General Store से मिलान, भरोसा 1.00।",
+      "इतिहास: पिछले 4 में से 4 बिल समय पर; सबसे पुराना खुला बिल 75 दिन से बकाया; ₹50,000 की सीमा में से ₹43,820 बाक़ी।",
+      "रोका गया: एक बिल 75 दिन से बकाया है, 60 दिन की सीमा से ज़्यादा। साफ़ होने तक नया उधार नहीं।"
+    ]
+  },
+  "inbound_text": "भाई साहब, साहु जनरल स्टोर से बोल रहा हूँ, बिल 1296 के पैसे 30 दिन बाद दूंगा, थोड़ा टाइम दे दो."
+}

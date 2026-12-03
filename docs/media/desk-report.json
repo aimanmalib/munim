@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "pages": [
+    {
+      "page": "en-iphone13",
+      "steps": {
+        "no_overflow": true,
+        "filter_ask": true,
+        "approve": true,
+        "no_overflow_after_approve": true,
+        "undo": true
+      },
+      "overflow": [
+        390,
+        390
+      ],
+      "shot": "desk-en-iphone13.png"
+    },
+    {
+      "page": "hi-iphone13",
+      "steps": {
+        "no_overflow": true,
+        "filter_ask": true,
+        "approve": true,
+        "no_overflow_after_approve": true,
+        "undo": true
+      },
+      "overflow": [
+        390,
+        390
+      ],
+      "shot": "desk-hi-iphone13.png"
+    },
+    {
+      "page": "en-w320",
+      "steps": {
+        "no_overflow": true,
+        "filter_ask": true,
+        "approve": true,
+        "no_overflow_after_approve": true,
+        "undo": true
+      },
+      "overflow": [
+        320,
+        320
+      ],
+      "shot": "desk-en-w320.png"
+    },
+    {
+      "page": "hi-w320",
+      "steps": {
+        "no_overflow": true,
+        "filter_ask": true,
+        "approve": true,
+        "no_overflow_after_approve": true,
+        "undo": true
+      },
+      "overflow": [
+        320,
+        320
+      ],
+      "shot": "desk-hi-w320.png"
+    },
+    {
+      "page": "en-desktop",
+      "steps": {
+        "no_overflow": true,
+        "filter_ask": true,
+        "approve": true,
+        "no_overflow_after_approve": true,
+        "undo": true
+      },
+      "overflow": [
+        1440,
+        1440
+      ],
+      "shot": "desk-en-desktop.png"
+    },
+    {
+      "page": "hi-desktop",
+      "steps": {
+        "no_overflow": true,
+        "filter_ask": true,
+        "approve": true,
+        "no_overflow_after_approve": true,
+        "undo": true
+      },
+      "overflow": [
+        1440,
+        1440
+      ],
+      "shot": "desk-hi-desktop.png"
+    }
+  ]
+}

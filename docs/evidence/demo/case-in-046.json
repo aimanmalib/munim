@@ -1,0 +1,304 @@
+{
+  "source": "data/inbound/in-046-pdf-en.pdf",
+  "synthetic": true,
+  "input_format": "pdf",
+  "language": "en",
+  "records": [
+    {
+      "type": "payment",
+      "source": "data/inbound/in-046-pdf-en.pdf",
+      "source_format": "pdf",
+      "language": "en",
+      "amount": 16560.0,
+      "date": "2026-11-30",
+      "invoice_refs": [
+        "INV-1388"
+      ],
+      "payer": "MAHENDRA RATHORE",
+      "payer_hints": [
+        "MAHENDRA RATHORE"
+      ],
+      "vpa": null,
+      "phone": null,
+      "utr": "OKAX0864295",
+      "raw": "NEFT CR-OKAX0864295-MAHENDRA RATHORE-bill 1388",
+      "provenance": {
+        "amount": "row",
+        "invoice_refs": "rule",
+        "payer": "row"
+      },
+      "method": "NEFT",
+      "says_partial": false,
+      "early_discount_claimed": false,
+      "says_rounded": false,
+      "remark": "bill 1388"
+    },
+    {
+      "type": "payment",
+      "source": "data/inbound/in-046-pdf-en.pdf",
+      "source_format": "pdf",
+      "language": "en",
+      "amount": 12000.0,
+      "date": "2026-12-01",
+      "invoice_refs": [
+        "INV-1406"
+      ],
+      "payer": "NARESH B",
+      "payer_hints": [
+        "NARESH B"
+      ],
+      "vpa": null,
+      "phone": null,
+      "utr": "814793232023",
+      "raw": "UPI/CR/814793232023/NARESH B/IBL/inv1406 pmt",
+      "provenance": {
+        "amount": "row",
+        "invoice_refs": "rule",
+        "payer": "row"
+      },
+      "method": "UPI",
+      "says_partial": false,
+      "early_discount_claimed": false,
+      "says_rounded": false,
+      "remark": "inv1406 pmt"
+    },
+    {
+      "type": "payment",
+      "source": "data/inbound/in-046-pdf-en.pdf",
+      "source_format": "pdf",
+      "language": "en",
+      "amount": 28170.0,
+      "date": "2026-12-02",
+      "invoice_refs": [
+        "INV-1360"
+      ],
+      "payer": "WAGHMARE STORES",
+      "payer_hints": [
+        "WAGHMARE STORES"
+      ],
+      "vpa": null,
+      "phone": null,
+      "utr": "347028310139",
+      "raw": "UPI/CR/347028310139/WAGHMARE STORES/PAYTM/bill 1360",
+      "provenance": {
+        "amount": "row",
+        "invoice_refs": "rule",
+        "payer": "row"
+      },
+      "method": "UPI",
+      "says_partial": false,
+      "early_discount_claimed": false,
+      "says_rounded": false,
+      "remark": "bill 1360"
+    }
+  ],
+  "matches": [
+    {
+      "candidate": "C024",
+      "confidence": 1.0,
+      "status": "matched"
+    },
+    {
+      "candidate": "C020",
+      "confidence": 1.0,
+      "status": "matched"
+    },
+    {
+      "candidate": "C034",
+      "confidence": 1.0,
+      "status": "matched"
+    }
+  ],
+  "decision": "partial",
+  "decisions": [
+    {
+      "decision": "accept",
+      "customer": "C024",
+      "reasons": [
+        {
+          "code": "by_reference",
+          "invoices": [
+            "INV-1388"
+          ]
+        },
+        {
+          "code": "paid_full",
+          "amount": 16560.0
+        }
+      ],
+      "allocations": [
+        {
+          "invoice": "INV-1388",
+          "amount": 16560.0,
+          "balance": 0.0
+        }
+      ],
+      "approvals": []
+    },
+    {
+      "decision": "partial",
+      "customer": "C020",
+      "reasons": [
+        {
+          "code": "by_reference",
+          "invoices": [
+            "INV-1406"
+          ]
+        },
+        {
+          "code": "short",
+          "amount": 12000.0,
+          "due": 21080.0,
+          "balance": 9080.0
+        }
+      ],
+      "allocations": [
+        {
+          "invoice": "INV-1406",
+          "amount": 12000.0,
+          "balance": 9080.0
+        }
+      ],
+      "approvals": []
+    },
+    {
+      "decision": "accept",
+      "customer": "C034",
+      "reasons": [
+        {
+          "code": "by_reference",
+          "invoices": [
+            "INV-1360"
+          ]
+        },
+        {
+          "code": "paid_full",
+          "amount": 28170.0
+        }
+      ],
+      "allocations": [
+        {
+          "invoice": "INV-1360",
+          "amount": 28170.0,
+          "balance": 0.0
+        }
+      ],
+      "approvals": []
+    }
+  ],
+  "reasons": [
+    "Invoice INV-1388 belongs to this customer.",
+    "\"MAHENDRA RATHORE\" reads as \"Mahendra Rathore\" (name similarity 1.00).",
+    "SIE reranker puts this customer at the top of the shortlist (relative score 1.00).",
+    "Matched to Rathore Enterprises with confidence 1.00.",
+    "Applied to the bill the customer named: INV-1388.",
+    "₹16,560 settles the bill in full.",
+    "Invoice INV-1406 belongs to this customer.",
+    "\"NARESH B\" reads as \"Naresh Bansal\" (name similarity 1.00).",
+    "Matched to Bansal Traders with confidence 1.00.",
+    "Applied to the bill the customer named: INV-1406.",
+    "₹12,000 received against ₹21,080 due; ₹9,080 stays open.",
+    "Invoice INV-1360 belongs to this customer.",
+    "\"WAGHMARE STORES\" reads as \"Waghmare Stores\" (name similarity 1.00).",
+    "Matched to Waghmare Stores with confidence 1.00.",
+    "Applied to the bill the customer named: INV-1360.",
+    "₹28,170 settles the bill in full."
+  ],
+  "messages": [
+    {
+      "to": "C024",
+      "language": "hi",
+      "text": "नमस्ते राठौर एंटरप्राइजेज जी,\n₹16,560 की राशि हमें मिल गई है, धन्यवाद। आपका बिल पूरा चुक गया है। यह रकम इन बिलों में जमा की गई है: INV-1388 ₹16,560।",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "89ff2c069d404befa0968e67a6d58e6e6d78d2695da18f0a2d7ba76858e0210c"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    },
+    {
+      "to": "C020",
+      "language": "hi",
+      "text": "नमस्ते बंसल ट्रेडर्स जी,\nआपका भुगतान प्राप्त हुआ, धन्यवाद। ₹21,080 में से ₹12,000 मिले हैं और ₹9,080 अभी बाकी है। यह रकम INV-1406 में जमा की गई है (₹12,000)। शेष राशि की व्यवस्था हो जाए तो कृपया हमें बता दीजिए।",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "4005648d50c6b180423cecb1a5358e48dd978f9b39242cd8d2f52807a79b49ee"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    },
+    {
+      "to": "C034",
+      "language": "mr",
+      "text": "नमस्कार वाघमारे स्टोअर्स,\n₹28,170 मिळाले, धन्यवाद. बिल पूर्ण भरले आहे. ही रक्कम INV-1360 या बिलात ₹28,170 जमा केली आहे.",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "a414fef972d5b2db8238c2bd031bcf383cc2b18d230bfe4a1f59663db32e1ff8"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    }
+  ],
+  "approvals": [],
+  "id": "in-046",
+  "shows": [
+    "batch"
+  ],
+  "reasons_by_lang": {
+    "en": [
+      "Invoice INV-1388 belongs to this customer.",
+      "\"MAHENDRA RATHORE\" reads as \"Mahendra Rathore\" (name similarity 1.00).",
+      "SIE reranker puts this customer at the top of the shortlist (relative score 1.00).",
+      "Matched to Rathore Enterprises with confidence 1.00.",
+      "Applied to the bill the customer named: INV-1388.",
+      "₹16,560 settles the bill in full.",
+      "Invoice INV-1406 belongs to this customer.",
+      "\"NARESH B\" reads as \"Naresh Bansal\" (name similarity 1.00).",
+      "Matched to Bansal Traders with confidence 1.00.",
+      "Applied to the bill the customer named: INV-1406.",
+      "₹12,000 received against ₹21,080 due; ₹9,080 stays open.",
+      "Invoice INV-1360 belongs to this customer.",
+      "\"WAGHMARE STORES\" reads as \"Waghmare Stores\" (name similarity 1.00).",
+      "Matched to Waghmare Stores with confidence 1.00.",
+      "Applied to the bill the customer named: INV-1360.",
+      "₹28,170 settles the bill in full."
+    ],
+    "hi": [
+      "बिल INV-1388 इसी ग्राहक का है।",
+      "\"MAHENDRA RATHORE\" को \"Mahendra Rathore\" पढ़ा गया (नाम मिलान 1.00)।",
+      "SIE रीरैंकर भी इसी ग्राहक को सबसे ऊपर रखता है (सापेक्ष स्कोर 1.00)।",
+      "Rathore Enterprises से मिलान, भरोसा 1.00।",
+      "ग्राहक के बताए बिल में लगाया: INV-1388।",
+      "₹16,560 से बिल पूरा चुकता।",
+      "बिल INV-1406 इसी ग्राहक का है।",
+      "\"NARESH B\" को \"Naresh Bansal\" पढ़ा गया (नाम मिलान 1.00)।",
+      "Bansal Traders से मिलान, भरोसा 1.00।",
+      "ग्राहक के बताए बिल में लगाया: INV-1406।",
+      "₹21,080 बकाया पर ₹12,000 मिले; ₹9,080 बाक़ी रहे।",
+      "बिल INV-1360 इसी ग्राहक का है।",
+      "\"WAGHMARE STORES\" को \"Waghmare Stores\" पढ़ा गया (नाम मिलान 1.00)।",
+      "Waghmare Stores से मिलान, भरोसा 1.00।",
+      "ग्राहक के बताए बिल में लगाया: INV-1360।",
+      "₹28,170 से बिल पूरा चुकता।"
+    ]
+  },
+  "inbound_text": null
+}

@@ -1,0 +1,153 @@
+{
+  "source": "data/inbound/in-015-text-hinglish.txt",
+  "synthetic": true,
+  "input_format": "text",
+  "language": "hinglish",
+  "records": [
+    {
+      "type": "credit_request",
+      "source": "data/inbound/in-015-text-hinglish.txt",
+      "source_format": "text",
+      "language": "hinglish",
+      "amount": null,
+      "date": "2026-12-02",
+      "invoice_refs": [
+        "INV-1395"
+      ],
+      "payer": "Khandelwal Stores",
+      "payer_hints": [
+        "Khandelwal Stores"
+      ],
+      "vpa": null,
+      "phone": null,
+      "utr": null,
+      "raw": "Bhaiya bill 1395 ke liye 15 din aur de do please, is mahine market slow hai. Khandelwal ji",
+      "provenance": {
+        "amount": "",
+        "invoice_refs": "rule",
+        "payer": "rule"
+      },
+      "days": 15,
+      "is_order": false
+    }
+  ],
+  "matches": [
+    {
+      "candidate": "C029",
+      "confidence": 1.0,
+      "status": "matched"
+    }
+  ],
+  "decision": "accept",
+  "decisions": [
+    {
+      "decision": "accept",
+      "customer": "C029",
+      "reasons": [
+        {
+          "code": "history",
+          "settled": 5,
+          "on_time": 2,
+          "overdue_days": 22,
+          "outstanding": 38650.0,
+          "limit": 150000.0
+        },
+        {
+          "code": "history_late",
+          "days": 4
+        },
+        {
+          "code": "extension_ok",
+          "asked": 15,
+          "days": 15,
+          "invoice": "INV-1395"
+        }
+      ],
+      "allocations": [],
+      "approvals": [
+        {
+          "id": "AP-1e0b4e3c1d96",
+          "action": "credit_extension",
+          "amount": 38650.0,
+          "customer": "C029",
+          "invoice": "INV-1395",
+          "days": 15,
+          "source": "data/inbound/in-015-text-hinglish.txt",
+          "reason": "extension_ok",
+          "status": "pending",
+          "decided_by": null,
+          "decided_at": null
+        }
+      ]
+    }
+  ],
+  "reasons": [
+    "Invoice INV-1395 belongs to this customer.",
+    "\"Khandelwal Stores\" reads as \"Khandelwal Stores\" (name similarity 1.00).",
+    "SIE reranker puts this customer at the top of the shortlist (relative score 1.00).",
+    "Matched to Khandelwal Stores with confidence 1.00.",
+    "History: 2 of 5 past bills paid on time; oldest open bill 22 days overdue; owes ₹38,650 of a ₹1,50,000 limit.",
+    "Late bills were paid 4 days late on average.",
+    "15 more days on INV-1395 is within policy; the extension waits for approval."
+  ],
+  "messages": [
+    {
+      "to": "sender",
+      "language": "hinglish",
+      "text": "Namaste Khandelwal Stores ji,\nAapne INV-1395 par 15 din ki extension maangi hai. Yeh request abhi owner ki approval ke liye pending hai. Approval milte hi hum aapko confirm kar denge.\nAapke samay aur samajh ke liye dhanyavaad.",
+      "guard": {
+        "model": "Qwen/Qwen3Guard-Gen-4B",
+        "verdict": "pass",
+        "reasons": [],
+        "flags": [],
+        "safety": "Safe",
+        "policy": "config/rules.toml + config/lexicon.toml [guard]",
+        "sha": "9df70b20860411f57078d90ab84aaa64d4ee8bdb8561eaaa88d05fafc4fb5819"
+      },
+      "status": "ready",
+      "attempts": 1,
+      "writer": "claude"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "AP-1e0b4e3c1d96",
+      "action": "credit_extension",
+      "amount": 38650.0,
+      "customer": "C029",
+      "invoice": "INV-1395",
+      "days": 15,
+      "source": "data/inbound/in-015-text-hinglish.txt",
+      "reason": "extension_ok",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null
+    }
+  ],
+  "id": "in-015",
+  "shows": [
+    "credit_request",
+    "approval"
+  ],
+  "reasons_by_lang": {
+    "en": [
+      "Invoice INV-1395 belongs to this customer.",
+      "\"Khandelwal Stores\" reads as \"Khandelwal Stores\" (name similarity 1.00).",
+      "SIE reranker puts this customer at the top of the shortlist (relative score 1.00).",
+      "Matched to Khandelwal Stores with confidence 1.00.",
+      "History: 2 of 5 past bills paid on time; oldest open bill 22 days overdue; owes ₹38,650 of a ₹1,50,000 limit.",
+      "Late bills were paid 4 days late on average.",
+      "15 more days on INV-1395 is within policy; the extension waits for approval."
+    ],
+    "hi": [
+      "बिल INV-1395 इसी ग्राहक का है।",
+      "\"Khandelwal Stores\" को \"Khandelwal Stores\" पढ़ा गया (नाम मिलान 1.00)।",
+      "SIE रीरैंकर भी इसी ग्राहक को सबसे ऊपर रखता है (सापेक्ष स्कोर 1.00)।",
+      "Khandelwal Stores से मिलान, भरोसा 1.00।",
+      "इतिहास: पिछले 5 में से 2 बिल समय पर; सबसे पुराना खुला बिल 22 दिन से बकाया; ₹1,50,000 की सीमा में से ₹38,650 बाक़ी।",
+      "देर वाले बिल औसतन 4 दिन देर से चुकाए गए।",
+      "INV-1395 पर 15 दिन और नीति के अंदर है; मोहलत मंज़ूरी के लिए रुकी है।"
+    ]
+  },
+  "inbound_text": "Bhaiya bill 1395 ke liye 15 din aur de do please, is mahine market slow hai. Khandelwal ji"
+}
