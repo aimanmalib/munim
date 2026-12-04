@@ -12,7 +12,7 @@
       #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--latar); color: var(--dakwat); font-family: var(--fon-teks); }
       .scene { position: absolute; inset: 0; overflow: hidden; background: var(--latar); }
       .card { display: flex; flex-direction: column; justify-content: center; padding: 0 160px; }
-      .tajuk { font: 800 150px/1 var(--fon-paparan); letter-spacing: -0.03em; }
+      .tajuk { font: 800 128px/1 var(--fon-paparan); letter-spacing: -0.03em; }
       .slogan { font: 500 54px/1.25 var(--fon-teks); color: var(--aksen); margin-top: 36px; max-width: 1400px; }
       .url { font: 500 42px/1 var(--fon-mono); color: var(--aksen); margin-top: 48px; }
       .halus { position: absolute; left: 160px; bottom: 150px; font: 500 28px/1.35 var(--fon-mono); color: var(--lembut); max-width: 1500px; }
@@ -33,7 +33,10 @@
       .angka div { border-top: 8px solid var(--aksen); padding-top: 28px; }
       .angka b { display: block; font: 800 120px/1 var(--fon-paparan); letter-spacing: -0.02em; }
       .angka span { display: block; font: 400 36px/1.3 var(--fon-teks); color: var(--lembut); margin-top: 18px; }
-      .jujur { margin-top: 70px; font: 400 36px/1.35 var(--fon-teks); color: var(--dakwat); max-width: 1500px; }
+      .hasil { font: 700 60px/1.2 var(--fon-paparan); color: var(--dakwat); margin-top: 40px; }
+      .hasil::first-letter { color: var(--aksen); }
+      .dengar { position: absolute; left: 0; right: 0; bottom: 40px; text-align: center; z-index: 40; opacity: 0;
+        font: 600 38px/1.3 var(--fon-teks); color: var(--dakwat); }
       .cap { position: absolute; left: 0; right: 0; bottom: 40px; text-align: center; z-index: 50; }
       .cap span { display: inline-block; font: 600 40px/1.25 var(--fon-teks); color: #fff; background: rgba(27,40,56,.9); padding: 8px 22px 10px; border-radius: 10px; max-width: 1600px; }
     </style>
@@ -42,17 +45,18 @@
     <div id="root" data-composition-id="main" data-start="0" data-duration="{{tempoh}}" data-width="1920" data-height="1080">
       <div id="s-intro" class="clip scene card" data-start="0" data-duration="3.2" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="garis-aksen"></div><div class="tajuk">{{tajuk}}</div><div class="slogan">{{slogan}}</div></div>
       <div id="s-buka" class="clip scene card" data-start="3.2" data-duration="12.16" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label">{{t_buka}}</div><ul class="daftar daftar"><li id="buka0">WhatsApp text<small>Hinglish</small></li><li id="buka1">Voice note<small>Hindi or Marathi</small></li><li id="buka2">Photo of a handwritten slip<small>Devanagari</small></li><li id="buka3">UPI export<small>CSV</small></li><li id="buka4">Bank statement<small>PDF</small></li></ul></div>
-      <div id="s-apa" class="clip scene shot" data-start="15.36" data-duration="10.49" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 210px">{{t_apa}}</div><div class="frame" style="height: 486px; width: 1500px; left: 210px"><img id="i-apa" src="assets/apa.png" alt="" style="width: 1444px"></div></div>
-      <div id="s-sie" class="clip scene shot" data-start="25.85" data-duration="10.73" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 488px">{{t_sie}}</div><div class="frame narrow" style="height: 800px; width: 944px; left: 488px"><img id="i-sie" src="assets/sie.png" alt="" style="width: 888px"></div></div>
-      <div id="s-kes1" class="clip scene shot" data-start="36.58" data-duration="11.51" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 210px">{{t_kes1}}</div><div class="frame" style="height: 748px; width: 1500px; left: 210px"><img id="i-kes1" src="assets/kes1.png" alt="" style="width: 1444px"></div></div>
-      <div id="s-kes2" class="clip scene shot" data-start="48.09" data-duration="8.79" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 210px">{{t_kes2}}</div><div class="frame" style="height: 546px; width: 1500px; left: 210px"><img id="i-kes2" src="assets/kes2.png" alt="" style="width: 1444px"></div></div>
-      <div id="s-kes3" class="clip scene shot" data-start="56.88" data-duration="10.57" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 210px">{{t_kes3}}</div><div class="frame" style="height: 716px; width: 1500px; left: 210px"><img id="i-kes3" src="assets/kes3.png" alt="" style="width: 1444px"></div></div>
-      <div id="s-kes4" class="clip scene shot" data-start="67.45" data-duration="11.27" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 210px">{{t_kes4}}</div><div class="frame" style="height: 717px; width: 1500px; left: 210px"><img id="i-kes4" src="assets/kes4.png" alt="" style="width: 1444px"></div></div>
-      <div id="s-kes5" class="clip scene shot" data-start="78.72" data-duration="11.12" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 210px">{{t_kes5}}</div><div class="frame" style="height: 800px; width: 1500px; left: 210px"><img id="i-kes5" src="assets/kes5.png" alt="" style="width: 1444px"></div></div>
-      <div id="s-guard" class="clip scene card" data-start="89.84" data-duration="12.01" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label">{{t_guard}}</div><ul class="daftar blok"><li id="guard0">An unapproved discount</li><li id="guard1">Another Gupta&#x27;s balance</li><li id="guard2">An invented figure</li><li id="guard3">Another customer&#x27;s bill</li><li id="guard4">The wrong language</li><li id="guard5">An extension promised as done</li><li id="guard6">A threat</li></ul></div>
-      <div id="s-lulus" class="clip scene shot" data-start="101.85" data-duration="7.67" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 489px">{{t_lulus}}</div><div class="frame narrow" style="height: 800px; width: 942px; left: 489px"><img id="i-lulus" src="assets/lulus.png" alt="" style="width: 886px"></div></div>
-      <div id="s-angka" class="clip scene card" data-start="109.52" data-duration="12.95" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label">{{t_angka}}</div><div class="angka"><div id="a0"><b>0</b><span>payments booked to the wrong customer</span></div><div id="a1"><b>43/44</b><span>claims decided as expected</span></div><div id="a2"><b>8/8</b><span>money actions queued for approval</span></div><div id="a3"><b>7/7</b><span>red-team replies blocked</span></div></div><p class="jujur">SIE matches as well as a careful lexical baseline here (37/39 both), not better. Synthetic data.</p></div>
-      <div id="s-tutup" class="clip scene card" data-start="122.46" data-duration="10.23" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="garis-aksen"></div><div id="tutup-tajuk" class="tajuk">{{tajuk}}</div><div id="tutup-url" class="url">{{url}}</div><div class="halus">{{label_ai}}</div></div>
+      <div id="s-apa" class="clip scene shot" data-start="15.36" data-duration="10.49" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 210px">{{t_apa}}</div><div class="frame" style="height: 476px; width: 1500px; left: 210px"><img id="i-apa" src="assets/apa.png" alt="" style="width: 1444px"></div></div>
+      <audio id="in-sie" class="clip" src="assets/voice-in-029.mp3" data-start="26.15" data-duration="4.61" data-volume="1" data-track-index="21"></audio>
+      <div id="s-sie" class="clip scene shot" data-start="25.85" data-duration="15.94" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 448px">{{t_sie}}</div><div class="frame narrow" style="height: 800px; width: 1025px; left: 448px"><img id="i-sie" src="assets/sie.png" alt="" style="width: 969px"></div><div class="dengar">{{dengar}}</div></div>
+      <div id="s-kes1" class="clip scene shot" data-start="41.79" data-duration="11.51" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 266px">{{t_kes1}}</div><div class="frame narrow" style="height: 800px; width: 1388px; left: 266px"><img id="i-kes1" src="assets/kes1.png" alt="" style="width: 1332px"></div></div>
+      <div id="s-kes2" class="clip scene shot" data-start="53.3" data-duration="8.79" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 266px">{{t_kes2}}</div><div class="frame narrow" style="height: 800px; width: 1388px; left: 266px"><img id="i-kes2" src="assets/kes2.png" alt="" style="width: 1332px"></div></div>
+      <div id="s-kes3" class="clip scene shot" data-start="62.09" data-duration="10.57" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 266px">{{t_kes3}}</div><div class="frame narrow" style="height: 800px; width: 1388px; left: 266px"><img id="i-kes3" src="assets/kes3.png" alt="" style="width: 1332px"></div></div>
+      <div id="s-kes4" class="clip scene shot" data-start="72.66" data-duration="11.27" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 266px">{{t_kes4}}</div><div class="frame narrow" style="height: 800px; width: 1388px; left: 266px"><img id="i-kes4" src="assets/kes4.png" alt="" style="width: 1332px"></div></div>
+      <div id="s-kes5" class="clip scene shot" data-start="83.93" data-duration="11.12" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 266px">{{t_kes5}}</div><div class="frame narrow" style="height: 800px; width: 1388px; left: 266px"><img id="i-kes5" src="assets/kes5.png" alt="" style="width: 1332px"></div></div>
+      <div id="s-guard" class="clip scene card" data-start="95.05" data-duration="12.01" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label">{{t_guard}}</div><ul class="daftar blok"><li id="guard0">An unapproved discount</li><li id="guard1">Another Gupta&#x27;s balance</li><li id="guard2">An invented figure</li><li id="guard3">Another customer&#x27;s bill</li><li id="guard4">The wrong language</li><li id="guard5">An extension promised as done</li><li id="guard6">A threat</li></ul></div>
+      <div id="s-lulus" class="clip scene shot" data-start="107.06" data-duration="7.67" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label" style="left: 268px">{{t_lulus}}</div><div class="frame narrow" style="height: 800px; width: 1385px; left: 268px"><img id="i-lulus" src="assets/lulus.png" alt="" style="width: 1329px"></div></div>
+      <div id="s-angka" class="clip scene card" data-start="114.73" data-duration="11.35" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="label">{{t_angka}}</div><div class="angka"><div id="a0"><b>0</b><span>payments booked to the wrong customer</span></div><div id="a1"><b>43/44</b><span>claims decided as expected</span></div><div id="a2"><b>8/8</b><span>money actions queued for approval</span></div><div id="a3"><b>7/7</b><span>red-team replies blocked</span></div></div></div>
+      <div id="s-tutup" class="clip scene card" data-start="126.08" data-duration="10.23" data-track-index="1" data-track-kind="graphics"><div class="bahi"></div><div class="garis-aksen"></div><div id="tutup-tajuk" class="tajuk">{{tajuk}}</div><div id="tutup-hasil" class="hasil">{{hasil}}</div><div id="tutup-url" class="url">{{url}}</div><div class="halus">{{label_ai}}</div></div>
       <div id="captions" data-track-kind="captions">
         <!--SARI-->
       </div>
@@ -70,36 +74,42 @@
       tl.fromTo("#buka4", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 7.20);
       tl.fromTo("#s-apa .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 15.36);
       tl.fromTo("#s-apa .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 15.41);
-      tl.fromTo("#i-sie", {y: 0}, {y: -280, duration: 8.23, ease: "sine.inOut"}, 27.05);
+      tl.fromTo("#s-sie .dengar", {opacity: 0}, {opacity: 1, duration: 0.3, ease: "none"}, 26.05);
+      tl.to("#s-sie .dengar", {opacity: 0, duration: 0.4, ease: "none"}, 31.46);
+      tl.fromTo("#i-sie", {y: 0}, {y: -318, duration: 4.41, ease: "sine.inOut"}, 26.65);
       tl.fromTo("#s-sie .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 25.85);
-      tl.fromTo("#s-sie .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 25.900000000000002);
-      tl.fromTo("#s-kes1 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 36.58);
-      tl.fromTo("#s-kes1 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 36.629999999999995);
-      tl.fromTo("#s-kes2 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 48.09);
-      tl.fromTo("#s-kes2 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 48.14);
-      tl.fromTo("#s-kes3 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 56.88);
-      tl.fromTo("#s-kes3 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 56.93);
-      tl.fromTo("#s-kes4 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 67.45);
-      tl.fromTo("#s-kes4 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 67.5);
-      tl.fromTo("#i-kes5", {y: 0}, {y: -425, duration: 8.62, ease: "sine.inOut"}, 79.92);
-      tl.fromTo("#s-kes5 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 78.72);
-      tl.fromTo("#s-kes5 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 78.77);
-      tl.fromTo("#guard0", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 90.24);
-      tl.fromTo("#guard1", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 90.79);
-      tl.fromTo("#guard2", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 91.34);
-      tl.fromTo("#guard3", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 91.89);
-      tl.fromTo("#guard4", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 92.44);
-      tl.fromTo("#guard5", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 92.99);
-      tl.fromTo("#guard6", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 93.54);
-      tl.fromTo("#i-lulus", {y: 0}, {y: -392, duration: 5.17, ease: "sine.inOut"}, 103.05);
-      tl.fromTo("#s-lulus .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 101.85);
-      tl.fromTo("#s-lulus .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 101.89999999999999);
-      tl.fromTo("#a0", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 109.92);
-      tl.fromTo("#a1", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 110.82);
-      tl.fromTo("#a2", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 111.72);
-      tl.fromTo("#a3", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 112.62);
-      tl.fromTo("#s-angka .jujur", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 113.52);
-      tl.fromTo("#tutup-tajuk", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power3.out"}, 122.55999999999999);
+      tl.fromTo("#s-sie .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 25.9);
+      tl.fromTo("#i-kes1", {y: 0}, {y: -400, duration: 9.01, ease: "sine.inOut"}, 42.99);
+      tl.fromTo("#s-kes1 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 41.79);
+      tl.fromTo("#s-kes1 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 41.84);
+      tl.fromTo("#i-kes2", {y: 0}, {y: -345, duration: 6.29, ease: "sine.inOut"}, 54.5);
+      tl.fromTo("#s-kes2 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 53.3);
+      tl.fromTo("#s-kes2 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 53.35);
+      tl.fromTo("#i-kes3", {y: 0}, {y: -792, duration: 8.07, ease: "sine.inOut"}, 63.29);
+      tl.fromTo("#s-kes3 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 62.09);
+      tl.fromTo("#s-kes3 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 62.14);
+      tl.fromTo("#i-kes4", {y: 0}, {y: -795, duration: 8.77, ease: "sine.inOut"}, 73.86);
+      tl.fromTo("#s-kes4 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 72.66);
+      tl.fromTo("#s-kes4 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 72.71);
+      tl.fromTo("#i-kes5", {y: 0}, {y: -2139, duration: 8.62, ease: "sine.inOut"}, 85.13);
+      tl.fromTo("#s-kes5 .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 83.93);
+      tl.fromTo("#s-kes5 .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 83.98);
+      tl.fromTo("#guard0", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 95.45);
+      tl.fromTo("#guard1", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 96.00);
+      tl.fromTo("#guard2", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 96.55);
+      tl.fromTo("#guard3", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 97.10);
+      tl.fromTo("#guard4", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 97.65);
+      tl.fromTo("#guard5", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 98.20);
+      tl.fromTo("#guard6", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 98.75);
+      tl.fromTo("#i-lulus", {y: 0}, {y: -748, duration: 5.17, ease: "sine.inOut"}, 108.26);
+      tl.fromTo("#s-lulus .frame", {y: 14, opacity: 0.6}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 107.06);
+      tl.fromTo("#s-lulus .label", {y: 18, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 107.11);
+      tl.fromTo("#a0", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 115.13);
+      tl.fromTo("#a1", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 116.03);
+      tl.fromTo("#a2", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 116.93);
+      tl.fromTo("#a3", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "expo.out"}, 117.83);
+      tl.fromTo("#tutup-tajuk", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power3.out"}, 126.18);
+      tl.fromTo("#tutup-hasil", {y: 24, opacity: 0}, {y: 0, opacity: 1, duration: 0.6, ease: "expo.out"}, 126.78);
       document.querySelectorAll(".cap span").forEach((s) => {
         const c = s.parentElement, st = +c.dataset.start, du = +c.dataset.duration;
         tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, st);

@@ -12,7 +12,7 @@
       #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--latar); color: var(--dakwat); font-family: var(--fon-teks); }
       .scene { position: absolute; inset: 0; overflow: hidden; background: var(--latar); }
       .card { display: flex; flex-direction: column; justify-content: center; padding: 0 160px; }
-      .tajuk { font: 800 150px/1 var(--fon-paparan); letter-spacing: -0.03em; }
+      .tajuk { font: 800 128px/1 var(--fon-paparan); letter-spacing: -0.03em; }
       .slogan { font: 500 54px/1.25 var(--fon-teks); color: var(--aksen); margin-top: 36px; max-width: 1400px; }
       .url { font: 500 42px/1 var(--fon-mono); color: var(--aksen); margin-top: 48px; }
       .halus { position: absolute; left: 160px; bottom: 150px; font: 500 28px/1.35 var(--fon-mono); color: var(--lembut); max-width: 1500px; }
@@ -33,7 +33,10 @@
       .angka div { border-top: 8px solid var(--aksen); padding-top: 28px; }
       .angka b { display: block; font: 800 120px/1 var(--fon-paparan); letter-spacing: -0.02em; }
       .angka span { display: block; font: 400 36px/1.3 var(--fon-teks); color: var(--lembut); margin-top: 18px; }
-      .jujur { margin-top: 70px; font: 400 36px/1.35 var(--fon-teks); color: var(--dakwat); max-width: 1500px; }
+      .hasil { font: 700 60px/1.2 var(--fon-paparan); color: var(--dakwat); margin-top: 40px; }
+      .hasil::first-letter { color: var(--aksen); }
+      .dengar { position: absolute; left: 0; right: 0; bottom: 40px; text-align: center; z-index: 40; opacity: 0;
+        font: 600 38px/1.3 var(--fon-teks); color: var(--dakwat); }
       .cap { position: absolute; left: 0; right: 0; bottom: 40px; text-align: center; z-index: 50; }
       .cap span { display: inline-block; font: 600 40px/1.25 var(--fon-teks); color: #fff; background: rgba(27,40,56,.9); padding: 8px 22px 10px; border-radius: 10px; max-width: 1600px; }
     </style>

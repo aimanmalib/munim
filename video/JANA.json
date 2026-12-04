@@ -1,105 +1,105 @@
 {
-  "enjin": "pakej-juri",
-  "versi": "e30d642d4b43",
-  "masa": "2026-12-03T13:04:13Z",
-  "mp4": "video/demo.mp4",
-  "sha256_mp4": "19de6094ae5510381fe55d693460a9f8d1cd5f29e80e9aa0ea1db8585ebc06b8",
-  "bait_mp4": 20823915,
-  "ukur": {
-    "fail": "video/demo.mp4",
-    "tempoh_video": 132.7,
-    "tempoh_audio": 132.693,
-    "lufs": -16.5,
-    "puncak_dbtp": -3.2,
-    "lebar": 1920,
-    "tinggi": 1080,
-    "semak": {
-      "V3": true,
-      "V4": true,
-      "V5": true
-    },
-    "lulus": true
+ "enjin": "pakej-juri",
+ "versi": "e30d642d4b43",
+ "masa": "2026-12-04T21:31:48Z",
+ "mp4": "video/demo.mp4",
+ "sha256_mp4": "9a460775a6e911102d295457954ff3157a605e13ada311016aeec7c30e3ffca4",
+ "bait_mp4": 23244585,
+ "ukur": {
+  "fail": "video/demo.mp4",
+  "tempoh_video": 136.333,
+  "tempoh_audio": 136.32,
+  "lufs": -16.5,
+  "puncak_dbtp": -3.2,
+  "lebar": 1920,
+  "tinggi": 1080,
+  "semak": {
+   "V3": true,
+   "V4": true,
+   "V5": true
   },
-  "sebelum": {
-    "lufs": -14.3,
-    "puncak_dbtp": -1.2
+  "lulus": true
+ },
+ "sebelum": {
+  "lufs": -14.5,
+  "puncak_dbtp": -1.1
+ },
+ "suara": {
+  "penjana": "vp",
+  "id": "Ote1SdIQw1HEueVQdGnX",
+  "model": "eleven_v3",
+  "bahasa": "en",
+  "baris": [
+   {
+    "id": "buka",
+    "sha256": "40d390c7199d4dcaca69809f3d5a9e5526d32f79c2dff6a6f185c34a1167cd95"
+   },
+   {
+    "id": "apa",
+    "sha256": "525fce160f24d2a4e6abc4e3bf579fa657e2f4bb8f9437f95aaeb9fc2b318c3f"
+   },
+   {
+    "id": "sie",
+    "sha256": "e0c31c3c8071106751a8d50cb921dc896c625cc606a1cebe0bbfef0f7e39ea2c"
+   },
+   {
+    "id": "kes1",
+    "sha256": "2f1d165d6d5583e6d32bd86ecda265e5c617ecba1cbbab00362f3903c8efb4f8"
+   },
+   {
+    "id": "kes2",
+    "sha256": "dfb2e10fbcf2542e9783e120fcb91c4220660be44db5dcc12acca60073a82183"
+   },
+   {
+    "id": "kes3",
+    "sha256": "1d0e39d73c69064c706b91038dbed8fa87926aa056b627e9108d34c56b68ddb9"
+   },
+   {
+    "id": "kes4",
+    "sha256": "be28419aa6d64a5331086c3da2ec88dcfe9cebf6fdda1c6cce883f90cf888176"
+   },
+   {
+    "id": "kes5",
+    "sha256": "20146dc79b8424c2216ebd81c056b062aa3298b53d922873ee33cb88b7bdeaa6"
+   },
+   {
+    "id": "guard",
+    "sha256": "ae840dd9a215e2fea210625709add97f9edf04d728a21d2c9ee468324babd699"
+   },
+   {
+    "id": "lulus",
+    "sha256": "55e4c37db53a167f93c287a4a099fd709dedb175079d4b49b45c7885de5a56f1"
+   },
+   {
+    "id": "angka",
+    "sha256": "46ebb5f6fcdb92ff9fb661ca9fa69aad7d2d69c482316b204a6551e2e37d7547"
+   },
+   {
+    "id": "tutup",
+    "sha256": "d04d746f9b9f40f1a6df5293ac71bb0d05369e9aed84015b0f386c13824ca993"
+   }
+  ]
+ },
+ "hyperframes": "0.9.52",
+ "filem": {
+  "fail": "video/filem.json",
+  "sha256": "baa340db12d7efa72eb6a1bb586e75978180c5ecff2f1438618ec8ab04717f6c"
+ },
+ "tema": {
+  "fail": [
+   "site/desk.css",
+   "deck/tema.css"
+  ],
+  "token": {
+   "latar": "--paper",
+   "dakwat": "--ink",
+   "aksen": "--accent",
+   "lembut": "--ink-soft",
+   "garis": "--rule",
+   "fon_teks": "--font-sans",
+   "fon_paparan": "--font-display",
+   "fon_mono": "--mono"
   },
-  "suara": {
-    "penjana": "vp",
-    "id": "Ote1SdIQw1HEueVQdGnX",
-    "model": "eleven_v3",
-    "bahasa": "en",
-    "baris": [
-      {
-        "id": "buka",
-        "sha256": "40d390c7199d4dcaca69809f3d5a9e5526d32f79c2dff6a6f185c34a1167cd95"
-      },
-      {
-        "id": "apa",
-        "sha256": "525fce160f24d2a4e6abc4e3bf579fa657e2f4bb8f9437f95aaeb9fc2b318c3f"
-      },
-      {
-        "id": "sie",
-        "sha256": "e0c31c3c8071106751a8d50cb921dc896c625cc606a1cebe0bbfef0f7e39ea2c"
-      },
-      {
-        "id": "kes1",
-        "sha256": "2f1d165d6d5583e6d32bd86ecda265e5c617ecba1cbbab00362f3903c8efb4f8"
-      },
-      {
-        "id": "kes2",
-        "sha256": "dfb2e10fbcf2542e9783e120fcb91c4220660be44db5dcc12acca60073a82183"
-      },
-      {
-        "id": "kes3",
-        "sha256": "1d0e39d73c69064c706b91038dbed8fa87926aa056b627e9108d34c56b68ddb9"
-      },
-      {
-        "id": "kes4",
-        "sha256": "be28419aa6d64a5331086c3da2ec88dcfe9cebf6fdda1c6cce883f90cf888176"
-      },
-      {
-        "id": "kes5",
-        "sha256": "20146dc79b8424c2216ebd81c056b062aa3298b53d922873ee33cb88b7bdeaa6"
-      },
-      {
-        "id": "guard",
-        "sha256": "ae840dd9a215e2fea210625709add97f9edf04d728a21d2c9ee468324babd699"
-      },
-      {
-        "id": "lulus",
-        "sha256": "55e4c37db53a167f93c287a4a099fd709dedb175079d4b49b45c7885de5a56f1"
-      },
-      {
-        "id": "angka",
-        "sha256": "eafd1debaadf9a813e6c6b7e4d32fda9cda1508b22af61cfee6b05cd88dcf043"
-      },
-      {
-        "id": "tutup",
-        "sha256": "d04d746f9b9f40f1a6df5293ac71bb0d05369e9aed84015b0f386c13824ca993"
-      }
-    ]
-  },
-  "hyperframes": "0.9.52",
-  "filem": {
-    "fail": "video/filem.json",
-    "sha256": "702d76ca74532a78a52592492573d86f591641723b581ebacb70b47159b15b9c"
-  },
-  "tema": {
-    "fail": [
-      "site/desk.css",
-      "deck/tema.css"
-    ],
-    "token": {
-      "latar": "--paper",
-      "dakwat": "--ink",
-      "aksen": "--accent",
-      "lembut": "--ink-soft",
-      "garis": "--rule",
-      "fon_teks": "--font-sans",
-      "fon_paparan": "--font-display",
-      "fon_mono": "--mono"
-    },
-    "fon_dibuang": []
-  }
+  "fon_dibuang": []
+ }
 }

@@ -57,3 +57,17 @@ def test_deck_video_and_form_numbers_are_in_evidence():
 
 def test_number_check_catches_a_fake_figure():
     assert _missing("blocked 6/7 replies") == ["6/7"]
+
+
+def test_video_v2_plays_the_voice_note_and_closes_on_the_measured_zero():
+    """v2: the original Hindi voice note is heard (with its transcript on screen), the film closes on '0 payments booked to the
+    wrong customer', and the self-graded 'not better' line is gone from the narration and the cards."""
+    skrip = json.loads((ROOT / "video" / "skrip.json").read_text(encoding="utf-8"))
+    tmpl = (ROOT / "video" / "index.tmpl").read_text(encoding="utf-8")
+    filem = json.loads((ROOT / "video" / "filem.json").read_text(encoding="utf-8"))
+    spoken = " ".join(b["sari"] + " " + b.get("baca", "") for b in skrip["baris"])
+    assert "not better" not in spoken and "not better" not in tmpl
+    clip = re.search(r'<audio id="in-[a-z0-9]+" class="clip" src="(assets/[^"]+\.mp3)"', tmpl)
+    assert clip and (ROOT / "video" / clip.group(1)).is_file()
+    assert "{{dengar}}" in tmpl and "1296" in filem["teks"]["dengar"]
+    assert "{{hasil}}" in tmpl and filem["teks"]["hasil"].startswith("0 payments booked to the wrong customer")

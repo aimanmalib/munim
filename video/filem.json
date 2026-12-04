@@ -1,6 +1,6 @@
 {
  "_nota": "Film values editable without code changes: length, start time of each voice line (s), caption limits, {{key}} template text. Written by video/susun.py; then rebuild index.html with the video kit's `bina` step.",
- "tempoh": 132.7,
+ "tempoh": 136.31,
  "sari": {
   "maks_perkataan": 7,
   "tanpa": [
@@ -18,47 +18,49 @@
   },
   {
    "id": "sie",
-   "mula": 26.15
+   "mula": 31.36
   },
   {
    "id": "kes1",
-   "mula": 36.88
+   "mula": 42.09
   },
   {
    "id": "kes2",
-   "mula": 48.39
+   "mula": 53.6
   },
   {
    "id": "kes3",
-   "mula": 57.18
+   "mula": 62.39
   },
   {
    "id": "kes4",
-   "mula": 67.75
+   "mula": 72.96
   },
   {
    "id": "kes5",
-   "mula": 79.02
+   "mula": 84.23
   },
   {
    "id": "guard",
-   "mula": 90.14
+   "mula": 95.35
   },
   {
    "id": "lulus",
-   "mula": 102.15
+   "mula": 107.36
   },
   {
    "id": "angka",
-   "mula": 109.82
+   "mula": 115.03
   },
   {
    "id": "tutup",
-   "mula": 122.76
+   "mula": 126.38
   }
  ],
  "teks": {
-  "tajuk": "Munim",
+  "tajuk": "Munim Payments Desk",
+  "hasil": "0 payments booked to the wrong customer",
+  "dengar": "Playing the voice note as sent (synthetic). In English: “I’ll pay bill 1296 after 30 days.”",
   "slogan": "Who paid what, read from WhatsApp, voice notes and slips. Money waits for the owner.",
   "url": "github.com/aimanmalib/munim",
   "label_ai": "Voice: AI clone of the author's own voice. Synthetic demo data. Built with Claude Code; the agent uses SIE + Claude.",

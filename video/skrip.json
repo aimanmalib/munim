@@ -50,8 +50,8 @@
   },
   {
    "id": "angka",
-   "sari": "On the frozen test set: no payment booked to the wrong customer, and 43 of 44 claims decided as expected. Honestly, SIE matches as well as a careful lexical baseline here, not better.",
-   "baca": "On the frozen test set: no payment booked to the wrong customer, and forty three of forty four claims decided as expected. Honestly, S I E matches as well as a careful lexical baseline here, not better."
+   "sari": "On the frozen test set: no payment booked to the wrong customer, and 43 of 44 claims decided as expected. Every action that moves money waited for the owner.",
+   "baca": "On the frozen test set: no payment booked to the wrong customer, and forty three of forty four claims decided as expected. Every action that moves money waited for the owner."
   },
   {
    "id": "tutup",
