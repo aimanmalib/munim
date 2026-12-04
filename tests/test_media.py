@@ -71,3 +71,16 @@ def test_video_v2_plays_the_voice_note_and_closes_on_the_measured_zero():
     assert clip and (ROOT / "video" / clip.group(1)).is_file()
     assert "{{dengar}}" in tmpl and "1296" in filem["teks"]["dengar"]
     assert "{{hasil}}" in tmpl and filem["teks"]["hasil"].startswith("0 payments booked to the wrong customer")
+
+
+def test_voice_note_label_is_gone_before_the_narration_caption():
+    """JB6: the 'Playing the voice note as sent' label faded out at 31.46-31.86 s while the scene's narration and first caption
+    began at 31.31-31.36 s, so the two texts overlapped. The label must be fully gone before the scene's voice line starts."""
+    tmpl = (ROOT / "video" / "index.tmpl").read_text(encoding="utf-8")
+    filem = json.loads((ROOT / "video" / "filem.json").read_text(encoding="utf-8"))
+    starts = {s["id"]: s["mula"] for s in filem["suara"]}
+    fades = re.findall(r'tl\.to\("#s-([a-z0-9]+) \.dengar", \{opacity: 0, duration: ([0-9.]+)[^}]*\}, ([0-9.]+)\);', tmpl)
+    assert fades
+    for sid, length, at in fades:
+        # captions lead the voice by up to 0.05 s (kit alignment), so leave a margin before the voice start
+        assert float(at) + float(length) <= starts[sid] - 0.1, (sid, at, length, starts[sid])

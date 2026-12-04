@@ -1,6 +1,6 @@
 [
  {
-  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nMunim\n\nReads the payment proof a small Indian distributor gets every evening, matches it to the right shop and bill, decides by the credit rules, and replies in the sender's language. Money waits for the owner.\n\nhttps://github.com/aimanmalib/munim\n\nAiman Malib (Malaysia). Solo.",
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nMunim Payments Desk\n\nReads the payment proof a small Indian distributor gets every evening, matches it to the right shop and bill, decides by the credit rules, and replies in the sender's language. Money waits for the owner.\n\nhttps://github.com/aimanmalib/munim\n\nAiman Malib (Malaysia). Solo.",
   "links": [
    {
     "href": "https://github.com/aimanmalib/munim",
@@ -16,11 +16,11 @@
   "links": []
  },
  {
-  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nAgentic workflow\nWhat Munim does\nReads each item with SIE into a typed record: amount, date, bill number.\nMatches the sender to a ledger customer with a confidence score; not sure means it asks.\nDecides accept, partial, hold or ask from the distributor's rules and the customer's history, with written reasons.\nDrafts a reply in the sender's language; a guard model and a policy check must pass it; money actions wait for approval.\nThe approval desk: a handwritten Hindi slip matched, and a 'Gupta ji' text where Munim asks",
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nAgentic workflow\nWhat Munim does\nTurns each item into a typed record (amount, date, bill number) after SIE has transcribed the voice note, read the slip or parsed the statement.\nMatches the sender to a ledger customer with a confidence score; not sure means it asks.\nDecides accept, partial, hold or ask from the distributor's rules and the customer's history, with written reasons.\nDrafts a reply in the sender's language; a guard model and a policy check must pass it; money actions wait for approval.\nThe approval desk: a handwritten Hindi slip matched, and a 'Gupta ji' text where Munim asks",
   "links": []
  },
  {
-  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nUse SIE meaningfully\nSIE does the reading\nTranscribe: whisper-large-v3-turbo for Hindi and Marathi voice notes.\nOCR: LightOnOCR-2-1B for handwritten slips; docling for bank statement PDFs.\nExtract: gliner2-large-v1 finds the payer; Encode + Score: bge-m3 and Qwen3-Reranker-4B rank customers.\nGuard: Qwen3Guard-Gen-4B checks every outgoing message.",
+  "text": "Infer-a-thon with Superlinked (Geek Room) · Track 1: Agentic Businesses in India\nUse SIE meaningfully\nSIE does the reading\nTranscribe: whisper-large-v3-turbo for Hindi and Marathi voice notes.\nOCR: LightOnOCR-2-1B for handwritten slips; docling for bank statement PDFs.\nExtract: gliner2-large-v1 proposes the payer name as one more hint; Encode + Score: bge-m3 and Qwen3-Reranker-4B rank customers.\nGuard: Qwen3Guard-Gen-4B checks every outgoing message.",
   "links": []
  },
  {

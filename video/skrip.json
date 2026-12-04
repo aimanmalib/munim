@@ -11,8 +11,8 @@
   },
   {
    "id": "sie",
-   "sari": "SIE does the reading: Whisper for voice notes, OCR for handwritten slips, extraction into typed records, and a reranker to find the customer.",
-   "baca": "S I E does the reading: Whisper for voice notes, O C R for handwritten slips, extraction into typed records, and a reranker to find the customer."
+   "sari": "SIE does the reading: Whisper for voice notes, OCR for handwritten slips, docling for bank statements, and a reranker to find the customer.",
+   "baca": "S I E does the reading: Whisper for voice notes, O C R for handwritten slips, doc-ling for bank statements, and a reranker to find the customer."
   },
   {
    "id": "kes1",

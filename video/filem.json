@@ -1,6 +1,6 @@
 {
  "_nota": "Film values editable without code changes: length, start time of each voice line (s), caption limits, {{key}} template text. Written by video/susun.py; then rebuild index.html with the video kit's `bina` step.",
- "tempoh": 136.31,
+ "tempoh": 136.47,
  "sari": {
   "maks_perkataan": 7,
   "tanpa": [
@@ -22,39 +22,39 @@
   },
   {
    "id": "kes1",
-   "mula": 42.09
+   "mula": 42.25
   },
   {
    "id": "kes2",
-   "mula": 53.6
+   "mula": 53.75
   },
   {
    "id": "kes3",
-   "mula": 62.39
+   "mula": 62.55
   },
   {
    "id": "kes4",
-   "mula": 72.96
+   "mula": 73.12
   },
   {
    "id": "kes5",
-   "mula": 84.23
+   "mula": 84.39
   },
   {
    "id": "guard",
-   "mula": 95.35
+   "mula": 95.51
   },
   {
    "id": "lulus",
-   "mula": 107.36
+   "mula": 107.51
   },
   {
    "id": "angka",
-   "mula": 115.03
+   "mula": 115.18
   },
   {
    "id": "tutup",
-   "mula": 126.38
+   "mula": 126.54
   }
  ],
  "teks": {

@@ -120,7 +120,8 @@ def main() -> None:
                           f' data-duration="{pre - 0.6:.2f}" data-volume="1" data-track-index="21"></audio>')
             listen = '<div class="dengar">{{dengar}}</div>'
             tweens.append(tween(f"#s-{sid} .dengar", "{opacity: 0}", '{opacity: 1, duration: 0.3, ease: "none"}', st + 0.2))
-            tweens.append(f'tl.to("#s-{sid} .dengar", {{opacity: 0, duration: 0.4, ease: "none"}}, {st + pre + 0.4:.2f});')
+            # gone (st + pre) before the narration and its first caption start (st + pre + 0.3), so the two never overlap
+            tweens.append(f'tl.to("#s-{sid} .dengar", {{opacity: 0, duration: 0.3, ease: "none"}}, {st + pre - 0.3:.2f});')
         scenes.append(head.format(kind="shot") + f'<div class="label" style="left: {left}px">{{{{t_{sid}}}}}</div>'
                       f'<div class="frame{narrow}" style="{style}"><img id="i-{sid}" src="assets/{sid}.png" alt=""'
                       f' style="width: {shown_w}px"></div>{listen}</div>')
