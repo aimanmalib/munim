@@ -84,13 +84,34 @@ def format_table(res: dict) -> str:
     return "\n".join(lines)
 
 
+MESSAGE_FORMATS = ("text", "voice", "image")  # UPI and statement rows carry the payer as a column, not as text to read
+
+
+def payer_sources() -> dict:
+    """Where the payer name Munim used came from, for every claim read from a message (frozen eval split + demo cases)."""
+    counts = {"claims": 0, "sie": 0, "rule+sie": 0, "rule": 0, "none": 0}
+    files = [json.loads(ln)["file"] for ln in (config.ROOT / "data/eval/truth.jsonl").read_text().splitlines()
+             if json.loads(ln)["split"] == "eval"]
+    files += [json.loads(p.read_text(encoding="utf-8"))["source"] for p in sorted((config.ROOT / "docs/evidence/demo").glob("case-*.json"))]
+    for f in files:
+        doc = ingest.read(f)
+        if doc.format not in MESSAGE_FORMATS:
+            continue
+        for rec in extract(doc, use_sie=True):
+            counts["claims"] += 1
+            counts[rec.provenance.get("payer") or "none"] += 1
+    return counts
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out", default="docs/evidence/extract")
     a = ap.parse_args()
     results = {"sie": score(True), "rules": score(False)}
+    ps = payer_sources()
     doc = {"note": "Extraction accuracy on the synthetic corpus; SIE answers replayed from tests/fixtures/sie (recorded live).",
-           "models": {k: config.load()["sie"]["models"][k] for k in ("transcribe", "ocr", "document", "extract")}, "results": results}
+           "models": {k: config.load()["sie"]["models"][k] for k in ("transcribe", "ocr", "document", "extract")}, "results": results,
+           "payer_sources": ps}
     out = config.ROOT / a.out
     out.parent.mkdir(parents=True, exist_ok=True)
     out.with_suffix(".json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -98,17 +119,23 @@ def main() -> int:
           table(results), "",
           "By input format (frozen eval split, `sie` arm; a claim counts only when type, amount, bill and date are all right):", "",
           format_table(results["sie"]), "",
+          "Where the payer name came from (claims read from text, voice and slip messages; frozen eval split plus the demo",
+          "cases; the name used is the first hint, and `rule+sie` means GLiNER2 proposed the same name the rules found):", "",
+          f"- payer name taken from the SIE span: {ps['sie']} of {ps['claims']} claims",
+          f"- found by the rules and also proposed by SIE: {ps['rule+sie']} of {ps['claims']} claims",
+          f"- found by the rules only: {ps['rule']} of {ps['claims']} claims; no name at all: {ps['none']} of {ps['claims']} claims", "",
           "Reading the table honestly:", "",
           "- The normaliser's word lists (config/lexicon.toml) were written while looking at the generator's phrasing and the",
           "  dev split, so these numbers are an upper bound; real WhatsApp traffic will be messier.",
           "- The `sie` and `rules` arms agree on every field: money, invoice numbers and dates come from the normaliser either way.",
-          "  SIE's contribution here is upstream (Whisper transcripts, LightOnOCR slip text, docling statement tables) and the",
-          "  payer span; GLiNER2 returned a server error for some voice transcripts (recorded in the fixtures), which the rules",
-          "  absorb.",
+          "  SIE's contribution here is upstream (Whisper transcripts, LightOnOCR slip text, docling statement tables).",
+          "  GLiNER2's payer span is one more name hint; when the rules find no name it is the one used (counted above).",
+          "  GLiNER2 returned a server error for some voice transcripts (recorded in the fixtures), which the rules absorb.",
           "- Remaining misses are transcription artefacts: a Marathi invoice number spoken in words, two numbers run together,",
           "  and voice notes that carry no date (Munim falls back to the book's today).", ""]
     out.with_suffix(".md").write_text("\n".join(md), encoding="utf-8")
     print(table(results))
+    print(f"payer name taken from the SIE span: {ps['sie']} of {ps['claims']} claims")
     for split in ("dev", "eval"):
         print(split, "misses (sie):", ", ".join(results["sie"][split]["misses"]))
     return 0

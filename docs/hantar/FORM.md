@@ -16,7 +16,7 @@ language, while every money action waits for the owner.
 
 ## Description (about 150 words)
 Every evening a small distributor's munim works out who paid what: a Hinglish WhatsApp line, a Hindi or Marathi voice note, a
-photo of a handwritten slip, a UPI export, a bank statement PDF. Munim reads each item with SIE into typed records (amount, date,
+photo of a handwritten slip, a UPI export, a bank statement PDF. Munim reads each item (SIE transcribes voice notes and reads slip photos and statement PDFs) into typed records (amount, date,
 bill number), matches the sender to a ledger customer with a confidence score and asks when it is not sure (two shops called
 Gupta), decides accept, partial, hold or ask from the distributor's own credit rules and the customer's history with written
 reasons, and drafts a reply in the sender's language that an SIE guard model and a policy check must both pass. Credit extensions
@@ -26,7 +26,8 @@ decided as expected, 8/8 money actions queued for approval, 7/7 red-team replies
 ## How do you use SIE?
 SIE Serverless runs every reading step: Transcribe (`openai/whisper-large-v3-turbo`) for Hindi and Marathi voice notes, OCR
 (`lightonai/LightOnOCR-2-1B`) for handwritten slips, Document (`docling`) for bank statement PDFs, Extract
-(`fastino/gliner2-large-v1`) for the payer, Encode (`BAAI/bge-m3`) + Score (`Qwen/Qwen3-Reranker-4B`) to rank ledger customers,
+(`fastino/gliner2-large-v1`) proposing the payer span as one more name hint (on this data the rules read the same names: 0 of 28
+message claims took their payer from it), Encode (`BAAI/bge-m3`) + Score (`Qwen/Qwen3-Reranker-4B`) to rank ledger customers,
 and Guard (`Qwen/Qwen3Guard-Gen-4B`) on every outgoing message. SIE spend for the whole project: $0.0403 over 502 calls.
 Honest reading: on this synthetic set SIE matches as well as a careful lexical baseline (37/39 both), not better.
 

@@ -19,13 +19,20 @@ By input format (frozen eval split, `sie` arm; a claim counts only when type, am
 | upi_csv | 4 | 12/12 |
 | pdf | 3 | 9/9 |
 
+Where the payer name came from (claims read from text, voice and slip messages; frozen eval split plus the demo
+cases; the name used is the first hint, and `rule+sie` means GLiNER2 proposed the same name the rules found):
+
+- payer name taken from the SIE span: 0 of 28 claims
+- found by the rules and also proposed by SIE: 0 of 28 claims
+- found by the rules only: 27 of 28 claims; no name at all: 1 of 28 claims
+
 Reading the table honestly:
 
 - The normaliser's word lists (config/lexicon.toml) were written while looking at the generator's phrasing and the
   dev split, so these numbers are an upper bound; real WhatsApp traffic will be messier.
 - The `sie` and `rules` arms agree on every field: money, invoice numbers and dates come from the normaliser either way.
-  SIE's contribution here is upstream (Whisper transcripts, LightOnOCR slip text, docling statement tables) and the
-  payer span; GLiNER2 returned a server error for some voice transcripts (recorded in the fixtures), which the rules
-  absorb.
+  SIE's contribution here is upstream (Whisper transcripts, LightOnOCR slip text, docling statement tables).
+  GLiNER2's payer span is one more name hint; when the rules find no name it is the one used (counted above).
+  GLiNER2 returned a server error for some voice transcripts (recorded in the fixtures), which the rules absorb.
 - Remaining misses are transcription artefacts: a Marathi invoice number spoken in words, two numbers run together,
   and voice notes that carry no date (Munim falls back to the book's today).

@@ -19,7 +19,7 @@ class Record:
     phone: str | None = None
     utr: str | None = None
     raw: str = ""  # the text span the record was read from
-    provenance: dict[str, str] = field(default_factory=dict)  # field -> "sie" | "rule" | "row"
+    provenance: dict[str, str] = field(default_factory=dict)  # field -> "sie" | "rule" | "rule+sie" (payer) | "row"
 
     type = "record"
 

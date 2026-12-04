@@ -279,5 +279,12 @@
     }
    }
   }
+ },
+ "payer_sources": {
+  "claims": 28,
+  "sie": 0,
+  "rule+sie": 0,
+  "rule": 27,
+  "none": 1
  }
 }

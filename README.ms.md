@@ -2,7 +2,8 @@
 
 Munim ialah ejen terimaan bayaran untuk pengedar kecil di India. Setiap petang kerani akaun (*munim*) perlu tahu siapa sudah
 membayar apa: teks WhatsApp dalam Hinglish, nota suara dalam Hindi dan Marathi, gambar slip tulisan tangan, eksport UPI dan penyata
-bank. Munim membaca kelima-lima format itu dengan model SIE, menukarnya kepada rekod bertaip (amaun, tarikh, nombor bil), memadankan
+bank. Munim membaca kelima-lima format itu (SIE menyalin nota suara serta membaca gambar slip dan PDF penyata), menukarnya kepada rekod
+bertaip (amaun, tarikh, nombor bil) dengan penormal peraturannya sendiri, memadankan
 pengirim dengan pelanggan dalam lejar berserta tahap keyakinan, dan BERTANYA bila tidak pasti (cth dua kedai «Gupta»).
 
 Keputusan (terima, separa, tahan, tanya) dibuat ikut peraturan kredit dalam `config/rules.toml` dan sejarah bayaran pelanggan,

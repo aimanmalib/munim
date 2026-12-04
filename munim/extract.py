@@ -69,9 +69,10 @@ def _message(doc: Document, use_sie: bool) -> Record:
     if kind == "credit_request":  # "kal tak bhej do" names a due date; the request itself is dated by the message
         when = None
     amount, amount_src = _amount(text, [(s, e) for _, s, e in refs] + [(ds, de)], ref_ids, proposed.get("amount", ""))
-    names = payer.hints(text, doc.sender, proposed.get("payer", ""), heading=doc.format == "image")
+    sourced = payer.hint_sources(text, doc.sender, proposed.get("payer", ""), heading=doc.format == "image")
+    names = [h for h, _ in sourced]
     prov = {"amount": amount_src, "invoice_refs": "rule" if refs else ("sie" if ref_ids else ""),
-            "payer": "rule" if names else ""}
+            "payer": sourced[0][1] if sourced else ""}
     common = dict(source=doc.source, source_format=doc.format, language=doc.language, amount=amount,
                   date=when or doc.sent_on or config.load()["synth"]["today"], invoice_refs=ref_ids, payer=names[0] if names else None,
                   payer_hints=names,

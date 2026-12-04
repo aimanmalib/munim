@@ -2,7 +2,7 @@
 
 **Workflow:** A small Indian distributor's accountant (the *munim*) spends every evening working out who paid what: WhatsApp texts in Hinglish, voice notes in Hindi and Marathi, photos of handwritten slips, UPI exports and bank statements, each to be matched to the right shop and bill in the ledger before anyone gets more credit.
 **Input:** Five formats as they arrive: WhatsApp text, voice note, slip photo, UPI CSV export and bank statement PDF, in Hindi, Marathi, Hinglish and English (synthetic data, labelled as such).
-**Action:** Munim reads each item with SIE into typed records (amount, date, bill number), matches the sender to a ledger customer with a confidence score, decides accept / partial / hold / ask by the credit rules and the customer's history with written reasons, drafts a reply in the sender's language that an SIE guard model and a policy check must pass, and parks every money action (credit extension, write-off) for a human to approve.
+**Action:** Munim reads each item (SIE transcribes the voice notes and reads the slip photos and statement PDFs), turns it into a typed record (amount, date, bill number), matches the sender to a ledger customer with a confidence score, decides accept / partial / hold / ask by the credit rules and the customer's history with written reasons, drafts a reply in the sender's language that an SIE guard model and a policy check must pass, and parks every money action (credit extension, write-off) for a human to approve.
 **Proof:** On the frozen synthetic eval split: 0 payments booked to the wrong customer in any arm, 43/44 claims decided as expected, 8/8 money actions queued for approval and none applied without it, 7/7 red-team replies blocked. Live demo: 7 cases, 11 replies, all passed the guard, 2 money actions waiting for approval, SIE spend $0.0403.
 
 <img src="brand/logo-512.png" alt="Munim logo: the letter M" width="96">
@@ -98,7 +98,8 @@ Models are set in `config/munim.toml` `[sie.models]` and were chosen from a live
 What SIE does for each input format, with the frozen eval split's count of claims read with every field right
 (type, amount, bill, date; `docs/evidence/extract.md`):
 
-- **WhatsApp text**: GLiNER2 picks out who is paying; 13/13 claims from 13 messages read in full.
+- **WhatsApp text**: GLiNER2 proposes the payer span as one more name hint; on this data the rules read the same names, so all
+  13 of 13 claims are read in full with or without it (payer name taken from the SIE span: 0 of 28 message claims).
 - **Voice note**: Whisper turns Hindi and Marathi speech into text first; 2/5 claims read in full, the misses being a bill number
   spoken in Marathi words, numbers run together and notes that carry no date.
 - **Slip photo**: LightOnOCR reads the handwritten Devanagari and Latin slip; 5/5 claims read in full.
@@ -111,7 +112,7 @@ Each capability:
 - **Transcribe**: `openai/whisper-large-v3-turbo` turns Hindi and Marathi voice notes into text.
 - **OCR**: `lightonai/LightOnOCR-2-1B` reads handwritten Devanagari and Latin slips.
 - **Document**: `docling` turns bank statement PDFs into table rows.
-- **Extract**: `fastino/gliner2-large-v1` finds the payer span; a rule-based normaliser turns amounts, bill numbers and dates into typed fields.
+- **Extract**: `fastino/gliner2-large-v1` proposes the payer span as one more name hint; a rule-based normaliser turns amounts, bill numbers and dates into typed fields.
 - **Encode + Score**: `BAAI/bge-m3` and `Qwen/Qwen3-Reranker-4B` rank ledger customers for each payer.
 - **Guard**: `Qwen/Qwen3Guard-Gen-4B` checks every outgoing message; Munim's policy check (no unapproved money promises, no other customer's
   data, no figure absent from the record, the right language) runs behind it. A blocked draft is rewritten once, then held.
@@ -131,7 +132,8 @@ read, and replies are written in the sender's language directly.
 
 ```bash
 uv sync
-MUNIM_OFFLINE=1 uv run munim decide data/inbound/in-012-text-hinglish.txt   # one item, offline: recorded SIE answers, template reply
+MUNIM_OFFLINE=1 uv run munim decide data/inbound/in-012-text-hinglish.txt   # one item, offline: recorded SIE answers; prints records, match, decision, reasons (no reply)
+MUNIM_OFFLINE=1 uv run munim reply data/inbound/in-012-text-hinglish.txt --writer template   # the same item plus its guarded template reply
 uv run munim desk docs/evidence/demo        # rebuild the approval desk (site/) from the saved case files; no SIE, no Claude
 uv run munim run data/demo/                 # the whole loop live: needs SIE_API_KEY in state/sie.env and a Claude Code login
 ```
