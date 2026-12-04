@@ -4,92 +4,274 @@
     {
       "page": "en-iphone13",
       "steps": {
+        "assets_200": true,
+        "slip_decoded": true,
+        "voice_notes": true,
         "no_overflow": true,
         "filter_ask": true,
         "approve": true,
         "no_overflow_after_approve": true,
-        "undo": true
+        "undo": true,
+        "no_404": true
+      },
+      "assets": {
+        "codes": {
+          "/favicon.ico": 200,
+          "/favicon.png": 200,
+          "/media/in-031-image-hi.jpg": 200,
+          "/media/in-029-voice-hi.mp3": 200,
+          "/media/in-026-voice-mr.mp3": 200,
+          "/og.png": 200
+        },
+        "slips": [
+          978
+        ],
+        "audio": 2
       },
       "overflow": [
         390,
         390
       ],
-      "shot": "desk-en-iphone13.png"
+      "shot": "desk-en-iphone13.png",
+      "failed": []
     },
     {
       "page": "hi-iphone13",
       "steps": {
+        "assets_200": true,
+        "slip_decoded": true,
+        "voice_notes": true,
         "no_overflow": true,
         "filter_ask": true,
         "approve": true,
         "no_overflow_after_approve": true,
-        "undo": true
+        "undo": true,
+        "no_404": true
+      },
+      "assets": {
+        "codes": {
+          "/favicon.ico": 200,
+          "/favicon.png": 200,
+          "/media/in-031-image-hi.jpg": 200,
+          "/media/in-029-voice-hi.mp3": 200,
+          "/media/in-026-voice-mr.mp3": 200,
+          "/og.png": 200
+        },
+        "slips": [
+          978
+        ],
+        "audio": 2
       },
       "overflow": [
         390,
         390
       ],
-      "shot": "desk-hi-iphone13.png"
+      "shot": "desk-hi-iphone13.png",
+      "failed": []
     },
     {
       "page": "en-w320",
       "steps": {
+        "assets_200": true,
+        "slip_decoded": true,
+        "voice_notes": true,
         "no_overflow": true,
         "filter_ask": true,
         "approve": true,
         "no_overflow_after_approve": true,
-        "undo": true
+        "undo": true,
+        "no_404": true
+      },
+      "assets": {
+        "codes": {
+          "/favicon.ico": 200,
+          "/favicon.png": 200,
+          "/media/in-031-image-hi.jpg": 200,
+          "/media/in-029-voice-hi.mp3": 200,
+          "/media/in-026-voice-mr.mp3": 200,
+          "/og.png": 200
+        },
+        "slips": [
+          978
+        ],
+        "audio": 2
       },
       "overflow": [
         320,
         320
       ],
-      "shot": "desk-en-w320.png"
+      "shot": "desk-en-w320.png",
+      "failed": []
     },
     {
       "page": "hi-w320",
       "steps": {
+        "assets_200": true,
+        "slip_decoded": true,
+        "voice_notes": true,
         "no_overflow": true,
         "filter_ask": true,
         "approve": true,
         "no_overflow_after_approve": true,
-        "undo": true
+        "undo": true,
+        "no_404": true
+      },
+      "assets": {
+        "codes": {
+          "/favicon.ico": 200,
+          "/favicon.png": 200,
+          "/media/in-031-image-hi.jpg": 200,
+          "/media/in-029-voice-hi.mp3": 200,
+          "/media/in-026-voice-mr.mp3": 200,
+          "/og.png": 200
+        },
+        "slips": [
+          978
+        ],
+        "audio": 2
       },
       "overflow": [
         320,
         320
       ],
-      "shot": "desk-hi-w320.png"
+      "shot": "desk-hi-w320.png",
+      "failed": []
     },
     {
       "page": "en-desktop",
       "steps": {
+        "assets_200": true,
+        "slip_decoded": true,
+        "voice_notes": true,
         "no_overflow": true,
         "filter_ask": true,
         "approve": true,
         "no_overflow_after_approve": true,
-        "undo": true
+        "undo": true,
+        "no_404": true
+      },
+      "assets": {
+        "codes": {
+          "/favicon.ico": 200,
+          "/favicon.png": 200,
+          "/media/in-031-image-hi.jpg": 200,
+          "/media/in-029-voice-hi.mp3": 200,
+          "/media/in-026-voice-mr.mp3": 200,
+          "/og.png": 200
+        },
+        "slips": [
+          978
+        ],
+        "audio": 2
       },
       "overflow": [
         1440,
         1440
       ],
-      "shot": "desk-en-desktop.png"
+      "shot": "desk-en-desktop.png",
+      "failed": []
     },
     {
       "page": "hi-desktop",
       "steps": {
+        "assets_200": true,
+        "slip_decoded": true,
+        "voice_notes": true,
         "no_overflow": true,
         "filter_ask": true,
         "approve": true,
         "no_overflow_after_approve": true,
-        "undo": true
+        "undo": true,
+        "no_404": true
+      },
+      "assets": {
+        "codes": {
+          "/favicon.ico": 200,
+          "/favicon.png": 200,
+          "/media/in-031-image-hi.jpg": 200,
+          "/media/in-029-voice-hi.mp3": 200,
+          "/media/in-026-voice-mr.mp3": 200,
+          "/og.png": 200
+        },
+        "slips": [
+          978
+        ],
+        "audio": 2
       },
       "overflow": [
         1440,
         1440
       ],
-      "shot": "desk-hi-desktop.png"
+      "shot": "desk-hi-desktop.png",
+      "failed": []
+    },
+    {
+      "page": "en-chromium-desktop",
+      "steps": {
+        "assets_200": true,
+        "slip_decoded": true,
+        "voice_notes": true,
+        "no_overflow": true,
+        "filter_ask": true,
+        "approve": true,
+        "no_overflow_after_approve": true,
+        "undo": true,
+        "no_404": true
+      },
+      "assets": {
+        "codes": {
+          "/favicon.ico": 200,
+          "/favicon.png": 200,
+          "/media/in-031-image-hi.jpg": 200,
+          "/media/in-029-voice-hi.mp3": 200,
+          "/media/in-026-voice-mr.mp3": 200,
+          "/og.png": 200
+        },
+        "slips": [
+          978
+        ],
+        "audio": 2
+      },
+      "overflow": [
+        1440,
+        1440
+      ],
+      "shot": "desk-en-chromium-desktop.png",
+      "failed": []
+    },
+    {
+      "page": "hi-chromium-desktop",
+      "steps": {
+        "assets_200": true,
+        "slip_decoded": true,
+        "voice_notes": true,
+        "no_overflow": true,
+        "filter_ask": true,
+        "approve": true,
+        "no_overflow_after_approve": true,
+        "undo": true,
+        "no_404": true
+      },
+      "assets": {
+        "codes": {
+          "/favicon.ico": 200,
+          "/favicon.png": 200,
+          "/media/in-031-image-hi.jpg": 200,
+          "/media/in-029-voice-hi.mp3": 200,
+          "/media/in-026-voice-mr.mp3": 200,
+          "/og.png": 200
+        },
+        "slips": [
+          978
+        ],
+        "audio": 2
+      },
+      "overflow": [
+        1440,
+        1440
+      ],
+      "shot": "desk-hi-chromium-desktop.png",
+      "failed": []
     }
   ]
 }

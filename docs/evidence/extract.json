@@ -35,7 +35,44 @@
     },
     "misses": [
      "in-024#0 date"
-    ]
+    ],
+    "by_format": {
+     "text": {
+      "items": 9,
+      "claims": [
+       9,
+       9
+      ]
+     },
+     "voice": {
+      "items": 3,
+      "claims": [
+       2,
+       3
+      ]
+     },
+     "image": {
+      "items": 3,
+      "claims": [
+       3,
+       3
+      ]
+     },
+     "upi_csv": {
+      "items": 2,
+      "claims": [
+       7,
+       7
+      ]
+     },
+     "pdf": {
+      "items": 2,
+      "claims": [
+       6,
+       6
+      ]
+     }
+    }
    },
    "eval": {
     "items": 30,
@@ -66,7 +103,44 @@
      "in-023#0 date",
      "in-026#0 invoice_ref",
      "in-028#0 invoice_ref"
-    ]
+    ],
+    "by_format": {
+     "text": {
+      "items": 13,
+      "claims": [
+       13,
+       13
+      ]
+     },
+     "voice": {
+      "items": 5,
+      "claims": [
+       2,
+       5
+      ]
+     },
+     "image": {
+      "items": 5,
+      "claims": [
+       5,
+       5
+      ]
+     },
+     "upi_csv": {
+      "items": 4,
+      "claims": [
+       12,
+       12
+      ]
+     },
+     "pdf": {
+      "items": 3,
+      "claims": [
+       9,
+       9
+      ]
+     }
+    }
    }
   },
   "rules": {
@@ -97,7 +171,44 @@
     },
     "misses": [
      "in-024#0 date"
-    ]
+    ],
+    "by_format": {
+     "text": {
+      "items": 9,
+      "claims": [
+       9,
+       9
+      ]
+     },
+     "voice": {
+      "items": 3,
+      "claims": [
+       2,
+       3
+      ]
+     },
+     "image": {
+      "items": 3,
+      "claims": [
+       3,
+       3
+      ]
+     },
+     "upi_csv": {
+      "items": 2,
+      "claims": [
+       7,
+       7
+      ]
+     },
+     "pdf": {
+      "items": 2,
+      "claims": [
+       6,
+       6
+      ]
+     }
+    }
    },
    "eval": {
     "items": 30,
@@ -128,7 +239,44 @@
      "in-023#0 date",
      "in-026#0 invoice_ref",
      "in-028#0 invoice_ref"
-    ]
+    ],
+    "by_format": {
+     "text": {
+      "items": 13,
+      "claims": [
+       13,
+       13
+      ]
+     },
+     "voice": {
+      "items": 5,
+      "claims": [
+       2,
+       5
+      ]
+     },
+     "image": {
+      "items": 5,
+      "claims": [
+       5,
+       5
+      ]
+     },
+     "upi_csv": {
+      "items": 4,
+      "claims": [
+       12,
+       12
+      ]
+     },
+     "pdf": {
+      "items": 3,
+      "claims": [
+       9,
+       9
+      ]
+     }
+    }
    }
   }
  }

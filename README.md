@@ -1,4 +1,4 @@
-# Munim: Track 1, Agentic Businesses in India
+# Munim Payments Desk: Track 1, Agentic Businesses in India
 
 **Workflow:** A small Indian distributor's accountant (the *munim*) spends every evening working out who paid what: WhatsApp texts in Hinglish, voice notes in Hindi and Marathi, photos of handwritten slips, UPI exports and bank statements, each to be matched to the right shop and bill in the ledger before anyone gets more credit.
 **Input:** Five formats as they arrive: WhatsApp text, voice note, slip photo, UPI CSV export and bank statement PDF, in Hindi, Marathi, Hinglish and English (synthetic data, labelled as such).
@@ -7,7 +7,7 @@
 
 <img src="brand/logo-512.png" alt="Munim logo: the letter M" width="96">
 
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3b3fb6)](LICENSE) · Built by Aiman Malib (Malaysia) for
+[![ci](https://github.com/aimanmalib/munim/actions/workflows/ci.yml/badge.svg)](https://github.com/aimanmalib/munim/actions/workflows/ci.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3b3fb6)](LICENSE) · Built by Aiman Malib (Malaysia) for
 [Infer-a-thon with Superlinked (Geek Room)](https://luma.com/f7ef30j2), Track 1: Agentic Businesses in India · [Ringkasan Bahasa Melayu](README.ms.md)
 
 <a href="video/demo.mp4"><b>▶︎ Demo video, 133 s</b></a> · <a href="deck/deck.pdf">Deck (PDF)</a> · Approval desk: <code>site/index.html</code> (English) · <code>site/hi.html</code> (Hindi) · Demo case files: [docs/evidence/demo/](docs/evidence/demo/README.md)
@@ -91,9 +91,22 @@ shared name ("Gupta ji") with a stated confidence and asking when it is not sure
 distributor's own rules and the customer's payment history; and a reply in the sender's language that a guard model checks before it
 can go out, while anything that moves money waits for the owner.
 
-## Where SIE does the work
+## Built with SIE
 
 Models are set in `config/munim.toml` `[sie.models]` and were chosen from a live catalogue probe (`docs/evidence/sie-models.json`).
+
+What SIE does for each input format, with the frozen eval split's count of claims read with every field right
+(type, amount, bill, date; `docs/evidence/extract.md`):
+
+- **WhatsApp text**: GLiNER2 picks out who is paying; 13/13 claims from 13 messages read in full.
+- **Voice note**: Whisper turns Hindi and Marathi speech into text first; 2/5 claims read in full, the misses being a bill number
+  spoken in Marathi words, numbers run together and notes that carry no date.
+- **Slip photo**: LightOnOCR reads the handwritten Devanagari and Latin slip; 5/5 claims read in full.
+- **UPI CSV export**: the rows are already structured, so no model reads them; SIE's part is matching each payer name and UPI
+  handle to a ledger customer (encode + rerank, below); 12/12 claims from 4 exports read in full.
+- **Bank statement PDF**: docling turns the statement into table rows; 9/9 claims from 3 statements read in full.
+
+Each capability:
 
 - **Transcribe**: `openai/whisper-large-v3-turbo` turns Hindi and Marathi voice notes into text.
 - **OCR**: `lightonai/LightOnOCR-2-1B` reads handwritten Devanagari and Latin slips.

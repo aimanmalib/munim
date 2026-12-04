@@ -1,4 +1,4 @@
-# Munim: ringkasan Bahasa Melayu
+# Munim Payments Desk: ringkasan Bahasa Melayu
 
 Munim ialah ejen terimaan bayaran untuk pengedar kecil di India. Setiap petang kerani akaun (*munim*) perlu tahu siapa sudah
 membayar apa: teks WhatsApp dalam Hinglish, nota suara dalam Hindi dan Marathi, gambar slip tulisan tangan, eksport UPI dan penyata

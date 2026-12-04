@@ -150,3 +150,16 @@ fail_closed = true
 accept_languages = { hi = ["hi"], mr = ["mr"], en = ["en", "hinglish"], hinglish = ["hinglish", "en"] }
 # Numbers a reply may use without them being in the record (none: every figure must come from the case).
 free_numbers = []
+
+[site]
+# The approval desk (site/) is published as-is by GitHub Pages; og:image must be an absolute URL.
+base_url = "https://aimanmalib.github.io/munim/"
+# Inbound files the desk plays or shows (slip photos, voice notes) are copied here so site/ needs nothing outside itself.
+media_dir = "media"
+logo = "brand/logo-512.png"
+favicon_px = 192
+favicon_ico_px = [16, 32, 48]
+# Social card: a crop of the real desk screenshot, sized for link previews (kept under og_max_kb).
+og_source = "docs/img/desk-top.png"
+og_size = [1200, 630]
+og_max_kb = 300

@@ -4,7 +4,7 @@ Draft answers for the organiser's submission form, written from the README and `
 published when this draft was written; match the fields when it is. Links marked ⟨…⟩ are filled in at submission time.
 
 ## Project name
-Munim
+Munim Payments Desk
 
 ## Track
 Track 1: Agentic Businesses in India

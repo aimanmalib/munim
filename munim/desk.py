@@ -11,7 +11,7 @@ import json
 from html import escape
 from pathlib import Path
 
-from . import config, i18n, ledger
+from . import config, i18n, ledger, site_assets
 
 READ_AS = {"voice": "read_as_voice", "image": "read_as_image"}
 PAGES = {"en": "index.html", "hi": "hi.html"}
@@ -102,8 +102,8 @@ def _approvals(v: View, rows: list[dict]) -> str:
 
 
 def _original(v: View, c: dict) -> str:
-    """The synthetic file itself, linked from the repo (site/ sits next to data/): the slip photo or the voice note."""
-    src = escape("../" + c["source"])
+    """The synthetic file itself (a copy in site/media/, so the page works wherever site/ is served): slip photo or voice note."""
+    src = escape(site_assets.media_href(c["source"]))
     if c["input_format"] == "image":
         return f'<img class=slip src="{src}" alt="{v.t("slip_alt")}" loading=lazy width=978 height=650>'
     if c["input_format"] == "voice":
@@ -163,6 +163,10 @@ def render(cases: list[dict], lang: str, book=None) -> str:
     return f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{v.t("title")}</title><meta name="description" content="{v.t("lede")}">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="{v.t("title")}">
+<meta property="og:description" content="{v.t("lede")}"><meta property="og:image" content="{escape(site_assets.og_url())}">
+<meta property="og:image:alt" content="{v.t("og_image_alt")}"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="desk.css"><script src="desk.js" defer></script></head>
 <body><div class=sheet>
 <header class=top><p class=brand lang=hi>मुनीम <span lang=en>Munim</span></p>
@@ -180,7 +184,7 @@ def render(cases: list[dict], lang: str, book=None) -> str:
 
 def write(cases: list[dict], out: Path) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
-    written = []
+    written = site_assets.write(cases, out)
     for lang, page in PAGES.items():
         p = out / page
         p.write_text(render(cases, lang), encoding="utf-8")

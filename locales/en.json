@@ -67,7 +67,7 @@
     "ask_amount": "Please tell us the amount so we can record it."
   },
   "desk": {
-    "title": "Munim approval desk",
+    "title": "Munim Payments Desk",
     "lede": "Every message that came in today, what Munim read from it, who it belongs to in the book, and what it wants to do. Replies go out only after the safety check passes. Anything that moves money waits for you.",
     "synthetic": "Synthetic demo data: every shop, name, amount and voice in this book is invented.",
     "book_date": "Book date {date}",
@@ -155,6 +155,7 @@
     "slip_alt": "Photo of the handwritten payment slip (synthetic)",
     "voice_note": "Synthetic voice note (text to speech), not a real person.",
     "unsure": "Not settled yet",
-    "days": "{n} more days"
+    "days": "{n} more days",
+    "og_image_alt": "The Munim Payments Desk approval page: payments read from WhatsApp texts, voice notes and slip photos, matched to ledger customers"
   }
 }
