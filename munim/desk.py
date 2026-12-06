@@ -27,6 +27,11 @@ ICONS = {  # authored 24px line icons, one stroke weight
 }
 
 
+def _video_link(v) -> str:
+    url = config.load()["site"].get("demo_video", "")
+    return f'<p><a href="{escape(url)}" rel="noopener">{v.t("footer_video")}</a></p>' if url else ""
+
+
 def icon(name: str) -> str:
     return (f'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" '
             f'stroke-linecap="round" stroke-linejoin="round">{ICONS[name]}</svg>')
@@ -177,7 +182,7 @@ def render(cases: list[dict], lang: str, book=None) -> str:
 <main>{_filters(v, cases)}<ol class=entries>
 {entries}
 </ol></main>
-<footer><p>{v.t("footer")}</p></footer></div>
+<footer><p>{v.t("footer")}</p>{_video_link(v)}</footer></div>
 <script type="application/json" id="desk-strings">{_js_strings(v)}</script></body></html>
 """
 

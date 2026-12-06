@@ -84,3 +84,17 @@ def test_voice_note_label_is_gone_before_the_narration_caption():
     for sid, length, at in fades:
         # captions lead the voice by up to 0.05 s (kit alignment), so leave a margin before the voice start
         assert float(at) + float(length) <= starts[sid] - 0.1, (sid, at, length, starts[sid])
+
+
+def test_public_video_link_is_the_configured_one_everywhere():
+    import tomllib
+    url = tomllib.loads((ROOT / "config" / "munim.toml").read_text(encoding="utf-8"))["site"]["demo_video"]
+    assert re.fullmatch(r"https://(youtu\.be/|www\.youtube\.com/watch\?v=)[\w-]{11}", url)
+    head = "\n".join((ROOT / "README.md").read_text(encoding="utf-8").splitlines()[:25])
+    assert f'<a href="{url}"><b>▶︎ Demo video' in head
+    assert url in (ROOT / "README.ms.md").read_text(encoding="utf-8")
+    form = (ROOT / "docs" / "hantar" / "FORM.md").read_text(encoding="utf-8")
+    assert url in form.split("## Demo video", 1)[1].split("##", 1)[0]
+    for page in ("index.html", "hi.html"):
+        footer = (ROOT / "site" / page).read_text(encoding="utf-8").split("<footer>", 1)[1]
+        assert f'href="{url}"' in footer

@@ -158,6 +158,8 @@ base_url = "https://aimanmalib.github.io/munim/"
 media_dir = "media"
 logo = "brand/logo-512.png"
 favicon_px = 192
+# Public demo video (YouTube, unlisted). Linked from the desk footer and the README head; empty = no link.
+demo_video = "https://youtu.be/t9fRrGIbk70"
 favicon_ico_px = [16, 32, 48]
 # Social card: a crop of the real desk screenshot, sized for link previews (kept under og_max_kb).
 og_source = "docs/img/desk-top.png"

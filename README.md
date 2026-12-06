@@ -10,7 +10,7 @@
 [![ci](https://github.com/aimanmalib/munim/actions/workflows/ci.yml/badge.svg)](https://github.com/aimanmalib/munim/actions/workflows/ci.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3b3fb6)](LICENSE) · Built by Aiman Malib (Malaysia) for
 [Infer-a-thon with Superlinked (Geek Room)](https://luma.com/f7ef30j2), Track 1: Agentic Businesses in India · [Ringkasan Bahasa Melayu](README.ms.md)
 
-<a href="video/demo.mp4"><b>▶︎ Demo video, 136 s</b></a> · <a href="deck/deck.pdf">Deck (PDF)</a> · Approval desk: <code>site/index.html</code> (English) · <code>site/hi.html</code> (Hindi) · Demo case files: [docs/evidence/demo/](docs/evidence/demo/README.md)
+<a href="https://youtu.be/t9fRrGIbk70"><b>▶︎ Demo video, 136 s</b></a> (YouTube; also <a href="video/demo.mp4">in the repo</a>) · <a href="deck/deck.pdf">Deck (PDF)</a> · Approval desk: <code>site/index.html</code> (English) · <code>site/hi.html</code> (Hindi) · Demo case files: [docs/evidence/demo/](docs/evidence/demo/README.md)
 
 ## Judges in 2 minutes
 

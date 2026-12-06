@@ -43,7 +43,7 @@ absent from the record, the right language); a blocked draft is rewritten once, 
 and never applied by the agent. Nothing is sent to anyone: replies are drafts on a static approval desk. All data is synthetic.
 
 ## Demo video
-⟨YouTube link⟩ (English, about 2 minutes; voice = AI clone of the author's own voice; synthetic demo data)
+https://youtu.be/t9fRrGIbk70 (English, 2 min 16 s; voice = AI clone of the author's own voice; synthetic demo data)
 
 ## Repository
 ⟨https://github.com/aimanmalib/munim⟩ · Approval desk: `site/index.html` (English), `site/hi.html` (Hindi) · Deck: `deck/deck.pdf`
