@@ -46,7 +46,7 @@ and never applied by the agent. Nothing is sent to anyone: replies are drafts on
 https://youtu.be/t9fRrGIbk70 (English, 2 min 16 s; voice = AI clone of the author's own voice; synthetic demo data)
 
 ## Repository
-⟨https://github.com/aimanmalib/munim⟩ · Approval desk: `site/index.html` (English), `site/hi.html` (Hindi) · Deck: `deck/deck.pdf`
+⟨https://github.com/aimanmalib/munim⟩ · Approval desk: ⟨https://aimanmalib.github.io/munim/⟩ (English), ⟨https://aimanmalib.github.io/munim/hi.html⟩ (Hindi) · Deck: `deck/deck.pdf`
 
 ## Team
 Aiman Malib (Malaysia). Solo.

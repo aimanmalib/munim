@@ -10,11 +10,11 @@
 [![ci](https://github.com/aimanmalib/munim/actions/workflows/ci.yml/badge.svg)](https://github.com/aimanmalib/munim/actions/workflows/ci.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3b3fb6)](LICENSE) · Built by Aiman Malib (Malaysia) for
 [Infer-a-thon with Superlinked (Geek Room)](https://luma.com/f7ef30j2), Track 1: Agentic Businesses in India · [Ringkasan Bahasa Melayu](README.ms.md)
 
-<a href="https://youtu.be/t9fRrGIbk70"><b>▶︎ Demo video, 136 s</b></a> (YouTube; also <a href="video/demo.mp4">in the repo</a>) · <a href="deck/deck.pdf">Deck (PDF)</a> · Approval desk: <code>site/index.html</code> (English) · <code>site/hi.html</code> (Hindi) · Demo case files: [docs/evidence/demo/](docs/evidence/demo/README.md)
+<a href="https://youtu.be/t9fRrGIbk70"><b>▶︎ Demo video, 136 s</b></a> (YouTube; also <a href="video/demo.mp4">in the repo</a>) · <a href="deck/deck.pdf">Deck (PDF)</a> · Approval desk, live: <a href="https://aimanmalib.github.io/munim/">English</a> · <a href="https://aimanmalib.github.io/munim/hi.html">Hindi</a> · Demo case files: [docs/evidence/demo/](docs/evidence/demo/README.md)
 
 ## Judges in 2 minutes
 
-1. Open `site/index.html` from a clone (a static page, no server). It is the owner's evening view: every message that came in, what
+1. Open [the approval desk](https://aimanmalib.github.io/munim/) (a static page, also `site/index.html` in a clone, no server). It is the owner's evening view: every message that came in, what
    Munim read, who it belongs to, why it decided what it did, the reply and its guard verdict, and the money actions waiting.
 2. Read [the demo table](docs/evidence/demo/README.md): seven cases picked to cover the Track 1 demo list, one JSON file each.
 3. Read [Results](#results) below: matching, decisions, extraction and the reply guard, each with a plain reading.

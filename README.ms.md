@@ -11,4 +11,4 @@ dengan sebab bertulis. Balasan ditulis dalam bahasa pengirim dan mesti lulus mod
 dihantar. Apa-apa yang menggerakkan wang (lanjutan kredit, hapus kira) menunggu kelulusan pemilik; tiada apa-apa dihantar keluar.
 
 Semua data ialah sintetik (nama, telefon, UPI, suara dan tulisan tangan direka). Angka penuh, cara menjalankan dan had:
-[README.md](README.md). Peti kelulusan statik ada dalam bahasa Inggeris (`site/index.html`) dan Hindi (`site/hi.html`). Video demo: [YouTube](https://youtu.be/t9fRrGIbk70) · [`video/demo.mp4`](video/demo.mp4) (suara = klon AI suara penulis sendiri) · Dek: [`deck/deck.pdf`](deck/deck.pdf).
+[README.md](README.md). Peti kelulusan statik ada dalam bahasa Inggeris ([dalam talian](https://aimanmalib.github.io/munim/), `site/index.html`) dan Hindi ([dalam talian](https://aimanmalib.github.io/munim/hi.html), `site/hi.html`). Video demo: [YouTube](https://youtu.be/t9fRrGIbk70) · [`video/demo.mp4`](video/demo.mp4) (suara = klon AI suara penulis sendiri) · Dek: [`deck/deck.pdf`](deck/deck.pdf).
