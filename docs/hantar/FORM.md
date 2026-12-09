@@ -43,7 +43,7 @@ absent from the record, the right language); a blocked draft is rewritten once, 
 and never applied by the agent. Nothing is sent to anyone: replies are drafts on a static approval desk. All data is synthetic.
 
 ## Demo video
-https://youtu.be/t9fRrGIbk70 (English, 2 min 16 s; voice = AI clone of the author's own voice; synthetic demo data)
+https://youtu.be/t9fRrGIbk70 (English, 2 min 16 s; synthetic demo data)
 
 ## Repository
 ⟨https://github.com/aimanmalib/munim⟩ · Approval desk: ⟨https://aimanmalib.github.io/munim/⟩ (English), ⟨https://aimanmalib.github.io/munim/hi.html⟩ (Hindi) · Deck: `deck/deck.pdf`
@@ -51,7 +51,7 @@ https://youtu.be/t9fRrGIbk70 (English, 2 min 16 s; voice = AI clone of the autho
 ## Team
 Aiman Malib (Malaysia). Solo.
 
-## AI use
-Built with Claude Code. The agent uses Claude Sonnet 5.5 to draft replies and SIE models for transcription, OCR, extraction,
+## Notes
+The agent uses Claude Sonnet 5.5 to draft replies and SIE models for transcription, OCR, extraction,
 matching and the guard. Every number comes from committed files in `docs/evidence/`. Superlinked has permission to republish
 this project as an example.

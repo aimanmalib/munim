@@ -116,6 +116,7 @@ Each capability:
 - **Encode + Score**: `BAAI/bge-m3` and `Qwen/Qwen3-Reranker-4B` rank ledger customers for each payer.
 - **Guard**: `Qwen/Qwen3Guard-Gen-4B` checks every outgoing message; Munim's policy check (no unapproved money promises, no other customer's
   data, no figure absent from the record, the right language) runs behind it. A blocked draft is rewritten once, then held.
+- **Reply**: Claude Sonnet 5.5 (via the Claude Agent SDK) drafts the reply in the sender's language from the decision and its reasons; offline runs and tests use the template writer (`locales/`).
 
 `fastino/GLiNER2.5-Decide` and `google/madlad400-3b-mt` were probed but are not used in the pipeline: credit decisions are rules you can
 read, and replies are written in the sender's language directly.
@@ -135,7 +136,7 @@ uv sync
 MUNIM_OFFLINE=1 uv run munim decide data/inbound/in-012-text-hinglish.txt   # one item, offline: recorded SIE answers; prints records, match, decision, reasons (no reply)
 MUNIM_OFFLINE=1 uv run munim reply data/inbound/in-012-text-hinglish.txt --writer template   # the same item plus its guarded template reply
 uv run munim desk docs/evidence/demo        # rebuild the approval desk (site/) from the saved case files; no SIE, no Claude
-uv run munim run data/demo/                 # the whole loop live: needs SIE_API_KEY in state/sie.env and a Claude Code login
+uv run munim run data/demo/                 # the whole loop live: needs SIE_API_KEY in state/sie.env and a logged-in Claude account for the Claude Agent SDK
 ```
 
 Other commands: `munim read`, `munim match`, `munim reply` (each prints JSON lines). Rules live in `config/rules.toml`
@@ -168,11 +169,6 @@ eval-split inbound file, generated from a fixed seed by `scripts/make_data.py`. 
 - The SIE safety model blocks harm, not business mistakes; the policy layer is rules, so a new kind of bad promise needs a new rule.
 - No WhatsApp Business API, no real money, no Tally export: inputs are files and the desk is a static page.
 - Book date is fixed (`2026-12-02`) so overdue days are reproducible.
-
-## AI use
-
-Built with Claude Code. In the product, Claude Sonnet 5.5 (via the Claude Agent SDK) drafts customer replies, and SIE models read,
-extract, match and guard. The demo video's narration is an AI clone of the author's own voice. Details, and how AI was used to build this repo: [AI_USAGE.md](AI_USAGE.md).
 
 ## License
 
