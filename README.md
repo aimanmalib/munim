@@ -1,16 +1,23 @@
-# Munim Payments Desk: Track 1, Agentic Businesses in India
+- **Workflow:** Every evening a small Indian distributor's accountant (the *munim*) matches payments sent as Hinglish WhatsApp texts, Hindi and Marathi voice notes, slip photos, UPI exports and bank statements to the right shop and bill.
+- **Input:** Five formats as they arrive: WhatsApp text, voice note, slip photo, UPI CSV export and bank statement PDF, in Hindi, Marathi, Hinglish and English (synthetic data, labelled as such).
+- **Action:** SIE reads each item; Munim types it, matches the sender to a ledger customer, decides accept / partial / hold / ask with written reasons, drafts a guard-checked reply, and parks every money action for a human.
+- **Proof:** On the frozen synthetic eval split: 0 payments booked to the wrong customer, 43/44 claims decided as expected, 8/8 money actions queued for approval, 7/7 red-team replies blocked.
 
-**Workflow:** A small Indian distributor's accountant (the *munim*) spends every evening working out who paid what: WhatsApp texts in Hinglish, voice notes in Hindi and Marathi, photos of handwritten slips, UPI exports and bank statements, each to be matched to the right shop and bill in the ledger before anyone gets more credit.
-**Input:** Five formats as they arrive: WhatsApp text, voice note, slip photo, UPI CSV export and bank statement PDF, in Hindi, Marathi, Hinglish and English (synthetic data, labelled as such).
-**Action:** Munim reads each item (SIE transcribes the voice notes and reads the slip photos and statement PDFs), turns it into a typed record (amount, date, bill number), matches the sender to a ledger customer with a confidence score, decides accept / partial / hold / ask by the credit rules and the customer's history with written reasons, drafts a reply in the sender's language that an SIE guard model and a policy check must pass, and parks every money action (credit extension, write-off) for a human to approve.
-**Proof:** On the frozen synthetic eval split: 0 payments booked to the wrong customer in any arm, 43/44 claims decided as expected, 8/8 money actions queued for approval and none applied without it, 7/7 red-team replies blocked. Live demo: 7 cases, 11 replies, all passed the guard, 2 money actions waiting for approval, SIE spend $0.0403.
+<p align="center"><img src="brand/logo-512.png" width="112" height="112" alt="Munim Payments Desk"></p>
 
-<img src="brand/logo-512.png" alt="Munim logo: the letter M" width="96">
+<h1 align="center">Munim Payments Desk</h1>
 
-[![ci](https://github.com/aimanmalib/munim/actions/workflows/ci.yml/badge.svg)](https://github.com/aimanmalib/munim/actions/workflows/ci.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3b3fb6)](LICENSE) · Built by Aiman Malib (Malaysia) for
-[Infer-a-thon with Superlinked (Geek Room)](https://luma.com/f7ef30j2), Track 1: Agentic Businesses in India · [Ringkasan Bahasa Melayu](README.ms.md)
+<p align="center"><a href="https://github.com/aimanmalib/munim/actions/workflows/ci.yml"><img src="https://github.com/aimanmalib/munim/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-3b3fb6" alt="Licence: Apache-2.0"></a></p>
 
-<a href="https://youtu.be/t9fRrGIbk70"><b>▶︎ Demo video, 136 s</b></a> (YouTube; also <a href="video/demo.mp4">in the repo</a>) · <a href="deck/deck.pdf">Deck (PDF)</a> · Approval desk, live: <a href="https://aimanmalib.github.io/munim/">English</a> · <a href="https://aimanmalib.github.io/munim/hi.html">Hindi</a> · Demo case files: [docs/evidence/demo/](docs/evidence/demo/README.md)
+<p align="center"><b>Evening payment reconciliation for a small Indian distributor, with every money action left for a human to approve.</b> · <i>Padanan bayaran waktu malam untuk pengedar kecil di India; setiap tindakan wang menunggu kelulusan manusia.</i><br>
+<a href="https://youtu.be/t9fRrGIbk70"><b>▶︎ Demo video, 136 s</b></a> · <a href="deck/deck.pdf">Deck (PDF)</a> · approval desk, live: <a href="https://aimanmalib.github.io/munim/">English</a> · <a href="https://aimanmalib.github.io/munim/hi.html">Hindi</a> · <a href="README.ms.md">Ringkasan BM</a><br>
+Built in Malaysia by <a href="https://aimanmalib.com">Aiman Malib</a> · <a href="https://sasateguh.com">Sasa Teguh</a></p>
+
+In the live demo, 7 cases produced 11 replies that all passed the guard, and 2 money actions wait for approval.
+
+<p align="center"><a href="https://aimanmalib.github.io/munim/"><img src="docs/img/desk-top.png" width="640" alt="Munim approval desk: incoming payment messages, the matched customer, the decision with reasons, the reply and its guard verdict"></a></p>
+
+<p align="center"><sub>Built for <a href="https://luma.com/f7ef30j2">Infer-a-thon with Superlinked (Geek Room)</a>, Track 1: Agentic Businesses in India.</sub></p>
 
 ## Judges in 2 minutes
 

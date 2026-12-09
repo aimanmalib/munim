@@ -30,8 +30,9 @@ def test_readme_numbers_are_in_evidence():
 
 def test_readme_opens_with_track_lines():
     lines = [ln for ln in (ROOT / "README.md").read_text(encoding="utf-8").splitlines() if ln.strip()]
-    assert lines[0].startswith("# ")
-    assert [ln.split(":**")[0] for ln in lines[1:5]] == ["**Workflow", "**Input", "**Action", "**Proof"]
+    # Event guide: «Start your README with four lines» — the four track lines come first, the title follows in the hero block.
+    assert [ln.split(":**")[0] for ln in lines[0:4]] == ["- **Workflow", "- **Input", "- **Action", "- **Proof"]
+    assert '<h1 align="center">Munim Payments Desk</h1>' in lines
     assert "Superlinked has permission to republish this project as an example." in lines
 
 
