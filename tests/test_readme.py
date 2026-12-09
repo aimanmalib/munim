@@ -36,6 +36,23 @@ def test_readme_opens_with_track_lines():
     assert "Superlinked has permission to republish this project as an example." in lines
 
 
+def test_track_lines_are_short_and_full_text_kept():
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    head = [ln for ln in text.splitlines() if ln.strip()][0:4]
+    # Event guide wants four short lines up top; the long versions move to their own section.
+    assert all(len(ln) <= 240 for ln in head), [len(ln) for ln in head]
+    assert "## The four lines in full" in text
+    full = text.split("## The four lines in full", 1)[1].split("\n## ", 1)[0]
+    assert [ln.split(":**")[0] for ln in full.split("\n") if ln.startswith("- **")] == [
+        "- **Workflow", "- **Input", "- **Action", "- **Proof"]
+
+
+def test_ms_readme_links_the_same_video():
+    en = (ROOT / "README.md").read_text(encoding="utf-8")
+    ms = (ROOT / "README.ms.md").read_text(encoding="utf-8")
+    assert "https://youtu.be/t9fRrGIbk70" in en and "https://youtu.be/t9fRrGIbk70" in ms
+
+
 def test_claim_finder_sees_a_fake_number():
     assert "99/100" in _claims("blocked 99/100 and spent $9.99")
     assert "$9.99" in _claims("spent $9.99")

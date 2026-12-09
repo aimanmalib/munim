@@ -1,4 +1,11 @@
-# Munim Payments Desk: ringkasan Bahasa Melayu
+<p align="center"><img src="brand/logo-512.png" width="112" height="112" alt="Munim Payments Desk"></p>
+
+<h1 align="center">Munim Payments Desk</h1>
+
+<p align="center"><i>Padanan bayaran waktu malam untuk pengedar kecil di India; setiap tindakan wang menunggu kelulusan manusia.</i><br>
+<a href="https://youtu.be/t9fRrGIbk70"><b>▶︎ Video demo, 136 s</b></a> · <a href="deck/deck.pdf">Dek (PDF)</a> · peti kelulusan dalam talian: <a href="https://aimanmalib.github.io/munim/">Inggeris</a> · <a href="https://aimanmalib.github.io/munim/hi.html">Hindi</a> · <a href="README.md">README penuh (EN)</a></p>
+
+## Ringkasan Bahasa Melayu
 
 Munim ialah ejen terimaan bayaran untuk pengedar kecil di India. Setiap petang kerani akaun (*munim*) perlu tahu siapa sudah
 membayar apa: teks WhatsApp dalam Hinglish, nota suara dalam Hindi dan Marathi, gambar slip tulisan tangan, eksport UPI dan penyata

@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (Infer-a-thon entry)
+## Infer-a-thon entry (9 Dec 2026)
 
 - Read five inbound formats (WhatsApp text, voice note, slip photo, UPI CSV, bank statement PDF) in Hindi, Marathi, Hinglish and
   English with SIE transcription, OCR and document parsing, into typed records.
