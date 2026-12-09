@@ -3,6 +3,7 @@
 Status: accepted, 2026-12-09
 
 Supersedes: 0009 — Voice bullet (label on the closing card and in the README)
+Menindih: 0009
 
 ## Context
 The README, the form draft and the approval desk footer carried notes about how the repository and the demo video were made,
