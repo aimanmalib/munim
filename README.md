@@ -189,3 +189,11 @@ eval-split inbound file, generated from a fixed seed by `scripts/make_data.py`. 
 Apache-2.0 ([LICENSE](LICENSE)). Fonts in `data/fonts/` and `site/fonts/` (Kalam, Mukta) are SIL OFL 1.1.
 
 Superlinked has permission to republish this project as an example.
+
+## Work with Sasa Teguh
+
+[![Work with Sasa Teguh: book a call](https://raw.githubusercontent.com/sasateguh/.github/main/assets/work-with-sasa-teguh.png)](https://sasateguh.com/book)
+
+I built this project. I run [Sasa Teguh](https://sasateguh.com), a studio in Malaysia that builds websites found on Google and in AI answers, and sets up systems like this one for businesses.
+
+[Book a call](https://sasateguh.com/book) · hello@sasateguh.com · [More from Sasa Teguh](https://github.com/sasateguh)
